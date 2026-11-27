@@ -13,32 +13,36 @@ permalink: /illustrations/effet-cadrage/
 
 ## Définition
 
-L'**effet de cadrage** (ou *framing effect*) est un biais cognitif décrit par Daniel Kahneman et Amos Tversky en 1981, dans leur célèbre "problème du programme asiatique de maladies". Il désigne le phénomène par lequel une décision change selon que l'information est présentée sous un angle positif ou négatif, même quand la réalité sous-jacente est strictement identique.
+L'**effet de cadrage** (ou *framing effect*) est un biais cognitif décrit par Amos Tversky et Daniel Kahneman en 1981, notamment avec leur célèbre problème de la maladie asiatique. Il désigne le phénomène par lequel une décision change selon que l'information est présentée sous un angle positif ou négatif, même quand la réalité sous-jacente est strictement identique. "Sauver 200 personnes sur 600" et "laisser mourir 400 personnes sur 600" sont objectivement équivalents, mais on ne choisit pas de la même façon selon la formulation.
 
-> "Sauver 200 personnes sur 600" et "laisser mourir 400 personnes sur 600" sont objectivement équivalents. Mais les gens choisissent différemment selon la formulation.
+> Ce n'est pas la réalité qui décide, c'est le mot qu'on choisit pour la décrire.
 
 ## Pourquoi c'est important
 
 L'effet de cadrage infiltre chaque domaine où des décisions sont prises à partir d'informations :
 
-**En médecine** : "ce traitement a 90% de taux de survie" génère beaucoup plus d'adhésion que "ce traitement a 10% de mortalité". Les médecins eux-mêmes ne sont pas immunisés contre ce biais.
-
-**En finance** : "investissement avec 30% de chances de gain" vs "investissement avec 70% de chances de perte" décrivent le même produit, mais produisent des décisions radicalement différentes.
+**En médecine** : "90 % de survie" suscite beaucoup plus d'adhésion que "10 % de mortalité". Les médecins eux-mêmes ne sont pas immunisés contre ce biais.
 
 **En politique** : les mêmes statistiques sur l'immigration, l'emploi ou la criminalité peuvent être cadrées positivement ou négativement pour orienter l'opinion. La formulation est souvent plus puissante que les données elles-mêmes.
 
-**En marketing** : "contient 90% de matières naturelles" vs "contient 10% d'additifs", même produit, perception radicalement différente.
+**En marketing** : "contient 90 % de matières naturelles" plutôt que "contient 10 % d'additifs" : même produit, perception radicalement différente.
 
-## Exemples concrets
+## Exemples
 
-**Le problème du programme asiatique** (Kahneman & Tversky, 1981) : face à une épidémie touchant 600 personnes, 72% choisissent le Programme A ("200 personnes sauvées") contre 28% pour le Programme B ("400 personnes mourront") : bien que les deux programmes aient le même résultat attendu.
+**Le problème de la maladie asiatique** (Tversky et Kahneman, 1981) : une épidémie menace 600 personnes et les participants doivent choisir entre deux programmes, l'un sûr, l'autre risqué. Un premier groupe lit les options formulées en vies sauvées : "avec le programme A, 200 personnes seront sauvées ; avec le programme B, il y a une chance sur trois de sauver les 600 et deux chances sur trois de n'en sauver aucune". Ils sont 72 % à choisir A. Un second groupe lit les mêmes options formulées en morts : "avec le programme C, 400 personnes mourront ; avec le programme D, il y a une chance sur trois que personne ne meure et deux chances sur trois que les 600 meurent". Ils ne sont plus que 22 % à choisir C, l'option sûre, pourtant identique à A.
 
-**Les labels alimentaires** : "75% de viande" vs "25% de gras", les consommateurs jugent le premier bien meilleur, bien que ce soit le même produit.
+**Le choix d'un traitement** (McNeil, Pauker, Sox et Tversky, 1982) : des patients, des étudiants et des médecins devaient choisir entre chirurgie et radiothérapie pour un cancer du poumon. Quand le risque immédiat de la chirurgie était décrit par "90 survivent sur 100", 18 % préféraient la radiothérapie. Décrit par "10 meurent sur 100", ils étaient 44 %.
 
-**La communication de crise** : "nous avons résolu 90% des incidents" vs "10% des incidents sont encore non résolus", la même réalité opérationnelle peut être cadre comme un succès ou un échec.
+**Les labels alimentaires** (Levin et Gaeth, 1988) : un même bœuf haché étiqueté "75 % maigre" est jugé meilleur et moins gras que s'il est étiqueté "25 % de gras". L'effet s'atténue après dégustation, mais ne disparaît pas.
 
-**Les assurances** : "franchises et exclusions" présentées positivement ("vous êtes couverts pour...") génèrent plus d'adhésion que la liste des cas non couverts.
+**La communication de crise** : "nous avons résolu 90 % des incidents" ou "10 % des incidents ne sont toujours pas résolus" : la même réalité opérationnelle peut être cadrée comme un succès ou comme un échec.
 
-**Contre-mesures** : reformuler délibérément chaque décision importante sous plusieurs angles, créer des checklists qui imposent une perspective négative ("qu'est-ce qui peut mal tourner ?"), et s'entraîner à identifier le cadrage dans chaque communication reçue.
+**Les assurances** : les franchises et exclusions présentées positivement ("vous êtes couverts pour ...") génèrent plus d'adhésion que la liste des cas non couverts.
 
-> Ce n'est pas la réalité qui décide : c'est le mot qu'on choisit pour la décrire.
+## Contre-mesures
+
+**Reformuler dans les deux sens** : traduire systématiquement chaque gain en perte et chaque perte en gain avant de décider, pour vérifier que la préférence tient.
+
+**Revenir aux chiffres bruts** : remplacer les pourcentages et les adjectifs par des effectifs ("sur 100 personnes, 90 survivent et 10 meurent") qui montrent les deux côtés à la fois.
+
+**Repérer le cadrage reçu** : face à une information, se demander qui a choisi la formulation et dans quel but.
