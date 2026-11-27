@@ -29,6 +29,7 @@ Static site, no user accounts, no application backend, bilingual French / Englis
 - Content not translated into a language does not appear in that language (no automatic fallback to the other language).
 - The language switcher (sidebar / mobile footer) only offers the languages in which the current content actually exists (see `style-guide.md`).
 - English content uses American spelling without the serial comma, and amounts are expressed in US dollars (euros in French content).
+- French content follows French typography: a non-breaking space before `:`, `;`, `?`, `!` and the ellipsis, and before units such as `%` or `€`.
 
 ### Navigation
 

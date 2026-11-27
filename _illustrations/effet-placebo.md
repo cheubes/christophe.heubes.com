@@ -19,7 +19,7 @@ Le terme vient du latin *placebo*, « je plairai », et désignait initialement 
 
 ## Pourquoi c'est important
 
-L'effet placebo révèle que la réalité biologique est partiellement construite par nos représentations mentales. Ce n'est pas une illusion, c'est de la physiologie réelle :
+L'effet placebo révèle que la réalité biologique est partiellement construite par nos représentations mentales. Ce n'est pas une illusion, c'est de la physiologie réelle :
 
 - Les placebos déclenchent la libération d'endorphines mesurables
 - Ils modifient l'activité cérébrale visible à l'IRM
@@ -28,12 +28,12 @@ L'effet placebo révèle que la réalité biologique est partiellement construit
 
 ## Exemples concrets
 
-**Médecine** : dans certains essais, des placebos obtiennent 30 à 40% d'efficacité pour des douleurs chroniques, des insomnies et même des symptômes de Parkinson.
+**Médecine** : dans certains essais, des placebos obtiennent 30 à 40% d'efficacité pour des douleurs chroniques, des insomnies et même des symptômes de Parkinson.
 
-**Sport** : des athlètes à qui on dit avoir reçu une substance dopante (sans en recevoir) améliorent leurs performances mesurables de façon significative.
+**Sport** : des athlètes à qui on dit avoir reçu une substance dopante (sans en recevoir) améliorent leurs performances mesurables de façon significative.
 
-**Management** : un feedback positif d'un manager respecté améliore objectivement la performance suivante, même si le feedback portait sur une tâche sans rapport direct.
+**Management** : un feedback positif d'un manager respecté améliore objectivement la performance suivante, même si le feedback portait sur une tâche sans rapport direct.
 
-**Café décaféiné** : des sujets à qui on dit qu'ils boivent du café caféiné montrent une augmentation de la vigilance même avec du décaféiné.
+**Café décaféiné** : des sujets à qui on dit qu'ils boivent du café caféiné montrent une augmentation de la vigilance même avec du décaféiné.
 
 > Ce que nous croyons possible détermine en partie ce qui est possible. La croyance est un mécanisme biologique, pas une métaphore.
