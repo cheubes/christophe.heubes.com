@@ -27,7 +27,7 @@ Ce principe s'oppose à la réforme aveugle et à l'optimisation sans compréhen
 
 **En management** : supprimer un point hebdomadaire jugé inutile peut faire disparaître le seul moment où deux équipes se synchronisaient. La perte ne se voit que des semaines plus tard, sous forme de doublons, de malentendus et de décisions contradictoires.
 
-**En santé publique** : la vaccination a rendu la rougeole si rare qu'on ne voit plus ce qu'elle empêche, et certains finissent par la juger inutile. Quand la couverture vaccinale baisse, la maladie revient : la région Europe de l'OMS a recensé plus de 80 000 cas en 2018, trois fois plus qu'en 2017.
+**En santé publique** : la vaccination a rendu la rougeole si rare qu'on ne voit plus ce qu'elle empêche et certains finissent par la juger inutile. Quand la couverture vaccinale baisse, la maladie revient : la région Europe de l'OMS a recensé plus de 80 000 cas en 2018, trois fois plus qu'en 2017.
 
 La clôture de Chesterton s'applique particulièrement aux systèmes complexes, évolutifs ou hérités, où la mémoire organisationnelle est fragmentée et les raisons originelles oubliées.
 
@@ -45,6 +45,6 @@ La clôture de Chesterton s'applique particulièrement aux systèmes complexes, 
 
 **Garder la trace des incidents** : tenir un historique des incidents qui ont motivé chaque contrainte, pour que la raison survive au départ de ceux qui l'ont vécue.
 
-**Demander pourquoi avant de simplifier** : poser systématiquement la question "pourquoi ?" avant tout "on pourrait simplifier ça", et la répéter tant que la réponse reste superficielle, à la manière des 5 pourquoi de Toyota.
+**Demander pourquoi avant de simplifier** : poser systématiquement la question "pourquoi ?" avant tout "on pourrait simplifier ça" et la répéter tant que la réponse reste superficielle, à la manière des 5 pourquoi de Toyota.
 
 **Retirer de façon réversible** : quand la raison reste introuvable, désactiver d'abord et observer ce qui se passe avant de supprimer définitivement.

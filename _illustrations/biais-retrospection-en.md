@@ -15,7 +15,7 @@ permalink: /en/illustrations/biais-retrospection/
 
 **Hindsight bias** is the tendency, once an event has occurred, to believe you could have predicted it. Memory does not faithfully preserve our past states of uncertainty: it rewrites them in light of what we now know.
 
-Baruch Fischhoff demonstrated this experimentally in 1975: participants told the outcome of a historical event judged it more likely than those who did not know it, and believed they would have predicted it themselves. He called it "creeping determinism": once the outcome is known, it seems to have been inevitable.
+Baruch Fischhoff demonstrated this experimentally in 1975: participants told the outcome of a historical event judged it more likely than those who did not know it and believed they would have predicted it themselves. He called it "creeping determinism": once the outcome is known, it seems to have been inevitable.
 
 > Memory rewrites itself in light of the known outcome.
 

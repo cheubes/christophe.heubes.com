@@ -15,7 +15,7 @@ permalink: /illustrations/biais-retrospection/
 
 Le **biais de rétrospection** (*hindsight bias*) est la tendance, une fois qu'un événement s'est produit, à croire qu'on aurait pu le prévoir. La mémoire ne stocke pas fidèlement nos états d'incertitude passés : elle les réécrit à la lumière de ce qu'on sait maintenant.
 
-Baruch Fischhoff l'a démontré expérimentalement en 1975 : des participants à qui l'on indiquait l'issue d'un événement historique la jugeaient plus probable que ceux qui ne la connaissaient pas, et pensaient qu'ils l'auraient eux-mêmes prévue. Il parle de "déterminisme rampant" : une fois le résultat connu, il semble avoir été inévitable.
+Baruch Fischhoff l'a démontré expérimentalement en 1975 : des participants à qui l'on indiquait l'issue d'un événement historique la jugeaient plus probable que ceux qui ne la connaissaient pas et pensaient qu'ils l'auraient eux-mêmes prévue. Il parle de "déterminisme rampant" : une fois le résultat connu, il semble avoir été inévitable.
 
 > La mémoire se réécrit à la lumière du résultat connu.
 

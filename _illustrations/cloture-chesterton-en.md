@@ -27,7 +27,7 @@ This principle counters blind reform and optimization without understanding:
 
 **In management**: canceling a weekly meeting deemed useless can remove the only moment when two teams synchronized. The loss only shows weeks later, as duplicated work, misunderstandings and conflicting decisions.
 
-**In public health**: vaccination has made measles so rare that people no longer see what it prevents, and some end up judging it useless. When vaccination coverage drops, the disease returns: the WHO European Region recorded more than 80,000 cases in 2018, three times as many as in 2017.
+**In public health**: vaccination has made measles so rare that people no longer see what it prevents and some end up judging it useless. When vaccination coverage drops, the disease returns: the WHO European Region recorded more than 80,000 cases in 2018, three times as many as in 2017.
 
 Chesterton's Fence applies especially to complex, evolving or legacy systems, where organizational memory is fragmented and original reasons forgotten.
 
@@ -45,6 +45,6 @@ Chesterton's Fence applies especially to complex, evolving or legacy systems, wh
 
 **Keep track of incidents**: maintain a history of the incidents that motivated each constraint, so that the reason outlives the people who experienced it.
 
-**Ask why before simplifying**: systematically ask "why?" before any "we could simplify this", and keep asking as long as the answer stays shallow, in the manner of Toyota's 5 Whys.
+**Ask why before simplifying**: systematically ask "why?" before any "we could simplify this" and keep asking as long as the answer stays shallow, in the manner of Toyota's 5 Whys.
 
 **Remove reversibly**: when the reason cannot be found, disable first and watch what happens before removing for good.

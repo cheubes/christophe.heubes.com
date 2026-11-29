@@ -31,7 +31,7 @@ L'effet cobra est une mise en garde contre la naïveté des systèmes d'incitati
 
 ## Exemples
 
-**Les cobras de Delhi** : pour réduire le nombre de cobras, l'administration britannique aurait offert une prime pour chaque cobra mort. Des habitants se seraient mis à en élever pour toucher la prime. Quand l'administration l'a supprimée, les éleveurs ont relâché leurs cobras devenus sans valeur, et la ville en a compté plus qu'au départ. Aucune archive ne confirme cette histoire, probablement apocryphe, mais elle résume parfaitement le mécanisme.
+**Les cobras de Delhi** : pour réduire le nombre de cobras, l'administration britannique aurait offert une prime pour chaque cobra mort. Des habitants se seraient mis à en élever pour toucher la prime. Quand l'administration l'a supprimée, les éleveurs ont relâché leurs cobras devenus sans valeur et la ville en a compté plus qu'au départ. Aucune archive ne confirme cette histoire, probablement apocryphe, mais elle résume parfaitement le mécanisme.
 
 **Les rats de Hanoï** (1902) : pour lutter contre la peste, l'administration coloniale française paie une prime pour chaque queue de rat rapportée. On voit bientôt circuler des rats sans queue : les habitants coupent la queue et relâchent l'animal, qui continue à se reproduire. Des élevages de rats sont même découverts en périphérie de la ville. L'épisode a été documenté par l'historien Michael Vann (2003).
 

@@ -33,7 +33,7 @@ Le biais de confirmation affecte profondément la qualité des décisions :
 
 ## Exemples
 
-**La tâche 2-4-6** : Peter Wason (1960) présentait la suite 2, 4, 6 et demandait d'en deviner la règle en proposant d'autres suites. La plupart des participants formulaient une hypothèse ("+2 à chaque fois") et ne proposaient que des suites qui la confirmaient (8, 10, 12 ...). Peu testaient une suite capable de la réfuter, et peu découvraient donc la vraie règle : n'importe quelle suite croissante.
+**La tâche 2-4-6** : Peter Wason (1960) présentait la suite 2, 4, 6 et demandait d'en deviner la règle en proposant d'autres suites. La plupart des participants formulaient une hypothèse ("+2 à chaque fois") et ne proposaient que des suites qui la confirmaient (8, 10, 12 ...). Peu testaient une suite capable de la réfuter et peu découvraient donc la vraie règle : n'importe quelle suite croissante.
 
 **Les mêmes études, deux conclusions** : Lord, Ross et Lepper (1979) ont fait lire à des partisans et à des opposants de la peine de mort les mêmes deux études, l'une favorable à son effet dissuasif, l'autre défavorable. Chaque camp a jugé plus solide l'étude qui allait dans son sens et tous en sont ressortis plus convaincus qu'avant.
 

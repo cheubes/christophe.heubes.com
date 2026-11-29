@@ -30,6 +30,7 @@ Static site, no user accounts, no application backend, bilingual French / Englis
 - The language switcher (sidebar / mobile footer) only offers the languages in which the current content actually exists (see `style-guide.md`).
 - English content uses American spelling without the serial comma, and amounts are expressed in US dollars (euros in French content).
 - French content follows French typography: a non-breaking space before `:`, `;`, `?`, `!` and the ellipsis, and before units such as `%` or `€`.
+- In both languages, no comma before "et" / "and" when it joins two clauses or two predicates, except to close an incise.
 
 ### Navigation
 
