@@ -3,8 +3,8 @@ layout: illustration
 title: "Effet Dunning-Kruger"
 slug: effet-dunning-kruger
 category: "Psychologie & Comportement"
-tagline: "Plus on en sait peu, plus on croit tout savoir."
-description: "Biais cognitif décrit par Dunning et Kruger en 1999 : les personnes peu compétentes surestiment leurs capacités, tandis que les experts tendent à les sous-estimer."
+tagline: "Pour mesurer son incompétence, il faut de la compétence."
+description: "Biais cognitif décrit par Kruger et Dunning en 1999 : les personnes les moins compétentes surestiment nettement leur niveau, faute des compétences nécessaires pour mesurer leurs erreurs."
 lang: fr
 ref: illustration-effet-dunning-kruger
 flag: 🇫🇷
@@ -13,18 +13,13 @@ permalink: /illustrations/effet-dunning-kruger/
 
 ## Définition
 
-L'**effet Dunning-Kruger** est un biais cognitif mis en évidence par les psychologues David Dunning et Justin Kruger dans une étude publiée en 1999 dans le *Journal of Personality and Social Psychology*. Leur conclusion centrale :
+L'**effet Dunning-Kruger** est un biais cognitif mis en évidence par les psychologues Justin Kruger et David Dunning dans un article publié en 1999 dans le *Journal of Personality and Social Psychology*, intitulé *Unskilled and Unaware of It*. Sur des tests d'humour, de grammaire et de raisonnement logique, les participants du quart le moins performant se situaient en moyenne au 12e percentile, mais s'estimaient au 62e. Les plus performants, eux, sous-estimaient légèrement leur rang.
 
-> Les individus incompétents dans un domaine manquent précisément des capacités métacognitives nécessaires pour reconnaître leur propre incompétence.
+L'explication avancée : **savoir ce qu'on ne sait pas requiert déjà un niveau de compétence que les novices n'ont pas encore acquis**. Les compétences nécessaires pour bien faire sont aussi celles qui permettent de juger si l'on fait bien. Par nature, notre propre ignorance nous est invisible.
 
-En d'autres termes : **savoir ce qu'on ne sait pas requiert déjà un niveau de compétence que les novices n'ont pas encore acquis**. L'ignorance est, par nature, invisible à celui qui l'éprouve.
+Des travaux ultérieurs montrent qu'une partie de l'effet relève d'artefacts statistiques, comme la régression vers la moyenne et la tendance générale à se juger meilleur que la moyenne (Nuhfer et al., 2016 ; Gignac et Zajenkowski, 2020). L'effet est observé dans de nombreux domaines, mais il est plus modeste et plus discuté qu'on ne le dit.
 
-La courbe caractéristique suit quatre phases :
-
-1. **Mont de la Stupidité** : le débutant découvre un domaine et gagne en confiance très vite, sans mesurer l'étendue de ce qu'il ne sait pas.
-2. **Vallée du Désespoir** : l'exposition progressive à la complexité effondre la confiance ; on réalise soudain l'immensité de ce qu'il reste à apprendre.
-3. **Pente de l'Illumination** : la compétence réelle croît ; la confiance remonte, cette fois fondée sur une maîtrise effective.
-4. **Plateau de la Durabilité** : l'expert possède une confiance stable, souvent plus modeste que celle du novice.
+> Nos lacunes nous cachent nos lacunes.
 
 ## Pourquoi c'est important
 
@@ -34,18 +29,22 @@ Ce biais s'observe dans presque tous les contextes professionnels et sociaux :
 
 **Dans les débats publics** : les personnes les moins informées sur un sujet (épidémiologie, économie, droit) sont souvent les plus affirmatives dans leurs positions. La complexité leur est invisible.
 
-**En recrutement** : les candidats qui surestiment leurs compétences passent parfois de meilleures entretiens que des experts plus nuancés dans leur auto-évaluation.
+**En recrutement** : les candidats qui surestiment leurs compétences passent parfois de meilleurs entretiens que des experts plus nuancés dans leur auto-évaluation.
 
-**Dans l'apprentissage** : la vallée du désespoir est la phase où la plupart des gens abandonnent, juste avant que la compétence réelle commence à se construire.
+**Dans l'apprentissage** : sans retour extérieur, un débutant n'a aucun moyen fiable de mesurer ses lacunes, puisque ses critères de jugement sont aussi incomplets que ses connaissances. Les évaluations externes et les corrections détaillées sont donc indispensables pour progresser.
 
-## Exemples concrets
+## Exemples
 
 **Les autodidactes en investissement** : quelques mois après avoir commencé à trader, beaucoup se croient capables de battre le marché. La correction arrive généralement lors du premier vrai retournement.
 
-**La conduite automobile** : les jeunes conducteurs (< 2 ans de permis) sont statistiquement les plus accidentogènes et les plus confiants dans leurs capacités de conduite.
+**La conduite automobile** : les jeunes conducteurs (moins de deux ans de permis) sont statistiquement les plus accidentogènes et les plus confiants dans leurs capacités de conduite.
 
-**Les outils IA** : l'enthousiasme initial pour ChatGPT ou d'autres LLMs conduit souvent à une phase de surestimation de leurs capacités, avant que l'usage réel révèle les limites et hallucinations.
+**Les estimations des développeurs débutants** : un développeur junior juge souvent une fonctionnalité "simple" parce qu'il ne voit pas encore les cas limites, la sécurité ou la maintenance qu'un développeur expérimenté anticipe d'emblée.
 
-**Contre-mesures** : chercher délibérément le feedback correctif, s'exposer tôt à des experts du domaine, pratiquer la pensée adversariale sur ses propres conclusions.
+## Contre-mesures
 
-> La confiance sans compétence est dangereuse. La compétence sans confiance est gaspillée.
+**Chercher le retour correctif** : solliciter délibérément des critiques précises de personnes compétentes, plutôt que des encouragements.
+
+**Se comparer à des experts** : s'exposer tôt au travail de praticiens confirmés, qui révèle l'étendue de ce qu'on ne sait pas encore.
+
+**Se tester avant de s'évaluer** : mesurer sa performance réelle (exercice, test, cas pratique) avant de juger son niveau.

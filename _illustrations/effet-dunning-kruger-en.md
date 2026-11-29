@@ -2,9 +2,9 @@
 layout: illustration
 title: "Dunning-Kruger Effect"
 slug: effet-dunning-kruger
-category: "Psychology & Behaviour"
-tagline: "The less you know, the more confident you feel."
-description: "Cognitive bias described by Dunning and Kruger in 1999: people with limited competence overestimate their abilities, while experts tend to underestimate theirs."
+category: "Psychology & Behavior"
+tagline: "It takes competence to recognize incompetence."
+description: "Cognitive bias described by Kruger and Dunning in 1999: the least skilled people markedly overestimate their level, as they lack the very skills needed to spot their mistakes."
 lang: en
 ref: illustration-effet-dunning-kruger
 flag: 🇬🇧
@@ -13,18 +13,13 @@ permalink: /en/illustrations/effet-dunning-kruger/
 
 ## Definition
 
-The **Dunning-Kruger Effect** is a cognitive bias identified by psychologists David Dunning and Justin Kruger in a 1999 study published in the *Journal of Personality and Social Psychology*. Their core finding:
+The **Dunning-Kruger effect** is a cognitive bias identified by psychologists Justin Kruger and David Dunning in a 1999 article published in the *Journal of Personality and Social Psychology*, titled *Unskilled and Unaware of It*. On tests of humor, grammar and logical reasoning, participants in the bottom quarter scored on average in the 12th percentile, but estimated themselves in the 62nd. The top performers, for their part, slightly underestimated their rank.
 
-> Incompetent individuals in a domain lack precisely the metacognitive abilities required to recognise their own incompetence.
+The proposed explanation: **knowing what you don't know already requires a level of competence that novices have not yet acquired**. The skills needed to do well are the same skills needed to judge whether you are doing well. By nature, our own ignorance is invisible to us.
 
-In other words: **knowing what you don't know already requires a level of competence that novices have not yet acquired**. Ignorance is, by nature, invisible to those who experience it.
+Later research shows that part of the effect stems from statistical artifacts, such as regression to the mean and the general tendency to rate oneself above average (Nuhfer et al., 2016; Gignac and Zajenkowski, 2020). The effect is observed in many domains, but it is more modest and more debated than often claimed.
 
-The characteristic curve follows four phases:
-
-1. **Peak of Mount Stupid**: the beginner discovers a domain and quickly gains confidence, without grasping the extent of what they don't know.
-2. **Valley of Despair**: progressive exposure to complexity collapses confidence; one suddenly realises the immensity of what remains to be learned.
-3. **Slope of Enlightenment**: real competence grows; confidence rises again, this time grounded in genuine mastery.
-4. **Plateau of Sustainability**: the expert holds stable confidence, often more modest than the novice's.
+> Our gaps hide our gaps from us.
 
 ## Why it matters
 
@@ -36,16 +31,20 @@ This bias appears across almost every professional and social context:
 
 **In recruiting**: candidates who overestimate their competence sometimes perform better in interviews than experts who self-assess more accurately.
 
-**In learning**: the valley of despair is the phase where most people give up, just before real competence begins to build.
+**In learning**: without outside feedback, a beginner has no reliable way to measure their gaps, since their criteria for judging are as incomplete as their knowledge. External assessments and detailed corrections are therefore essential to progress.
 
-## Concrete examples
+## Examples
 
 **Self-taught investors**: a few months after starting to trade, many believe they can beat the market. The correction typically arrives with the first real downturn.
 
-**Driving**: young drivers (< 2 years' licence) are statistically both the most accident-prone and the most confident in their driving ability.
+**Driving**: young drivers (less than two years since getting their license) are statistically both the most accident-prone and the most confident in their driving ability.
 
-**AI tools**: initial enthusiasm for ChatGPT or other LLMs often leads to a phase of overestimation of their capabilities, before real use reveals their limits and hallucinations.
+**Junior developers' estimates**: a junior developer often judges a feature "simple" because they do not yet see the edge cases, security or maintenance concerns that an experienced developer anticipates right away.
 
-**Counter-measures**: actively seek corrective feedback, expose yourself early to domain experts, practise adversarial thinking on your own conclusions.
+## Countermeasures
 
-> Confidence without competence is dangerous. Competence without confidence is wasted.
+**Seek corrective feedback**: deliberately ask competent people for precise criticism rather than encouragement.
+
+**Compare yourself to experts**: expose yourself early to the work of seasoned practitioners, which reveals how much you do not yet know.
+
+**Test yourself before you assess yourself**: measure your actual performance (exercise, test, case study) before judging your level.
