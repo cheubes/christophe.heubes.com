@@ -5,69 +5,38 @@ module.exports = {
   title:       'Effet de halo',
   category:    'Biais & Heuristiques',
   tagline:     "Un trait positif teinte toute la perception d'une personne.",
-  description: "Biais cognitif identifié par Edward Thorndike (1920) : l'impression favorable que laisse un trait saillant oriente inconsciemment le jugement porté sur tous les autres traits.",
+  description: "Biais cognitif identifié par Edward Thorndike (1920) : l'impression favorable que laisse un trait saillant oriente inconsciemment le jugement porté sur tous les autres traits.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const cx = 600, cy = 468, cr = 72;
+    const ground = 800, size = 170, headY = ground - size * 1.55;
+    const pill = (x, y, text) => `
+    <rect x="${x - 95}" y="${y - 26}" width="190" height="52" rx="26"
+          fill="${p.gold}" fill-opacity="0.08" stroke="${p.gold}" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="${x}" y="${y + 7}" text-anchor="middle"
+          font-family="${font}" font-size="20" letter-spacing="1" fill="${p.gold}">${text}</text>`;
 
-    // Halo rings
-    const halo = `
-    <circle cx="${cx}" cy="${cy}" r="${cr + 50}"
-            fill="${p.gold}" fill-opacity="0.05"
-            stroke="${p.gold}" stroke-width="1.5" opacity="0.22" stroke-dasharray="4 4"/>
-    <circle cx="${cx}" cy="${cy}" r="${cr + 88}"
-            fill="none"
-            stroke="${p.gold}" stroke-width="1" opacity="0.10" stroke-dasharray="2 6"/>`;
-
-    // Central trait circle
-    const center = `
-    <circle cx="${cx}" cy="${cy}" r="${cr}"
-            fill="${p.gold}" fill-opacity="0.14"
-            stroke="${p.gold}" stroke-width="2.5" opacity="0.80"/>
-    <text x="${cx}" y="${cy - 10}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="14"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.85">TRAIT</text>
-    <text x="${cx}" y="${cy + 12}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="14"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.85">POSITIF</text>
-    <text x="${cx}" y="${cy + 32}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="11"
-          fill="${p.gold}" opacity="0.50">dominant</text>`;
-
-    // 6 attribute nodes
-    const attrDist = 192, nodeR = 44;
-    const attrs = ['Compétence', 'Intelligence', 'Fiabilité', 'Honnêteté', 'Leadership', 'Créativité'];
-
-    let nodes = '';
-    for (let i = 0; i < 6; i++) {
-      const angle = (i * 60 - 90) * Math.PI / 180;
-      const nx = Math.round(cx + attrDist * Math.cos(angle));
-      const ny = Math.round(cy + attrDist * Math.sin(angle));
-      const dx = nx - cx, dy = ny - cy;
-      const dist = Math.sqrt(dx * dx + dy * dy);
-      const x1 = Math.round(cx + (cr + 4) * dx / dist);
-      const y1 = Math.round(cy + (cr + 4) * dy / dist);
-      const x2 = Math.round(nx - (nodeR + 4) * dx / dist);
-      const y2 = Math.round(ny - (nodeR + 4) * dy / dist);
-
-      nodes += `
-      <line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"
-            stroke="${p.gold}" stroke-width="1.5" opacity="0.30"/>
-      <circle cx="${nx}" cy="${ny}" r="${nodeR}"
-              fill="${p.gold}" fill-opacity="0.08"
-              stroke="${p.gold}" stroke-width="1.8" opacity="0.58"/>
-      <text x="${nx}" y="${ny + 5}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-            fill="${p.gold}" opacity="0.70">${attrs[i]}</text>`;
-    }
-
-    const caption = `
-    <text x="600" y="858" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.32">Un seul trait positif colore la perception de tous les autres.</text>`;
-
-    return halo + center + nodes + caption;
+    return `
+    <defs>
+      <radialGradient id="halo-glow" cx="600" cy="${headY}" r="330" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="${p.gold}" stop-opacity="0.35"/>
+        <stop offset="1" stop-color="${p.gold}" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="600" cy="${headY}" r="330" fill="url(#halo-glow)"/>
+    <ellipse cx="600" cy="${headY - size * 0.48}" rx="${size * 0.42}" ry="${size * 0.11}"
+             fill="none" stroke="${p.gold}" stroke-width="7"/>
+    <circle cx="600" cy="${headY}" r="${size * 0.32}" fill="${p.text}"/>
+    <path d="M${600 - size * 0.5},${ground} v${-size * 0.55} a${size * 0.5},${size * 0.5} 0 0 1 ${size},0 v${size * 0.55} z"
+          fill="${p.text}"/>`
+      + pill(290, 430, 'compétent ?') + pill(910, 430, 'honnête ?') + pill(270, 650, 'intelligent ?') + pill(930, 650, 'fiable ?') + `
+    <line x1="160" y1="${ground}" x2="1040" y2="${ground}" stroke="${p.muted}" stroke-width="1.5" opacity="0.5"/>
+    <text x="600" y="${ground + 60}" text-anchor="middle"
+          font-family="${font}" font-weight="700" font-size="19"
+          letter-spacing="2" fill="${p.text}">UN SEUL TRAIT OBSERVÉ</text>
+    <text x="600" y="${ground + 88}" text-anchor="middle"
+          font-family="${font}" font-size="16"
+          letter-spacing="1.5" fill="${p.text}" opacity="0.8">l'aisance suffit à tout éclairer</text>`;
   },
 };
