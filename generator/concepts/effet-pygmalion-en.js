@@ -1,7 +1,7 @@
 module.exports = {
   id:          'effet-pygmalion-en',
   title:       'Pygmalion Effect',
-  category:    'Psychology & Behaviour',
+  category:    'Psychology & Behavior',
   tagline:     'Expectation creates reality.',
   description: "High expectations from a third party positively influence an individual's performance. A self-fulfilling prophecy driven by behaviour.",
 

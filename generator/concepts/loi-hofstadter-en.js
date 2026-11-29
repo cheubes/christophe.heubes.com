@@ -1,7 +1,7 @@
 module.exports = {
   id:          'loi-hofstadter-en',
   title:       "Hofstadter's Law",
-  category:    'Management & Organisations',
+  category:    'Management & Organizations',
   tagline:     "It always takes longer than you expect, even when you take into account Hofstadter's Law.",
   description: "Recursive law formulated by Douglas Hofstadter in 1979: duration estimates are systematically too optimistic, even when you try to correct for this bias.",
 

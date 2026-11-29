@@ -2,7 +2,7 @@
 layout: illustration
 title: "Pygmalion Effect"
 slug: effet-pygmalion
-category: "Psychology & Behaviour"
+category: "Psychology & Behavior"
 tagline: "Expectation creates reality."
 description: "High expectations from a third party positively influence an individual's performance. A self-fulfilling prophecy that operates in both directions through behavior."
 lang: en

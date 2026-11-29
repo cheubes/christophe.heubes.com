@@ -2,7 +2,7 @@
 layout: illustration
 title: "Placebo Effect"
 slug: effet-placebo
-category: "Psychology & Behaviour"
+category: "Psychology & Behavior"
 tagline: "Belief heals as much as the remedy."
 description: "Two identical treatments produce different results depending on the patient's belief. The mind directly influences physiology, a mechanism that extends far beyond medicine."
 lang: en

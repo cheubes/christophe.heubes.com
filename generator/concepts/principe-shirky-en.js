@@ -1,7 +1,7 @@
 module.exports = {
   id:          'principe-shirky-en',
   title:       'The Shirky Principle',
-  category:    'Management & Organisations',
+  category:    'Management & Organizations',
   tagline:     "Institutions will try to preserve the problem to which they are the solution.",
   description: "Principle formulated by Clay Shirky: any institution tends to preserve the problem that justifies its existence, because solving it definitively would render the institution obsolete.",
 

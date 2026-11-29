@@ -1,7 +1,7 @@
 module.exports = {
   id:          'nombre-dunbar-en',
   title:       "Dunbar's Number",
-  category:    'Management & Organisations',
+  category:    'Management & Organizations',
   tagline:     'We can only maintain ~150 stable relationships.',
   description: "Robin Dunbar identified a cognitive limit to the number of stable social relationships an individual can maintain, organised in concentric circles.",
 

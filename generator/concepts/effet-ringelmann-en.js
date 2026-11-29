@@ -3,7 +3,7 @@
 module.exports = {
   id:          'effet-ringelmann-en',
   title:       'Ringelmann Effect',
-  category:    'Psychology & Behaviour',
+  category:    'Psychology & Behavior',
   tagline:     "The larger the group, the less each member contributes.",
   description: "Discovered by Maximilien Ringelmann (1913): individual effort decreases as group size increases. The diffusion of responsibility reduces each person's engagement.",
 

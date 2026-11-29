@@ -3,7 +3,7 @@
 module.exports = {
   id:          'paradoxe-abilene-en',
   title:       'Abilene Paradox',
-  category:    'Management & Organisations',
+  category:    'Management & Organizations',
   tagline:     "A group can collectively decide what nobody individually wants.",
   description: "Described by Jerry Harvey (1974): in a group, each person assumes the others approve of an idea and goes along to be polite — leading to a unanimous decision that nobody wanted.",
 

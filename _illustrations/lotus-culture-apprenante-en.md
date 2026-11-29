@@ -2,7 +2,7 @@
 layout: illustration
 title: "Learning Culture Lotus"
 slug: lotus-culture-apprenante
-category: "Management & Organisations"
+category: "Management & Organizations"
 tagline: "Learn continuously, at every level."
 description: "The Lotus model structures the development of a learning culture: a central concept surrounded by 8 key dimensions that mutually reinforce each other."
 lang: en

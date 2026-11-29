@@ -2,7 +2,7 @@
 layout: illustration
 title: "Parkinson's Law"
 slug: loi-parkinson
-category: "Management & Organisations"
+category: "Management & Organizations"
 tagline: "Work expands to fill the time available for its completion."
 description: "Formulated by C. Northcote Parkinson in 1955: regardless of its real complexity, a task always occupies the entirety of the time allocated to it."
 lang: en

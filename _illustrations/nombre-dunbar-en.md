@@ -2,7 +2,7 @@
 layout: illustration
 title: "Dunbar's Number"
 slug: nombre-dunbar
-category: "Management & Organisations"
+category: "Management & Organizations"
 tagline: "We can only maintain ~150 stable relationships."
 description: "Robin Dunbar identified a cognitive limit to the number of stable social relationships an individual can maintain, organized in concentric circles of 5, 15, 50 and 150 people."
 lang: en

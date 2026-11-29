@@ -2,7 +2,7 @@
 layout: illustration
 title: "Spotlight Effect"
 slug: effet-projecteur
-category: "Psychology & Behaviour"
+category: "Psychology & Behavior"
 tagline: "We overestimate the attention others pay to us."
 description: "We think we are under a spotlight at all times, while others are absorbed in their own inner world. A bias that amplifies social anxiety unnecessarily."
 lang: en

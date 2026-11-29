@@ -2,7 +2,7 @@
 layout: illustration
 title: "Miller's Law"
 slug: loi-miller
-category: "Psychology & Behaviour"
+category: "Psychology & Behavior"
 tagline: "Working memory can only hold 7 ± 2 items at once."
 description: "Principle formulated by George Miller in 1956: the capacity of human working memory is limited to approximately seven items, with a variation of plus or minus two."
 lang: en

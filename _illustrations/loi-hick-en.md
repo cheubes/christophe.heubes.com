@@ -2,7 +2,7 @@
 layout: illustration
 title: "Hick's Law"
 slug: loi-hick
-category: "Psychology & Behaviour"
+category: "Psychology & Behavior"
 tagline: "The more choices, the longer the decision takes."
 description: "Law formulated by William Edmund Hick in 1952: decision time grows logarithmically with the number of available options."
 lang: en

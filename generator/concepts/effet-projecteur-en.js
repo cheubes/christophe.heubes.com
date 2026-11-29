@@ -1,7 +1,7 @@
 module.exports = {
   id:          'effet-projecteur-en',
   title:       'Spotlight Effect',
-  category:    'Psychology & Behaviour',
+  category:    'Psychology & Behavior',
   tagline:     'We overestimate the attention others pay to us.',
   description: 'We think we are constantly in the spotlight, while others are absorbed in their own inner world.',
 

@@ -1,7 +1,7 @@
 module.exports = {
   id:          'lotus-culture-apprenante-en',
   title:       'Learning Culture Lotus',
-  category:    'Management & Organisations',
+  category:    'Management & Organizations',
   tagline:     'Learn continuously, at every level.',
   description: 'The Lotus (or Mandala) model structures the development of a learning culture: a central concept surrounded by 8 key dimensions.',
 

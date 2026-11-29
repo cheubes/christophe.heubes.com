@@ -1,7 +1,7 @@
 module.exports = {
   id:          'loi-carlson-en',
   title:       "Carlson's Law",
-  category:    'Management & Organisations',
+  category:    'Management & Organizations',
   tagline:     'Continuous work is always more effective than interrupted work.',
   description: "Formulated by Sune Carlson in 1951: every interruption resets the cost of concentration. Working in uninterrupted blocks reduces the real duration of a task by a factor of 2 to 3.",
 
