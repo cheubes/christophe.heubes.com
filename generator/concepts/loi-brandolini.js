@@ -2,79 +2,43 @@
 
 module.exports = {
   id:          'loi-brandolini',
-  title:       'Loi de Brandolini',
+  title:       "Loi de Brandolini",
   category:    'Épistémologie',
   tagline:     "Réfuter une bêtise demande dix fois plus d'énergie que l'énoncer.",
-  description: "Principe d'asymétrie du bullshit formulé par Alberto Brandolini : l'énergie nécessaire pour réfuter une affirmation fausse est bien supérieure à celle requise pour la produire.",
+  description: "Principe d'asymétrie formulé par Alberto Brandolini en 2013 : réfuter une affirmation fausse demande un ordre de grandeur d'énergie de plus que la produire.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const baseY = 840, maxH = 620;
-    const bw = 140, rx = 10;
-    const cxL = 340, cxR = 810;
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    // Small bar (left): ÉNONCER — 1 unit
-    const hL = Math.round(maxH * 0.10); // 62px
-    const yL = baseY - hL;
+    // A claim: a speech bubble holding a single line
+    const claim = `
+    <rect x="200" y="560" width="300" height="70" rx="35" fill="none" stroke="${p.muted}" stroke-width="3"/>
+    <path d="M250,628 L236,660 L280,630" fill="${p.bg}" stroke="${p.muted}" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="230" y="590" width="240" height="10" rx="5" fill="${p.muted}"/>`;
 
-    // Tall bar (right): RÉFUTER — 10 units
-    const hR = maxH; // 620px
-    const yR = baseY - hR;
-
-    // Background guide lines (very faint horizontal gridlines)
-    let grid = '';
-    for (let i = 1; i <= 10; i++) {
-      const gy = baseY - Math.round(maxH * i / 10);
-      grid += `<line x1="${cxL - bw}" y1="${gy}" x2="${cxR + bw}" y2="${gy}"
-        stroke="${p.muted}" stroke-width="0.8" opacity="0.08"/>`;
+    // Its refutation: a stack of ten pages, the top one written out with footnotes
+    let refutation = '';
+    for (let i = 9; i >= 0; i--) {
+      const top = i === 0;
+      refutation += `
+    <rect x="${690 + i * 9}" y="${330 + i * 9}" width="270" height="360" rx="6" fill="${p.bg}" stroke="${top ? p.gold : p.muted}" stroke-width="${top ? 3 : 1.5}" opacity="${top ? 1 : 0.6}"/>`;
     }
+    for (let j = 0; j < 12; j++) {
+      refutation += `
+    <rect x="715" y="${370 + j * 24}" width="${j % 4 === 3 ? 140 : 220}" height="8" rx="4" fill="${p.gold}" opacity="0.8"/>`;
+    }
+    refutation += `
+    <line x1="715" y1="646" x2="935" y2="646" stroke="${p.gold}" stroke-width="1" opacity="0.5"/>
+    <rect x="715" y="658" width="120" height="5" rx="2" fill="${p.gold}" opacity="0.5"/>
+    <rect x="715" y="670" width="160" height="5" rx="2" fill="${p.gold}" opacity="0.5"/>`;
 
-    // Bars
-    const barL = `
-    <rect x="${cxL - bw / 2}" y="${yL}" width="${bw}" height="${hL}" rx="${rx}"
-          fill="${p.muted}" fill-opacity="0.25" stroke="${p.muted}" stroke-width="1.5" opacity="0.40"/>`;
-
-    const barR = `
-    <rect x="${cxR - bw / 2}" y="${yR}" width="${bw}" height="${hR}" rx="${rx}"
-          fill="${p.gold}" fill-opacity="0.55" stroke="${p.gold}" stroke-width="1.5" opacity="0.75"/>`;
-
-    // Baseline
-    const baseline = `
-    <line x1="${cxL - bw}" y1="${baseY}" x2="${cxR + bw}" y2="${baseY}"
-          stroke="${p.muted}" stroke-width="1.5" opacity="0.25"/>`;
-
-    // Column labels below baseline
-    const colLabels = `
-    <text x="${cxL}" y="${baseY + 36}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="18"
-          letter-spacing="1" fill="${p.muted}" opacity="0.50">ÉNONCER</text>
-    <text x="${cxR}" y="${baseY + 36}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="18"
-          letter-spacing="1" fill="${p.gold}" opacity="0.72">RÉFUTER</text>`;
-
-    // Value labels above each bar
-    const valLabels = `
-    <text x="${cxL}" y="${yL - 16}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="22"
-          fill="${p.muted}" opacity="0.45">× 1</text>
-    <text x="${cxR}" y="${yR - 16}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="40"
-          fill="${p.gold}" opacity="0.82">× 10</text>`;
-
-    // Arrow / connector showing the gap
-    const midX = (cxL + cxR) / 2; // 575
-    const connector = `
-    <line x1="${cxL + bw / 2 + 15}" y1="${yR + hR / 2}" x2="${cxR - bw / 2 - 15}" y2="${yR + hR / 2}"
-          stroke="${p.muted}" stroke-width="1" opacity="0.14" stroke-dasharray="4 4"/>
-    <line x1="${cxL + bw / 2 + 15}" y1="${yL + hL / 2}" x2="${cxR - bw / 2 - 15}" y2="${yL + hL / 2}"
-          stroke="${p.muted}" stroke-width="1" opacity="0.14" stroke-dasharray="4 4"/>
-    <line x1="${midX}" y1="${yR + hR / 2}" x2="${midX}" y2="${yL + hL / 2}"
-          stroke="${p.gold}" stroke-width="1.5" opacity="0.28" stroke-dasharray="3 4"/>
-    <text x="${midX + 14}" y="${(yR + hR / 2 + yL + hL / 2) / 2 + 6}" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="22"
-          fill="${p.gold}" opacity="0.50">×10</text>`;
-
-    return grid + baseline + barL + barR + valLabels + colLabels + connector;
+    return `${claim}${refutation}
+    ${label(350, 830, 'AFFIRMER', p.muted, 18, 500)}
+    ${label(350, 860, 'une phrase', p.text, 17, 400)}
+    ${label(860, 830, 'RÉFUTER', p.gold, 18, 500)}
+    ${label(860, 860, 'des sources, du contexte, des explications', p.text, 17, 400)}`;
   },
 };

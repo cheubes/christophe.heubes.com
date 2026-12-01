@@ -4,7 +4,7 @@ title: "Loi de Brandolini"
 slug: loi-brandolini
 category: "Épistémologie"
 tagline: "Réfuter une bêtise demande dix fois plus d'énergie que l'énoncer."
-description: "Principe d'asymétrie du bullshit formulé par Alberto Brandolini : l'énergie nécessaire pour réfuter une affirmation fausse est bien supérieure à celle requise pour la produire."
+description: "Principe d'asymétrie formulé par Alberto Brandolini en 2013 : réfuter une affirmation fausse demande un ordre de grandeur d'énergie de plus que la produire."
 lang: fr
 ref: illustration-loi-brandolini
 flag: 🇫🇷
@@ -13,36 +13,36 @@ permalink: /illustrations/loi-brandolini/
 
 ## Définition
 
-La **loi de Brandolini** (ou *Bullshit Asymmetry Principle*) a été formulée par le développeur italien Alberto Brandolini en 2013, sur Twitter :
+La **loi de Brandolini**, ou principe d'asymétrie du *bullshit*, a été formulée le 11 janvier 2013 sur X (ex-Twitter) par Alberto Brandolini, un développeur italien :
 
-> "The amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it."
+> "The bullshit asimmetry [sic]: the amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it."
 
-En français : **l'énergie nécessaire pour réfuter une affirmation fausse est d'un ordre de grandeur supérieure à celle requise pour la produire**.
+Autrement dit, réfuter une affirmation fausse demande environ dix fois plus d'énergie que la produire. Brandolini a raconté l'avoir écrite après avoir lu *Système 1 / Système 2* de Daniel Kahneman, devant un débat télévisé entre l'ancien président du Conseil Silvio Berlusconi et le journaliste Marco Travaglio. Le rapport de un à dix est une formule, pas une mesure.
 
-Produire une fausse affirmation est trivial : une phrase suffit. La réfuter nécessite de rassembler des preuves, de comprendre le contexte, de déconstruire l'argument, de répondre à chaque sous-hypothèse, et de le faire de manière compréhensible pour le public cible.
+Produire une affirmation fausse ne demande qu'une phrase. La réfuter oblige à chercher des sources, à rétablir le contexte, à expliquer l'erreur et à le faire de façon compréhensible. L'idée n'est pas neuve : en 1710, Jonathan Swift écrivait déjà que "le mensonge vole, et la vérité vient en boitant derrière lui".
+
+> Mentir est le seul sport où le défenseur travaille dix fois plus que l'attaquant.
 
 ## Pourquoi c'est important
 
-Cette asymétrie structure profondément le débat public et l'épistémologie collective :
+L'asymétrie donne un avantage structurel à celui qui affirme sans preuve : il produit plus vite qu'on ne peut le contredire.
 
-**Dans les médias et les réseaux sociaux** : une fausse information se propage en un clic. Sa réfutation détaillée, sourcée et nuancée ne suscite qu'une fraction de l'attention. L'asymétrie de production/réfutation est amplifiée par les algorithmes qui favorisent l'émotion sur la précision.
+**Le Gish gallop** : en 1994, l'anthropologue Eugenie Scott nomme ainsi la technique du créationniste Duane Gish, qui noyait ses adversaires de débat sous une avalanche d'affirmations. Chacune peut se réfuter, mais pas toutes dans le temps imparti.
 
-**Dans les débats politiques** : un argument fallacieux posé lors d'un débat télévisé met l'adversaire dans une position impossible, réfuter complètement prendrait 10 minutes, mais le format n'en laisse que 30 secondes. Ce phénomène est parfois appelé "Gish Gallop" (inonder l'adversaire d'arguments faux pour l'épuiser).
+**Fabriquer du doute** : "Doubt is our product", écrit en 1969 un dirigeant de l'industrie du tabac dans un mémo interne. Naomi Oreskes et Erik Conway montrent dans *Les Marchands de doute* (2010) comment cette stratégie a retardé la reconnaissance des méfaits du tabac, puis du changement climatique : il suffit de semer le doute, pas de prouver le contraire.
 
-**Dans la désinformation scientifique** : les lobbies qui nient le changement climatique, les risques du tabac, ou les bénéfices des vaccins n'ont pas besoin de produire de la science : ils produisent du doute. Le doute est facile à créer, long à dissiper.
+**La vitesse de propagation** : sur X (ex-Twitter), les fausses informations atteignent 1 500 personnes environ six fois plus vite que les vraies et ont 70 % de chances de plus d'être partagées (Vosoughi, Roy et Aral, 2018). La réfutation arrive presque toujours après.
 
-**En entreprise** : un rapport alarmiste mal sourcé peut paralyser une organisation pendant des semaines, même si sa réfutation prend une journée de travail. L'asymétrie profite à celui qui agit de mauvaise foi.
+## Exemples
 
-## Exemples concrets
+**Le vaccin ROR et l'autisme** : en 1998, Andrew Wakefield publie dans *The Lancet* une étude portant sur douze enfants, qui suggère un lien entre le vaccin rougeole-oreillons-rubéole et l'autisme. L'étude se révèle frauduleuse et la revue la retire en 2010. Il a fallu des années d'enquête et de nombreuses études pour réfuter ce lien, dont celle de Hviid et al. (2019) sur plus de 650 000 enfants danois. La rumeur, elle, circule toujours.
 
-**Les chaînes WhatsApp** : un message de 3 lignes affirmant qu'un vaccin contient des puces électroniques demande 20 sources, 3 paragraphes d'explication biologique et 5 minutes de lecture pour être réfuté, et encore, seulement si le lecteur est réceptif.
+**Les 350 millions de livres** : pendant la campagne du référendum sur le Brexit, en 2016, le camp du Leave affirme que le Royaume-Uni envoie 350 millions de livres par semaine à l'Union européenne. L'autorité britannique de la statistique juge ce chiffre trompeur, puisqu'il ignore le rabais britannique et les sommes reversées par l'Union. Mi-juin 2016, un sondage Ipsos MORI montre pourtant que 47 % des Britanniques le tiennent pour vrai.
 
-**Le déni climatique** : la position scientifique sur le changement climatique repose sur des décennies de publications. La semer de doute a demandé seulement quelques rapports payés par des lobbies pétroliers.
+## Contre-mesures
 
-**Les fake news virales** : les études montrent que les fausses informations se propagent 6 fois plus vite que les vraies sur Twitter/X. La véracité d'une information est un frein à sa propagation, pas un accélérateur.
+**Prévenir plutôt que guérir** : le *prebunking*, ou inoculation, consiste à exposer le public à une version affaiblie des techniques de manipulation avant qu'il ne les rencontre. Le jeu *Bad News* (Roozenbeek et van der Linden, 2019) réduit ainsi la crédibilité accordée aux fausses informations.
 
-**Les implications pratiques** : face à cette asymétrie, certains experts recommandent de ne pas systématiquement réfuter chaque affirmation fausse (ce qui amplifie parfois sa visibilité), mais de construire des récits alternatifs solides.
+**Structurer la réfutation** : le *Debunking Handbook* (Lewandowsky et al., 2020) recommande de commencer par le fait, de signaler le mythe une seule fois, d'expliquer pourquoi il est trompeur, puis de répéter le fait.
 
-**Contre-mesures** : prioriser les réfutations à fort impact plutôt que d'exhaustivité, investir dans la littératie médiatique en amont, et créer des formats de réfutation adaptés aux mêmes canaux que la désinformation.
-
-> Mentir est le seul sport où le défenseur travaille dix fois plus que l'attaquant.
+**Choisir ses combats** : toutes les affirmations fausses ne méritent pas une réfutation. Répondre à une rumeur confidentielle peut lui donner une audience qu'elle n'avait pas.
