@@ -1,95 +1,48 @@
 module.exports = {
   id:          'effet-projecteur',
-  title:       'Effet de Projecteur',
+  title:       'Effet de projecteur',
   category:    'Psychologie & Comportement',
   tagline:     "Nous surévaluons l'attention que les autres nous portent.",
-  description: "Nous pensons être sous les projecteurs en permanence, alors que les autres sont absorbés par leur propre monde intérieur.",
+  description: "Biais égocentrique : nous surestimons à quel point les autres remarquent notre apparence, nos erreurs et nos comportements.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // ── Layout ──────────────────────────────────────────────────────────────
-    // Left panel (perception) centred at x=300
-    // Right panel (reality)     centred at x=900
-    // Vertical separator at x=600
-    const lx = 300;
-    const rx = 900;
+    // Top view: a head with a nose pointing where it looks
+    const head = (x, y, angle, color, gazeLength) => {
+      const dx = Math.cos(angle), dy = Math.sin(angle);
+      const px = -dy * 9, py = dx * 9;
+      const gaze = gazeLength
+        ? `<line x1="${(x + dx * 30).toFixed(1)}" y1="${(y + dy * 30).toFixed(1)}" x2="${(x + dx * gazeLength).toFixed(1)}" y2="${(y + dy * gazeLength).toFixed(1)}" stroke="${p.gold}" stroke-width="2.5" stroke-dasharray="5 6"/>`
+        : '';
+      return `${gaze}
+    <polygon points="${(x + px + dx * 14).toFixed(1)},${(y + py + dy * 14).toFixed(1)} ${(x + dx * 26).toFixed(1)},${(y + dy * 26).toFixed(1)} ${(x - px + dx * 14).toFixed(1)},${(y - py + dy * 14).toFixed(1)}" fill="${color}"/>
+    <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="18" fill="${color}"/>`;
+    };
 
-    // Silhouette (same proportions as the other illustrations)
-    const headR   = 44;
-    const bodyW   = 52;
-    const bodyH   = 130;
+    // In reality, only the heads with a zero offset look at the center
+    const offsets = [2.4, -1.9, 0, 2.8, -2.2, 1.6, -2.6, 0, 2.0, -1.4];
+    const ring = (cx, cy, actual) => {
+      const radius = 165;
+      let s = `
+    <circle cx="${cx}" cy="${cy}" r="26" fill="${p.gold}"/>`;
+      offsets.forEach((offset, i) => {
+        const angle = (i / offsets.length) * 2 * Math.PI - Math.PI / 2;
+        const x = cx + Math.cos(angle) * radius, y = cy + Math.sin(angle) * radius;
+        const looks = !actual || offset === 0;
+        s += head(x, y, angle + Math.PI + (looks ? 0 : offset), looks ? p.text : p.muted, looks ? radius - 36 : 0);
+      });
+      return s;
+    };
 
-    // Y axis of the figures
-    const figHeadY = 700;
-    const bodyTop  = figHeadY + headR + 5;   // 749
-    const bodyBot  = bodyTop + bodyH;         // 879
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    // Left light cone
-    const apexY  = 155;   // spotlight apex
-    const halfW  = 230;   // half-width of the cone base
-
-    // ── Defs ────────────────────────────────────────────────────────────────
-    const defs = `
-    <defs>
-      <!-- Vertical gradient for the cone (source → floor) -->
-      <linearGradient id="coneGrad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%"   stop-color="${p.goldLight}" stop-opacity="0.55"/>
-        <stop offset="100%" stop-color="${p.gold}"      stop-opacity="0.18"/>
-      </linearGradient>
-      <!-- Light source glow -->
-      <radialGradient id="projGlow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%"   stop-color="${p.goldLight}" stop-opacity="0.9"/>
-        <stop offset="100%" stop-color="${p.goldLight}" stop-opacity="0"/>
-      </radialGradient>
-      <!-- Faint glow on the reality side -->
-      <radialGradient id="tinySpot" cx="50%" cy="50%" r="50%">
-        <stop offset="0%"   stop-color="${p.goldLight}" stop-opacity="0.20"/>
-        <stop offset="100%" stop-color="${p.goldLight}" stop-opacity="0"/>
-      </radialGradient>
-    </defs>`;
-
-    // ── Separator ───────────────────────────────────────────────────────────
-    const sep = `
-    <line x1="600" y1="115" x2="600" y2="915"
-          stroke="${p.muted}" stroke-width="1" opacity="0.20"/>`;
-
-    // ── Panel labels ────────────────────────────────────────────────────────
-    const panelLabels = `
-    <text x="${lx}" y="138" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="21"
-          letter-spacing="2" fill="${p.muted}">TA PERCEPTION</text>
-    <text x="${rx}" y="138" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="21"
-          letter-spacing="2" fill="${p.muted}">LA RÉALITÉ</text>`;
-
-    // ── Left panel: big spotlight ───────────────────────────────────────────
-    const leftPanel = `
-    <!-- Light cone -->
-    <path d="M ${lx},${apexY} L ${lx - halfW},${bodyBot} L ${lx + halfW},${bodyBot} Z"
-          fill="url(#coneGrad)"/>
-    <!-- Floor pool of light -->
-    <ellipse cx="${lx}" cy="${bodyBot}" rx="${halfW}" ry="20"
-             fill="${p.gold}" opacity="0.12"/>
-    <!-- Light source (spotlight) -->
-    <circle cx="${lx}" cy="${apexY}" r="26" fill="url(#projGlow)"/>
-    <circle cx="${lx}" cy="${apexY}" r="8"  fill="${p.goldLight}"/>
-    <!-- Bright silhouette -->
-    <circle cx="${lx}" cy="${figHeadY}" r="${headR}"
-            fill="${p.goldLight}" opacity="0.95"/>
-    <rect x="${lx - bodyW / 2}" y="${bodyTop}" width="${bodyW}" height="${bodyH}" rx="10"
-          fill="${p.goldLight}" opacity="0.95"/>`;
-
-    // ── Right panel: near-darkness (reality) ─────────────────────────────────
-    const rightPanel = `
-    <!-- Faint glow around the head -->
-    <circle cx="${rx}" cy="${figHeadY}" r="58" fill="url(#tinySpot)"/>
-    <!-- Silhouette in the shadow -->
-    <circle cx="${rx}" cy="${figHeadY}" r="${headR}"
-            fill="${p.muted}" opacity="0.32"/>
-    <rect x="${rx - bodyW / 2}" y="${bodyTop}" width="${bodyW}" height="${bodyH}" rx="10"
-          fill="${p.muted}" opacity="0.32"/>`;
-
-    return defs + sep + leftPanel + rightPanel + panelLabels;
+    return `${ring(370, 610, false)}
+    ${ring(830, 610, true)}
+    ${label(370, 330, 'CE QUE TU IMAGINES', p.muted, 18, 500)}
+    ${label(830, 330, 'CE QUI SE PASSE', p.muted, 18, 500)}
+    ${label(370, 880, 'tous les regards sur toi', p.text, 17, 400)}
+    ${label(830, 880, 'la plupart regardent ailleurs', p.text, 17, 400)}`;
   },
 };
