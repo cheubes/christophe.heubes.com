@@ -4,68 +4,35 @@ module.exports = {
   id:          'fenetre-overton',
   title:       "Fenêtre d'Overton",
   category:    'Économie & Incitations',
-  tagline:     "Ce qui est politiquement acceptable n'est pas fixe — ça se déplace.",
-  description: "Concept de Joseph Overton : à chaque époque, seule une portion du spectre des idées politiques est considérée comme acceptable. Cette fenêtre peut se déplacer avec le temps.",
+  tagline:     "Le champ des idées acceptables n'est pas fixe : il se déplace.",
+  description: "Modèle de Joseph Overton : à un moment donné, seule une partie des politiques envisageables est jugée acceptable par l'opinion. Les élus suivent cette fenêtre plus qu'ils ne la déplacent.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const sx = 395, sw = 410, lh = 100;
-    const levels = [
-      { y: 225, label: 'POLITIQUE EN VIGUEUR', bold: true,  col: p.gold,  op: 0.85, fillOp: 0.14 },
-      { y: 325, label: 'POPULAIRE',            bold: true,  col: p.gold,  op: 0.68, fillOp: 0.09 },
-      { y: 425, label: 'ACCEPTABLE',           bold: false, col: p.gold,  op: 0.52, fillOp: 0.06 },
-      { y: 525, label: 'SENSÉ',                bold: false, col: p.muted, op: 0.42, fillOp: 0.04 },
-      { y: 625, label: 'RADICAL',              bold: false, col: p.muted, op: 0.28, fillOp: 0.03 },
-      { y: 725, label: 'IMPENSABLE',           bold: false, col: p.muted, op: 0.17, fillOp: 0.02 },
-    ];
+    // Degrees of acceptance, symmetric around the policy in force
+    const degrees = ['POLITIQUE EN VIGUEUR', 'POPULAIRE', 'RAISONNABLE', 'ACCEPTABLE', 'RADICAL', 'IMPENSABLE'];
+    const levels = [...degrees.slice().reverse(), ...degrees.slice(1)];
+    const top = 290, rowH = 52, x = 400, width = 400;
+    const window = [2, 8], previousWindow = [0, 6];
+    const policy = degrees[0];
 
-    let spectrum = '';
-    for (const lv of levels) {
-      spectrum += `
-      <rect x="${sx}" y="${lv.y}" width="${sw}" height="${lh}"
-            fill="${lv.col}" fill-opacity="${lv.fillOp}"
-            stroke="${p.muted}" stroke-width="0.5" opacity="0.22"/>
-      <text x="${sx + sw / 2}" y="${lv.y + lh / 2 + 7}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="${lv.bold ? '700' : '400'}" font-size="17"
-            letter-spacing="2" fill="${lv.col}" opacity="${lv.op}">${lv.label}</text>`;
-    }
+    let rows = '';
+    levels.forEach((text, i) => {
+      const y = top + i * rowH;
+      const inside = i >= window[0] && i <= window[1];
+      const color = inside ? (text === policy ? p.gold : p.text) : p.muted;
+      rows += `
+    <rect x="${x}" y="${y}" width="${width}" height="${rowH - 4}" rx="3" fill="${inside ? p.gold : p.muted}" fill-opacity="${inside ? 0.12 : 0.06}"/>
+    <text x="600" y="${y + rowH / 2 + 4}" text-anchor="middle" font-family="${font}" font-weight="${text === policy ? 700 : 500}" font-size="15" letter-spacing="2" fill="${color}">${text}</text>`;
+    });
 
-    // Overton window: covers POPULAIRE, ACCEPTABLE, SENSÉ → y=325 to y=625
-    const winY = 325, winH = 300;
-    const win = `
-    <rect x="${sx - 10}" y="${winY - 10}" width="${sw + 20}" height="${winH + 20}" rx="10"
-          fill="none" stroke="${p.gold}" stroke-width="3" opacity="0.72"/>`;
+    const frame = ([first, last], color, width_, dashed) => `
+    <rect x="${x - 14}" y="${top + first * rowH - 10}" width="${width + 28}" height="${(last - first + 1) * rowH + 16}" rx="8" fill="none" stroke="${color}" stroke-width="${width_}"${dashed ? ' stroke-dasharray="8 7"' : ''}/>`;
 
-    // Vertical label to the left (rotated)
-    const labelX = sx - 38, labelCY = winY + winH / 2;
-    const winLabel = `
-    <line x1="${sx - 14}" y1="${winY}" x2="${sx - 24}" y2="${winY}"
-          stroke="${p.gold}" stroke-width="1.5" opacity="0.45"/>
-    <line x1="${sx - 24}" y1="${winY}" x2="${sx - 24}" y2="${winY + winH}"
-          stroke="${p.gold}" stroke-width="1.5" opacity="0.45"/>
-    <line x1="${sx - 24}" y1="${winY + winH}" x2="${sx - 14}" y2="${winY + winH}"
-          stroke="${p.gold}" stroke-width="1.5" opacity="0.45"/>
-    <text x="${labelX}" y="${labelCY + 6}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-          letter-spacing="2" fill="${p.gold}" opacity="0.55"
-          transform="rotate(-90, ${labelX}, ${labelCY})">FENÊTRE D'OVERTON</text>`;
-
-    // Dashed alternative window (shifted higher) to show mobility
-    const win2 = `
-    <rect x="${sx - 10}" y="${225 - 10}" width="${sw + 20}" height="${winH + 20}" rx="10"
-          fill="none" stroke="${p.gold}" stroke-width="1.5" opacity="0.18" stroke-dasharray="6 4"/>`;
-
-    // Shift arrow on right
-    const rArrow = `
-    <line x1="${sx + sw + 28}" y1="${winY + winH / 2}" x2="${sx + sw + 28}" y2="${225 + lh / 2}"
-          stroke="${p.muted}" stroke-width="1.5" opacity="0.28" stroke-dasharray="4 3"/>
-    <polygon points="${sx + sw + 21},${225 + lh / 2 + 8} ${sx + sw + 35},${225 + lh / 2 + 8} ${sx + sw + 28},${225 + lh / 2}"
-             fill="${p.muted}" opacity="0.28"/>
-    <text x="${sx + sw + 42}" y="${(winY + winH / 2 + 225 + lh / 2) / 2 + 5}" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-size="12" letter-spacing="1"
-          fill="${p.muted}" opacity="0.32">déplacement</text>`;
-
-    return spectrum + win + win2 + winLabel + rArrow;
+    const arrowX = x + width + 60;
+    return `${rows}${frame(previousWindow, p.muted, 2.5, true)}${frame(window, p.gold, 5, false)}
+    <path d="M${arrowX},${top + 3 * rowH} L${arrowX},${top + 5 * rowH}" stroke="${p.muted}" stroke-width="3"/>
+    <path d="M${arrowX - 10},${top + 5 * rowH - 14} L${arrowX},${top + 5 * rowH + 2} L${arrowX + 10},${top + 5 * rowH - 14}" fill="none" stroke="${p.muted}" stroke-width="3"/>`;
   },
 };
