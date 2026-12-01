@@ -4,7 +4,7 @@ title: "Ringelmann Effect"
 slug: effet-ringelmann
 category: "Psychology & Behavior"
 tagline: "The larger the group, the less each member contributes."
-description: "Discovered by Maximilien Ringelmann (1913): individual effort decreases as group size increases. The diffusion of responsibility reduces each person's engagement."
+description: "Demonstrated by Maximilien Ringelmann in the late 19th century: the larger a group, the less effort each member puts in, through loss of coordination and loss of motivation."
 lang: en
 ref: illustration-effet-ringelmann
 flag: 🇬🇧
@@ -13,22 +13,34 @@ permalink: /en/illustrations/effet-ringelmann/
 
 ## Definition
 
-The **Ringelmann effect** is one of the earliest experimental discoveries in social psychology. Maximilien Ringelmann asked groups of people to pull on a rope and measured average effort per person. Result: 1 person = 100%; 2 people = 93% each; 4 people = 77%; 8 people = 49%. Individual effort collapses as the group grows.
+The **Ringelmann effect** is the drop in individual effort as the size of a group increases. It is named after Maximilien Ringelmann, a French agricultural engineer who, in the 1880s, measured the force of men pulling on a rope, alone or in groups. His results, published in 1913, are among the earliest experiments in social psychology.
 
-Two mechanisms explain this: **coordination loss** (efforts are not perfectly synchronized) and above all **social loafing**: each individual reasons that others will make the effort, and unconsciously reduces their own.
+The finding is clear-cut: in pairs, each person exerts only 93% of their individual force; in threes, 85%; in eights, 49%. A group of eight therefore pulls about as hard as four people on their own.
+
+Ringelmann attributed this loss to poor coordination: efforts never synchronize perfectly. Later research showed that a large part also comes from a drop in motivation, called social loafing: in a group, each person's effort is less visible and matters less in their own eyes.
+
+> The more of us there are, the easier it is to pull a little less hard.
 
 ## Why it matters
 
-This effect has direct implications for optimal team size. Studies on working groups show that beyond 5-7 people, individual contribution drops significantly. This is one of the reasons agile methodologies (Scrum, etc.) recommend teams of 5-9 people maximum.
+The Ringelmann effect applies to all collective work: adding people to a group increases its output less than we hope.
 
-It also explains why large meetings are unproductive: the more participants, the less each person feels responsible for contributing.
+**Coordination or motivation**: in 1974, Alan Ingham and his colleagues repeated the experiment with fake groups. Blindfolded participants believed they were pulling with others when they were actually pulling alone. Their effort dropped anyway: coordination does not explain everything.
 
-## Concrete examples
+**A robust effect**: Steven Karau and Kipling Williams's meta-analysis (1993), covering 78 studies, confirms social loafing on physical and intellectual tasks alike. It also shows that loafing weakens when each person's contribution is identifiable, when the task is meaningful to those performing it and when they care about their group.
 
-**12-person project**: 3 or 4 members do the majority of the work, with others quietly free-riding on their involvement.
+## Examples
 
-**Large meetings**: in a meeting of 20 attendees, only 3 or 4 voices actually speak.
+**Clapping and shouting** (Latané, Williams and Harkins, 1979): students were asked to clap or shout as loudly as possible, alone or in groups. The noise produced per person decreased as the group grew. Using headphones and fake groups, the researchers showed that about half of this loss came from reduced effort, not just from coordination.
 
-**Creative projects**: the "too many cooks" phenomenon illustrates how multiplying contributors dilutes coherence.
+**Swimming relays** (Williams, Nida, Baca and Latané, 1989): college swimmers swam slower in relays than in individual races when their personal times were not announced, and faster when they were. Making each person's effort visible was enough to reverse the effect.
 
-**Corporate or parliamentary committees**: diffused responsibility leads to structural inaction.
+**Brainstorming** (Diehl and Stroebe, 1987): four people thinking separately come up with more ideas than a group of four thinking together. The main cause is production blocking: while one person speaks, the others wait their turn and forget or drop their ideas.
+
+## Countermeasures
+
+**Make contributions identifiable**: when each person's effort can be seen and evaluated, social loafing drops sharply.
+
+**Give everyone a unique part**: Harkins and Petty (1982) show that the effect disappears when the task is difficult and each member makes a contribution the others cannot provide in their place.
+
+**Keep groups small**: the smaller the group, the more each person's share counts and shows.

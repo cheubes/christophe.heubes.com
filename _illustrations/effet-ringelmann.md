@@ -4,7 +4,7 @@ title: "Effet Ringelmann"
 slug: effet-ringelmann
 category: "Psychologie & Comportement"
 tagline: "Plus le groupe est grand, moins chaque membre contribue."
-description: "Découvert par Maximilien Ringelmann (1913) : l'effort individuel diminue à mesure que la taille du groupe augmente. La dilution de la responsabilité réduit l'implication de chacun."
+description: "Mis en évidence par Maximilien Ringelmann à la fin du XIXe siècle : plus un groupe grandit, moins chacun de ses membres fournit d'effort, par perte de coordination et par baisse de motivation."
 lang: fr
 ref: illustration-effet-ringelmann
 flag: 🇫🇷
@@ -13,22 +13,34 @@ permalink: /illustrations/effet-ringelmann/
 
 ## Définition
 
-L'**effet Ringelmann** est l'une des premières découvertes expérimentales en psychologie sociale. Maximilien Ringelmann demandait à des groupes de tirer sur une corde et mesurait l'effort moyen par personne. Résultat : 1 personne = 100% ; 2 personnes = 93% chacune ; 4 personnes = 77% ; 8 personnes = 49%. L'effort individuel s'effondre à mesure que le groupe grossit.
+L'**effet Ringelmann** désigne la baisse de l'effort individuel à mesure que la taille d'un groupe augmente. Il doit son nom à Maximilien Ringelmann, ingénieur agronome français, qui mesurait dans les années 1880 la force d'hommes tirant sur une corde, seuls ou en groupe. Ses résultats, publiés en 1913, comptent parmi les premières expériences de psychologie sociale.
 
-Deux mécanismes expliquent ce phénomène : la **perte de coordination** (les efforts ne sont pas parfaitement synchronisés) et surtout le **paresseux social** (*social loafing*), chaque individu se dit que les autres feront l'effort à sa place, et réduit inconsciemment le sien.
+Le constat est net : à deux, chacun ne fournit plus que 93 % de sa force individuelle ; à trois, 85 % ; à huit, 49 %. Le groupe de huit tire donc à peu près comme quatre personnes seules.
+
+Ringelmann attribuait cette perte à un défaut de coordination : les efforts ne se synchronisent jamais parfaitement. Les recherches ultérieures ont montré qu'une part importante vient aussi d'une baisse de motivation, appelée paresse sociale (*social loafing*) : dans un groupe, l'effort de chacun se voit moins et compte moins à ses propres yeux.
+
+> Plus on est nombreux, plus il est facile de tirer un peu moins fort.
 
 ## Pourquoi c'est important
 
-Cet effet a des implications directes sur la taille optimale des équipes. Des études sur les groupes de travail montrent qu'au-delà de 5-7 personnes, la contribution individuelle chute significativement. C'est l'une des raisons pour lesquelles les équipes agiles (Scrum, etc.) préconisent des équipes de 5-9 personnes maximum.
+L'effet Ringelmann concerne tout travail collectif : ajouter des personnes à un groupe augmente moins sa production qu'on ne l'espère.
 
-Il explique aussi pourquoi les réunions larges produisent peu : plus il y a de participants, moins chacun se sent responsable de contribuer.
+**Coordination ou motivation** : en 1974, Alan Ingham et ses collègues reprennent l'expérience avec de faux groupes. Les participants, les yeux bandés, croient tirer avec d'autres alors qu'ils tirent seuls. Leur effort baisse quand même : la coordination n'explique pas tout.
 
-## Exemples concrets
+**Un effet robuste** : la méta-analyse de Steven Karau et Kipling Williams (1993), qui porte sur 78 études, confirme la paresse sociale pour des tâches physiques comme intellectuelles. Elle montre aussi qu'elle faiblit quand la contribution de chacun est identifiable, quand la tâche a du sens pour ceux qui l'accomplissent et quand ils tiennent à leur groupe.
 
-**Projet de 12 personnes** : 3 ou 4 membres font la majorité du travail, les autres s'appuient tacitement sur leur implication.
+## Exemples
 
-**Réunions plénières** : dans une réunion de 20 participants, seules 3 ou 4 voix s'expriment réellement.
+**Applaudir et crier** (Latané, Williams et Harkins, 1979) : des étudiants doivent applaudir ou crier le plus fort possible, seuls ou en groupe. Le bruit produit par personne diminue à mesure que le groupe grandit. Grâce à des casques et à de faux groupes, les chercheurs montrent qu'environ la moitié de cette perte vient d'une baisse d'effort, et non de la seule coordination.
 
-**Projets créatifs** : le phénomène « too many cooks » illustre comment la multiplication des contributeurs dilue la cohérence du résultat.
+**Les relais de natation** (Williams, Nida, Baca et Latané, 1989) : des nageurs universitaires nagent moins vite en relais qu'en course individuelle quand leur temps personnel n'est pas annoncé, et plus vite quand il l'est. Rendre l'effort de chacun visible suffit à inverser l'effet.
 
-**Comités d'entreprise ou parlementaires** : la responsabilité diluée mène à l'inaction structurelle.
+**Le brainstorming** (Diehl et Stroebe, 1987) : quatre personnes qui réfléchissent chacune de leur côté produisent davantage d'idées qu'un groupe de quatre qui réfléchit ensemble. La principale cause est le blocage de production : pendant que l'un parle, les autres attendent leur tour et oublient ou abandonnent leurs idées.
+
+## Contre-mesures
+
+**Rendre les contributions identifiables** : quand l'effort de chacun peut être vu et évalué, la paresse sociale diminue fortement.
+
+**Confier à chacun une part unique** : Harkins et Petty (1982) montrent que l'effet disparaît quand la tâche est difficile et que chaque membre apporte une contribution que les autres ne peuvent pas fournir à sa place.
+
+**Garder les groupes petits** : plus le groupe est réduit, plus la part de chacun compte et se voit.
