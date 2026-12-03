@@ -3,8 +3,8 @@ layout: illustration
 title: "Hofstadter's Law"
 slug: loi-hofstadter
 category: "Management & Organizations"
-tagline: "It always takes longer than you expect, even when you take into account Hofstadter's Law."
-description: "Recursive law formulated by Douglas Hofstadter in 1979: duration estimates are systematically too optimistic, even when you try to correct for this bias."
+tagline: "It always takes longer than you expect, even when you account for this law."
+description: "Law stated by Douglas Hofstadter in 1979: durations are underestimated, even when the estimate is corrected to account for it."
 lang: en
 ref: illustration-loi-hofstadter
 flag: 🇬🇧
@@ -13,34 +13,30 @@ permalink: /en/illustrations/loi-hofstadter/
 
 ## Definition
 
-**Hofstadter's Law** was formulated by Douglas Hofstadter in his 1979 book *Gödel, Escher, Bach: An Eternal Golden Braid*. Its defining characteristic: it is self-referential: it applies to itself.
+In 1979, in *Gödel, Escher, Bach*, cognitive scientist Douglas Hofstadter discussed chess-playing computers. In the early days of computing, people predicted that a computer would become world champion within ten years. Ten years later, that day still seemed more than ten years away. The author saw it as an illustration of **Hofstadter's law**, which he stated as: "It always takes longer than you expect, even when you take into account Hofstadter's Law." Deep Blue finally beat Garry Kasparov in 1997.
 
-> "It always takes longer than you expect, even when you take into account Hofstadter's Law."
+The law is deliberately recursive: knowing that you underestimate is not enough to stop underestimating. The correction you add is itself estimated with the same optimism.
 
-This is not simply an observation that "projects run late." It is a stronger claim: **even knowing that you will underestimate, you still underestimate**. The correction of the bias is itself biased.
+> Expecting the delay does not protect you from it.
 
 ## Why it matters
 
-This phenomenon stems from several combined mechanisms:
+**The bias has been measured**: Daniel Kahneman and Amos Tversky named it the "planning fallacy" in 1979. Roger Buehler, Dale Griffin and Michael Ross (1994) asked students when they would finish their theses. They predicted 34 days on average and took 55, and fewer than a third finished by the date they had given.
 
-**Optimism bias**: we naturally overestimate our future capabilities and underestimate upcoming obstacles.
+**Even the worst case is too optimistic**: in the same study, students also gave an estimate for the case where everything went as poorly as it possibly could. It came to 49 days, still short of the actual 55. This is Hofstadter's law in numbers: the safety margin is itself underestimated.
 
-**Planning under ideal conditions**: estimates implicitly assume everything will proceed without interruption, dependencies, ambiguity, or surprises.
+**People look at the plan, not the past**: the same researchers showed that to estimate a duration, people picture how the coming task will unfold rather than recall how long previous tasks actually took.
 
-**The decomposition effect**: breaking a project into subtasks does not solve the problem: each subtask contains Hofstadter's Law within it.
+## Examples
 
-**Recursivity**: attempting to correct estimates by adding a "buffer" is insufficient, because the buffer itself will be consumed by unforeseen events that were themselves underestimated.
+**The Sydney Opera House**: it was supposed to cost seven million Australian dollars. It opened in 1973, ten years late, at about 102 million, more than fourteen times the initial budget.
 
-## Concrete examples
+**Large projects**: economist Bent Flyvbjerg, who has gathered data on thousands of large infrastructure projects, estimates that nine out of ten go over budget. This is not a series of accidents but a regularity.
 
-**Software development**: Hofstadter's Law is almost an industry adage. Software projects are chronically late and over budget, even when teams plan with past overruns in mind.
+## Countermeasures
 
-**Large infrastructure**: the Channel Tunnel, the Sydney Opera House, or the Olympics: almost no major project is delivered on time and within its initial budget.
+**Estimate from the outside**: rather than detailing the plan, look at how long comparable projects actually took, then adjust. This is the "outside view" proposed by Kahneman and Tversky, put into practice by Flyvbjerg as reference class forecasting. The United Kingdom adopted it in 2004 for its large transport projects.
 
-**Writing a book**: authors who estimate "6 months" rarely finish in under 18. And those who revise to 18 months often exceed 30.
+**Beware of flat buffers**: a fixed factor added to the estimate, doubling or tripling it, is exactly the correction the law says is not enough. A buffer is only worth something if it comes from data on real projects.
 
-**Renovation**: no renovation project finishes within the announced timeline or budget, even by experienced professionals.
-
-**Counter-measures**: systematically apply an empirical multiplier (×2 or ×3), plan in short phases with intermediate deliveries, and treat estimates as orders of magnitude rather than commitments.
-
-> Estimating precisely is impossible. Estimating with humility is essential.
+**Deliver in small steps**: short and frequent deliveries regularly confront the estimate with reality and allow it to be adjusted before the gap widens.
