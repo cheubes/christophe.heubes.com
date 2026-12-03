@@ -2,100 +2,39 @@ module.exports = {
   id:          'loi-conway-en',
   title:       "Conway's Law",
   category:    'Engineering & Technology',
-  tagline:     'Systems reflect the communication structure of the organisations that build them.',
-  description: "Formulated by Melvin Conway in 1967: any organisation that designs a system will produce a design whose structure mirrors the organisation's own communication structure.",
+  tagline:     "Systems mirror the communication structure of the organizations that build them.",
+  description: "Stated by Melvin Conway in 1968: an organization that designs a system produces a design that copies its own communication structure.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // ── Node positions (same triangle topology on both sides) ─────────────
-    const L = {
-      top: { x: 300, y: 345 },
-      bl:  { x: 185, y: 545 },
-      br:  { x: 415, y: 545 },
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="start" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
+
+    const mirror = 610;
+
+    // The same tree drawn on both sides of the mirror line: people above, components below
+    const tree = (side, color, node) => {
+      const rootY = mirror + side * 300;
+      const leafY = mirror + side * 150;
+      const branchY = (rootY + leafY) / 2;
+      const leaves = [300, 600, 900];
+      let out = `
+    <line x1="600" y1="${rootY}" x2="600" y2="${branchY}" stroke="${color}" stroke-width="3"/>
+    <line x1="300" y1="${branchY}" x2="900" y2="${branchY}" stroke="${color}" stroke-width="3"/>`;
+      for (const x of leaves) out += `<line x1="${x}" y1="${branchY}" x2="${x}" y2="${leafY}" stroke="${color}" stroke-width="3"/>`;
+      out += node(600, rootY, color);
+      for (const x of leaves) out += node(x, leafY, color);
+      return out;
     };
-    const R = {
-      top: { x: 900, y: 345 },
-      bl:  { x: 785, y: 545 },
-      br:  { x: 1015, y: 545 },
-    };
+    const person = (x, y, color) => `<circle cx="${x}" cy="${y}" r="30" fill="${color}"/>`;
+    const component = (x, y, color) => `<rect x="${x - 60}" y="${y - 26}" width="120" height="52" rx="6" fill="${color}"/>`;
 
-    // ── Vertical separator ────────────────────────────────────────────────
-    const sep = `
-    <line x1="600" y1="115" x2="600" y2="876"
-          stroke="${p.muted}" stroke-width="1" opacity="0.18"/>`;
-
-    // ── Panel headers ─────────────────────────────────────────────────────
-    const headers = `
-    <text x="300" y="170" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="18"
-          letter-spacing="2.5" fill="${p.muted}">ORGANISATION</text>
-    <text x="900" y="170" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="18"
-          letter-spacing="2.5" fill="${p.gold}">ARCHITECTURE</text>`;
-
-    // ── Edges — drawn first, behind nodes ─────────────────────────────────
-    //   Identical topology on both panels (complete triangle)
-    const edgeLine = (a, b, col, op) =>
-      `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"
-             stroke="${col}" stroke-width="1.5" opacity="${op}"/>`;
-
-    const edges = `
-    ${edgeLine(L.top, L.bl, p.gold,      0.30)}
-    ${edgeLine(L.top, L.br, p.gold,      0.30)}
-    ${edgeLine(L.bl,  L.br, p.gold,      0.30)}
-    ${edgeLine(R.top, R.bl, p.goldLight, 0.28)}
-    ${edgeLine(R.top, R.br, p.goldLight, 0.28)}
-    ${edgeLine(R.bl,  R.br, p.goldLight, 0.28)}`;
-
-    // ── Left nodes: circles (human teams) ────────────────────────────────
-    const rL = 36;
-    const circleNode = (pos, label) => `
-    <circle cx="${pos.x}" cy="${pos.y}" r="${rL}"
-            fill="${p.gold}" fill-opacity="0.15"
-            stroke="${p.gold}" stroke-width="1.5" stroke-opacity="0.58"/>
-    <text x="${pos.x}" y="${pos.y + 5}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="13"
-          letter-spacing="1.2" fill="${p.text}">${label}</text>`;
-
-    const leftNodes = circleNode(L.top, 'PM')
-                    + circleNode(L.bl,  'FRONT')
-                    + circleNode(L.br,  'BACK');
-
-    // ── Right nodes: rounded rectangles (system components) ───────────────
-    const rw = 84, rh = 38;
-    const rectNode = (pos, label) => `
-    <rect x="${pos.x - rw / 2}" y="${pos.y - rh / 2}"
-          width="${rw}" height="${rh}" rx="8"
-          fill="${p.goldLight}" fill-opacity="0.12"
-          stroke="${p.goldLight}" stroke-width="1.5" stroke-opacity="0.48"/>
-    <text x="${pos.x}" y="${pos.y + 5}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="13"
-          letter-spacing="1.2" fill="${p.text}">${label}</text>`;
-
-    const rightNodes = rectNode(R.top, 'PORTAL')
-                     + rectNode(R.bl,  'WEB')
-                     + rectNode(R.br,  'API');
-
-    // ── Contextual labels below each panel ────────────────────────────────
-    const botLabels = `
-    <text x="300" y="634" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="14"
-          letter-spacing="1" fill="${p.muted}" opacity="0.50">team communication</text>
-    <text x="900" y="634" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="14"
-          letter-spacing="1" fill="${p.muted}" opacity="0.50">system interfaces</text>`;
-
-    // ── Central legend ────────────────────────────────────────────────────
-    const centerLegend = `
-    <line x1="448" y1="448" x2="570" y2="448"
-          stroke="${p.muted}" stroke-width="1" stroke-dasharray="5,4" opacity="0.28"/>
-    <line x1="630" y1="448" x2="752" y2="448"
-          stroke="${p.muted}" stroke-width="1" stroke-dasharray="5,4" opacity="0.28"/>
-    <text x="600" y="453" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="2" fill="${p.muted}" opacity="0.45">MIRRORS</text>`;
-
-    return sep + headers + edges + leftNodes + rightNodes + centerLegend + botLabels;
+    return `
+    ${tree(-1, p.muted, person)}
+    <line x1="160" y1="${mirror}" x2="1040" y2="${mirror}" stroke="${p.text}" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.6"/>
+    ${tree(1, p.gold, component)}
+    ${label(160, mirror - 24, 'THE ORGANIZATION', p.muted, 16, 500)}
+    ${label(160, mirror + 40, 'THE SYSTEM', p.gold, 16, 500)}`;
   },
 };
