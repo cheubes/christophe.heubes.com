@@ -4,7 +4,7 @@ title: "Hick's Law"
 slug: loi-hick
 category: "Psychology & Behavior"
 tagline: "The more choices, the longer the decision takes."
-description: "Law formulated by William Edmund Hick in 1952: decision time grows logarithmically with the number of available options."
+description: "Law stated by psychologist William Edmund Hick in 1952: the time it takes to choose between several options grows with the logarithm of their number."
 lang: en
 ref: illustration-loi-hick
 flag: 🇬🇧
@@ -13,36 +13,30 @@ permalink: /en/illustrations/loi-hick/
 
 ## Definition
 
-**Hick's Law** (or the Hick-Hyman Law) was formalised in 1952 by British psychologist William Edmund Hick, then independently confirmed by Ray Hyman. It expresses the relationship between the number of available options and the time needed to make a decision:
+In 1952, British psychologist William Edmund Hick measured the reaction time of subjects facing ten lamps arranged in a circle, with their fingers resting on ten keys. As soon as a lamp lit up, they had to release the matching key. By varying the number of lamps in play, Hick found that reaction time does not grow in proportion to the number of options but with its logarithm. The following year, Ray Hyman showed that this time follows the amount of information to be processed, including when the options are not equally likely. The result has since been known as **Hick's law**, or the Hick-Hyman law.
 
-> T = b × log₂(n + 1)
+It is often written T = a + b × log₂(n + 1), where n is the number of options, a the time that does not depend on the choice and b a measured constant. In practice, each doubling of the number of options adds roughly the same time: going from two to four options costs about as much as going from eight to sixteen.
 
-where T is reaction time, n is the number of stimuli or alternatives, and b is an empirical constant.
-
-The relationship is **logarithmic**: doubling the number of choices does not double decision time, but adds a fixed amount. In practice, cognitive saturation sets in very quickly.
+> Twice the choices is not twice the time: it is one more step.
 
 ## Why it matters
 
-Hick's Law is fundamental to interface design, UX, and strategy:
+**The law holds for simple, familiar choices**: it describes the case where each option and its matching response are known in advance, as in Hick's experiment. Faced with an unfamiliar list, you first have to read the options, and that reading time adds to the time of the choice.
 
-**In design**: each additional option in a menu slows the user down. A 16-item menu takes far more than double the time of a 2-item menu. The best interfaces limit the number of simultaneous choices.
+**It argues for breadth over depth**: since time grows with the logarithm of the number of options, a single screen of sixteen choices takes less time than four successive screens of two choices. Splitting a decision into steps does not make it faster, quite the opposite.
 
-**In sales**: too many options paralyse the buyer. Studies on the "paradox of choice" (Barry Schwartz) show that excessive offerings reduce conversions, customers leave without buying.
+**It is not the "paradox of choice"**: Hick's law measures a reaction time, not the willingness to choose. The idea that too many options discourage people belongs to another mechanism and another body of research.
 
-**In emergencies**: in critical situations (cockpit, resuscitation room, power plant control room), too much simultaneous information dangerously increases reaction time.
+## Examples
 
-**In strategy**: a company with 12 priorities has none. Reducing options frees up cognitive bandwidth.
+**Touch screen menus**: Thomas Landauer and Daniel Nachbar (1985) presented the same set of items in menus of varying breadth, and therefore varying depth. The time spent on each screen followed Hick's law, and the broadest menus let people reach the target item fastest.
 
-## Concrete examples
+**Jams**: in an upscale grocery store, Sheena Iyengar and Mark Lepper (2000) observed that 30% of customers who stopped at a display of six jams bought a jar, against 3% at a display of twenty-four. The study popularized the idea of "choice overload". But a meta-analysis of 50 experiments (Benjamin Scheibehenne, Rainer Greifeneder and Peter Todd, 2010) found a mean effect of virtually zero: overload sometimes occurs, but no one can reliably predict when.
 
-**Netflix**: the paradox of choice is well-documented on streaming platforms, the more content available, the harder users find it to choose, spending more time scrolling than watching.
+## Countermeasures
 
-**Restaurant menus**: starred restaurants generally offer fewer options than family chains. This is no accident, perceived quality increases with selectivity.
+**Offer a default option**: it spares the choice to those who have no reason to choose otherwise.
 
-**Forms**: each additional field in a form reduces completion rates. Hick's Law justifies "progressive disclosure" approaches that hide advanced options.
+**Group rather than stack**: gather options into categories visible on the same screen rather than hiding them in successive submenus.
 
-**Self-service checkouts**: the number of steps on a touchscreen is directly correlated with user errors and frustration.
-
-**Counter-measures**: group options into categories (chunking), hide secondary options, order choices by frequency of use, and always offer a clear default option.
-
-> Simplifying means deciding on behalf of others. Not simplifying forces that work onto them.
+**Order by usage**: put the most frequent options first, in a stable order. Habit then turns searching into a familiar choice, the very case where Hick's law applies.
