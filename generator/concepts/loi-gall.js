@@ -2,90 +2,45 @@
 
 module.exports = {
   id:          'loi-gall',
-  title:       'Loi de Gall',
+  title:       "Loi de Gall",
   category:    'Ingénierie & Technologie',
-  tagline:     "Tout système complexe qui fonctionne a évolué depuis un système simple qui fonctionnait.",
-  description: "Loi de John Gall (Systemantics, 1975) : un système complexe conçu directement comme tel est voué à l'échec. La complexité fonctionnelle émerge toujours d'une simplicité fonctionnelle.",
+  tagline:     "Un système complexe qui fonctionne est né d'un système simple qui fonctionnait.",
+  description: "Maxime de John Gall (Systemantics, 1975) : les systèmes complexes qui fonctionnent sont issus de systèmes simples qui fonctionnaient, et ceux conçus complexes d'emblée ne fonctionnent pas.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // TOP path (gold): Simple → grow → grow → Complex ✓
-    const ty = 360;
-    const steps = [
-      { x: 195, r: 28, label: 'v1', sublabel: 'simple' },
-      { x: 410, r: 38, label: 'v2', sublabel: '' },
-      { x: 645, r: 50, label: 'v3', sublabel: '' },
-      { x: 905, r: 65, label: 'vN', sublabel: 'complexe' },
-    ];
+    const label = (x, y, text, color, size, weight, anchor = 'middle') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
+    const check = (x, y) =>
+      `<path d="M${x - 10},${y} l7,8 l14,-16" fill="none" stroke="${p.gold}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const cross = (x, y) =>
+      `<path d="M${x - 9},${y - 9} l18,18 M${x + 9},${y - 9} l-18,18" stroke="${p.muted}" stroke-width="3.5" stroke-linecap="round"/>`;
 
-    let topPath = `
-    <text x="600" y="${ty - 90}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="14"
-          letter-spacing="2" fill="${p.gold}" opacity="0.52">ÉVOLUTION DEPUIS LA SIMPLICITÉ</text>`;
+    const grownY = 470;
+    const bigBangY = 760;
 
-    for (let i = 0; i < steps.length - 1; i++) {
-      const a = steps[i], b = steps[i + 1];
-      const ax = a.x + a.r + 4, bx = b.x - b.r - 12;
-      topPath += `
-      <line x1="${ax}" y1="${ty}" x2="${bx}" y2="${ty}"
-            stroke="${p.gold}" stroke-width="2" opacity="0.50"/>
-      <polygon points="${bx},${ty - 6} ${bx},${ty + 6} ${bx + 12},${ty}"
-               fill="${p.gold}" opacity="0.50"/>`;
-    }
+    // Grown: six versions, each one larger and each one working
+    let grown = `<line x1="180" y1="${grownY}" x2="1020" y2="${grownY}" stroke="${p.gold}" stroke-width="3"/>`;
+    const positions = [220, 380, 540, 700, 860, 1000];
+    positions.forEach((x, i) => {
+      const r = 12 + i * 5;
+      grown += `<circle cx="${x}" cy="${grownY}" r="${r}" fill="${p.gold}"/>`;
+      grown += check(x, grownY - r - 26);
+      grown += label(x, grownY + r + 34, `v${i + 1}`, p.text, 15, 400);
+    });
 
-    for (let i = 0; i < steps.length; i++) {
-      const s = steps[i];
-      const isLast = i === steps.length - 1;
-      topPath += `
-      <circle cx="${s.x}" cy="${ty}" r="${s.r}"
-              fill="${p.gold}" fill-opacity="${isLast ? '0.18' : '0.10'}"
-              stroke="${p.gold}" stroke-width="${isLast ? '2.5' : '1.8'}" opacity="${isLast ? '0.80' : '0.55'}"/>
-      <text x="${s.x}" y="${ty + 5}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="${isLast ? '15' : '13'}"
-            fill="${p.gold}" opacity="${isLast ? '0.80' : '0.60'}">${s.label}</text>`;
-      if (s.sublabel) {
-        topPath += `
-        <text x="${s.x}" y="${ty + s.r + 22}" text-anchor="middle"
-              font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-              letter-spacing="1" fill="${p.gold}" opacity="0.45">${s.sublabel}</text>`;
-      }
-    }
+    // Big bang: nothing until a single full-size version that does not work
+    const bigBang = `
+    <line x1="180" y1="${bigBangY}" x2="963" y2="${bigBangY}" stroke="${p.muted}" stroke-width="3" stroke-dasharray="6 8"/>
+    <circle cx="1000" cy="${bigBangY}" r="37" fill="none" stroke="${p.muted}" stroke-width="3"/>
+    ${cross(1000, bigBangY - 70)}
+    ${label(1000, bigBangY + 72, 'v1', p.text, 15, 400)}`;
 
-    // ✓ mark
-    topPath += `
-    <text x="${steps[3].x}" y="${ty - steps[3].r - 18}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="22"
-          fill="${p.gold}" opacity="0.75">✓ FONCTIONNE</text>`;
-
-    // BOTTOM path (muted): complex from scratch → FAILS
-    const by = 680;
-    const botPath = `
-    <text x="490" y="${by - 55}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="14"
-          letter-spacing="2" fill="${p.muted}" opacity="0.40">CONÇU DIRECTEMENT COMPLEXE</text>
-    <rect x="185" y="${by - 55}" width="560" height="100" rx="14"
-          fill="${p.muted}" fill-opacity="0.05" stroke="${p.muted}" stroke-width="1.5" opacity="0.30"
-          stroke-dasharray="5 4"/>
-    <text x="465" y="${by - 8}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="2" fill="${p.muted}" opacity="0.40">SYSTÈME COMPLEXE</text>
-    <text x="465" y="${by + 18}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          fill="${p.muted}" opacity="0.28">conçu d'emblée comme tel</text>
-    <line x1="757" y1="${by - 8}" x2="840" y2="${by - 8}"
-          stroke="${p.muted}" stroke-width="2" opacity="0.28"/>
-    <polygon points="840,${by - 14} 840,${by - 2} 854,${by - 8}"
-             fill="${p.muted}" opacity="0.28"/>
-    <text x="905" y="${by - 16}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="22"
-          fill="${p.muted}" opacity="0.38">✗ ÉCHOUE</text>`;
-
-    // Separator line
-    const sep = `
-    <line x1="185" y1="${(ty + by) / 2 - 10}" x2="1015" y2="${(ty + by) / 2 - 10}"
-          stroke="${p.muted}" stroke-width="1" opacity="0.12" stroke-dasharray="4 6"/>`;
-
-    return topPath + sep + botPath;
+    return `
+    ${grown}
+    ${bigBang}
+    ${label(180, grownY - 110, 'CHAQUE VERSION MARCHE', p.gold, 16, 500, 'start')}
+    ${label(180, bigBangY - 110, 'TOUT EN UNE VERSION', p.muted, 16, 500, 'start')}`;
   },
 };
