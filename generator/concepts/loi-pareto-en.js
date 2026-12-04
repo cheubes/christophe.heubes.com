@@ -2,100 +2,46 @@ module.exports = {
   id:          'loi-pareto-en',
   title:       "Pareto's Law",
   category:    'Economics & Incentives',
-  tagline:     '20% of causes produce 80% of effects.',
-  description: "A small number of actions account for the majority of results. Identifying that leverage changes how you prioritise effort.",
+  tagline:     "20% of causes produce 80% of effects.",
+  description: "Principle named by Joseph Juran after economist Vilfredo Pareto: a minority of causes often produces the majority of effects.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // ── Columns ───────────────────────────────────────────────────────────
-    const lx = 350;    // left column centre  (causes)
-    const rx = 850;    // right column centre (effects)
-    const bw = 110;    // half column width
+    const label = (x, y, text, color, size, weight, anchor = 'start') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    // ── Block heights (total = 640px, y=185 to y=825) ────────────────────
-    const top    = 185;
-    const bottom = 825;
-    const total  = bottom - top;   // 640
+    // Two strips of a hundred cells each, aligned on the same edge
+    const x0 = 160;
+    const width = 880;
+    const columns = 25;
+    const rows = 4;
+    const gap = 6;
+    const cell = (width - (columns - 1) * gap) / columns;
+    const stripHeight = rows * cell + (rows - 1) * gap;
+    const strip = (y, highlighted) => {
+      let out = '';
+      for (let i = 0; i < 100; i++) {
+        const column = Math.floor(i / rows);
+        const row = i % rows;
+        const lit = i < highlighted;
+        out += `<rect x="${(x0 + column * (cell + gap)).toFixed(1)}" y="${(y + row * (cell + gap)).toFixed(1)}" width="${cell.toFixed(1)}" height="${cell.toFixed(1)}" rx="3" fill="${lit ? p.gold : p.muted}" opacity="${lit ? 1 : 0.35}"/>`;
+      }
+      return out;
+    };
 
-    const smallH = Math.round(total * 0.20);  // 128 px → 20 %
-    const largeH = total - smallH;            // 512 px → 80 %
+    const causesY = 380;
+    const effectsY = 680;
+    const causesMiddle = x0 + (5 * (cell + gap) - gap) / 2;
+    const effectsMiddle = x0 + (20 * (cell + gap) - gap) / 2;
 
-    // Left column: small gold block (20%) on top, large muted block (80%) below
-    const lGoldTop  = top;
-    const lGoldBot  = top + smallH;
-    const lMutedTop = lGoldBot;
-
-    // Right column: large gold block (80%) on top, small muted block (20%) below
-    const rGoldTop  = top;
-    const rGoldBot  = top + largeH;
-    const rMutedTop = rGoldBot;
-
-    // ── Vertical separator ────────────────────────────────────────────────
-    const sep = `
-    <line x1="600" y1="115" x2="600" y2="876"
-          stroke="${p.muted}" stroke-width="1" opacity="0.18"/>`;
-
-    // ── Column headers ────────────────────────────────────────────────────
-    const headers = `
-    <text x="${lx}" y="156" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="21"
-          letter-spacing="2" fill="${p.muted}">CAUSES</text>
-    <text x="${rx}" y="156" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="21"
-          letter-spacing="2" fill="${p.muted}">EFFECTS</text>`;
-
-    // ── Left bars ─────────────────────────────────────────────────────────
-    const leftBars = `
-    <!-- Gold 20 % block (minority causes) -->
-    <rect x="${lx - bw}" y="${lGoldTop}" width="${bw * 2}"
-          height="${smallH}" rx="8"
-          fill="${p.gold}" opacity="0.90"/>
-    <!-- Muted 80 % block -->
-    <rect x="${lx - bw}" y="${lMutedTop}" width="${bw * 2}"
-          height="${largeH}" rx="8"
-          fill="${p.muted}" opacity="0.22"/>`;
-
-    // ── Right bars ────────────────────────────────────────────────────────
-    const rightBars = `
-    <!-- Gold 80 % block (majority effects) -->
-    <rect x="${rx - bw}" y="${rGoldTop}" width="${bw * 2}"
-          height="${largeH}" rx="8"
-          fill="${p.gold}" opacity="0.90"/>
-    <!-- Muted 20 % block -->
-    <rect x="${rx - bw}" y="${rMutedTop}" width="${bw * 2}"
-          height="${smallH}" rx="8"
-          fill="${p.muted}" opacity="0.22"/>`;
-
-    // ── Percentage labels ─────────────────────────────────────────────────
-    const pctLabels = `
-    <!-- 20% inside left gold block -->
-    <text x="${lx}" y="${lGoldTop + smallH / 2 + 20}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="52"
-          fill="${p.bg}">20%</text>
-    <!-- 80% inside right gold block -->
-    <text x="${rx}" y="${rGoldTop + largeH / 2 + 20}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="52"
-          fill="${p.bg}">80%</text>`;
-
-    // ── Curved arrow: 20% left → 80% right ───────────────────────────────
-    const arrowY1 = lGoldTop + smallH / 2;   // ≈ 249
-    const arrowY2 = rGoldTop + largeH / 2;   // ≈ 441
-
-    const arrow = `
-    <defs>
-      <marker id="ah" markerWidth="10" markerHeight="7"
-              refX="9" refY="3.5" orient="auto">
-        <polygon points="0 0, 10 3.5, 0 7" fill="${p.gold}" opacity="0.80"/>
-      </marker>
-    </defs>
-    <path d="M ${lx + bw + 10},${arrowY1}
-             C 600,${arrowY1} 600,${arrowY2}
-               ${rx - bw - 10},${arrowY2}"
-          fill="none" stroke="${p.gold}" stroke-width="2.5"
-          stroke-dasharray="8,5" opacity="0.70"
-          marker-end="url(#ah)"/>`;
-
-    return sep + headers + leftBars + rightBars + pctLabels + arrow;
+    return `
+    ${strip(causesY, 20)}
+    ${strip(effectsY, 80)}
+    <path d="M${causesMiddle.toFixed(1)},${(causesY + stripHeight + 55).toFixed(1)} C${causesMiddle.toFixed(1)},600 ${effectsMiddle.toFixed(1)},560 ${effectsMiddle.toFixed(1)},${effectsY - 14}" fill="none" stroke="${p.gold}" stroke-width="2" stroke-dasharray="5 6"/>
+    ${label(x0, causesY - 30, 'CAUSES', p.muted, 15, 500)}
+    ${label(x0, effectsY - 30, 'EFFECTS', p.muted, 15, 500)}
+    ${label(causesMiddle.toFixed(1), causesY + stripHeight + 40, '20%', p.gold, 18, 700, 'middle')}
+    ${label(effectsMiddle.toFixed(1), effectsY + stripHeight + 40, '80%', p.gold, 18, 700, 'middle')}`;
   },
 };
