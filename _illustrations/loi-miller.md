@@ -3,8 +3,8 @@ layout: illustration
 title: "Loi de Miller"
 slug: loi-miller
 category: "Psychologie & Comportement"
-tagline: "La mémoire de travail ne retient que 7 ± 2 éléments à la fois."
-description: "Principe formulé par George Miller en 1956 : la capacité de la mémoire de travail humaine est limitée à environ sept éléments, avec une variation de plus ou moins deux."
+tagline: "La mémoire de travail ne retient qu'une poignée d'éléments à la fois."
+description: "Idée tirée de l'article de George Miller (1956) : la mémoire immédiate est limitée à quelques blocs d'information, et regrouper l'information en blocs permet d'en retenir davantage."
 lang: fr
 ref: illustration-loi-miller
 flag: 🇫🇷
@@ -13,36 +13,36 @@ permalink: /illustrations/loi-miller/
 
 ## Définition
 
-Dans son article *The Magical Number Seven, Plus or Minus Two* (1956), le psychologue américain George Miller met en évidence une contrainte fondamentale du traitement cognitif humain :
+En 1956, le psychologue américain George Miller publie un article au titre devenu célèbre : "The Magical Number Seven, Plus or Minus Two". Il y rapproche deux séries d'expériences. Quand on demande de classer des sons ou des couleurs selon leur intensité, on distingue sans erreur environ sept niveaux. Quand on demande de répéter une liste de chiffres ou de mots, on en retient environ sept. Miller s'amuse d'être "persécuté par un nombre entier", mais conclut qu'il ne s'agit sans doute que d'"une pernicieuse coïncidence pythagoricienne".
 
-> La mémoire de travail peut gérer en moyenne **7 ± 2 éléments simultanément**.
+Son véritable apport est ailleurs. La mémoire immédiate ne se mesure pas en quantité d'information, mais en nombre de blocs ("chunks"). Un bloc peut être un chiffre, un mot ou une expression familière : en regroupant l'information en blocs qui ont du sens, on en retient bien davantage. C'est ce qu'on appelle aujourd'hui la **loi de Miller**.
 
-Cette limite s'applique à des "chunks" (blocs d'information), pas à des unités atomiques : un chunk peut être un chiffre, un mot, un concept, ou même une phrase : selon le niveau d'expertise du sujet. Un expert en échecs peut mémoriser une position entière comme un seul chunk.
-
-La clé n'est donc pas le volume brut d'information, mais le **nombre d'unités cognitives actives simultanément**.
+> On ne retient pas plus de choses, on retient moins de blocs.
 
 ## Pourquoi c'est important
 
-Cette limite est universelle et indépendante de l'intelligence. Elle contraint la conception de tout système destiné à être utilisé ou compris par des humains :
+**La mémoire de travail est un goulot d'étranglement** : comprendre une phrase, suivre un raisonnement ou faire un calcul de tête suppose de garder plusieurs éléments en tête en même temps. Au-delà de quelques blocs, des éléments se perdent.
 
-**En design d'interface** : les menus ne devraient pas dépasser 7 ± 2 éléments. Les tableaux de bord avec plus de 9 indicateurs saturent la mémoire de travail et dégradent les décisions.
+**Le regroupement change tout** : la limite ne porte pas sur l'information, mais sur sa forme. Ce qui paraît impossible à retenir en vrac devient facile une fois organisé en blocs familiers.
 
-**En communication** : un slide de présentation avec 12 messages en bullet-points oblige l'audience à faire un effort cognitif excessif, et à retenir moins. Le principe "une idée par slide" découle directement de Miller.
+## Exemples
 
-**En pédagogie** : les enseignants et formateurs efficaces séquencent l'information en petits blocs, avec des pauses et récapitulatifs, pour respecter la limite de la mémoire de travail.
+**Le recodage** : dans son article, Miller décrit un sujet qui s'entraîne à regrouper des chiffres binaires et à les recoder en chiffres ordinaires. Il retient ainsi quarante chiffres binaires à la suite sans erreur, bien au-delà de ce que permettrait la mémoire brute.
 
-**En management** : un manager qui suit simultanément plus de 7 projets ou 7 collaborateurs directs opère au-delà de sa capacité cognitive optimale.
+**Les joueurs d'échecs** : William Chase et Herbert Simon (1973) ont montré qu'un maître reproduit de mémoire une position tirée d'une vraie partie bien mieux qu'un débutant. Mais face à des pièces disposées au hasard, son avantage disparaît presque. Il ne retient pas des pièces, il retient des configurations familières.
 
-## Exemples concrets
+**Les numéros de téléphone** : un numéro de dix chiffres se retient mal en vrac, mais bien en cinq paires.
 
-**Les numéros de téléphone** : partout dans le monde, les numéros sont formatés en groupes de 2 à 4 chiffres, précisément pour les rendre mémorisables en chunks.
+## Limites
 
-**Les codes postaux et IBAN** : même logique de découpage en blocs pour respecter la limite de Miller.
+**Le chiffre sept ne tient pas** : en reprenant de nombreuses expériences, Nelson Cowan (2001) estime la capacité réelle de la mémoire de travail à environ quatre blocs. Il voit dans le "sept" de Miller une estimation grossière et un procédé rhétorique plus qu'une véritable limite.
 
-**Les listes de courses** : au-delà de 7 éléments, nous avons recours à un papier ou une app, non par paresse, mais parce que la mémoire de travail est saturée.
+**Le mythe des menus à sept éléments** : la règle selon laquelle un menu ne devrait pas dépasser sept options se réclame souvent de Miller. Son article ne parle pas d'interfaces, et un menu affiché à l'écran n'a pas besoin d'être mémorisé. La [loi de Hick](/illustrations/loi-hick/) plaide même pour des menus larges plutôt que profonds.
 
-**Les interfaces tactiles** : une barre d'onglets iOS est limitée à 5 éléments, une toolbar Android à 5-6. Ce choix est délibéré.
+## Contre-mesures
 
-**Contre-mesures** : regrouper l'information en chunks significatifs, limiter les listes et menus à 5-7 éléments, utiliser des hiérarchies pour différer les détails, et exploiter la mémoire externe (écrit, visuel) pour désallouer la mémoire de travail.
+**Découper en blocs qui ont du sens** : regrouper l'information selon une logique que le lecteur reconnaît, plutôt que de la présenter en vrac.
 
-> La mémoire de travail n'est pas une banque de données. C'est un espace de traitement, limité et précieux.
+**Mettre par écrit** : noter ce qu'on n'a pas besoin de retenir, pour libérer la mémoire de travail.
+
+**Limiter ce qu'il faut garder en tête, pas ce qu'on affiche** : une consigne qui oblige à retenir six informations pour agir est fragile. Un écran qui en affiche vingt ne l'est pas forcément.

@@ -3,8 +3,8 @@ layout: illustration
 title: "Miller's Law"
 slug: loi-miller
 category: "Psychology & Behavior"
-tagline: "Working memory can only hold 7 ± 2 items at once."
-description: "Principle formulated by George Miller in 1956: the capacity of human working memory is limited to approximately seven items, with a variation of plus or minus two."
+tagline: "Working memory can only hold a handful of items at once."
+description: "Idea drawn from George Miller's 1956 article: immediate memory is limited to a few chunks of information, and grouping information into chunks lets us hold more of it."
 lang: en
 ref: illustration-loi-miller
 flag: 🇬🇧
@@ -13,36 +13,36 @@ permalink: /en/illustrations/loi-miller/
 
 ## Definition
 
-In his paper *The Magical Number Seven, Plus or Minus Two* (1956), American psychologist George Miller identified a fundamental constraint of human cognitive processing:
+In 1956, American psychologist George Miller published an article with a title that became famous: "The Magical Number Seven, Plus or Minus Two". In it he brought together two series of experiments. When people are asked to classify sounds or colors by intensity, they can tell about seven levels apart without error. When asked to repeat a list of digits or words, they remember about seven. Miller joked about being "persecuted by an integer" but concluded that it was probably only "a pernicious, Pythagorean coincidence".
 
-> Working memory can handle an average of **7 ± 2 items simultaneously**.
+His real contribution lies elsewhere. Immediate memory is not measured in amounts of information but in number of chunks. A chunk can be a digit, a word or a familiar phrase: by grouping information into meaningful chunks, we can hold far more of it. This is what is now called **Miller's law**.
 
-This limit applies to "chunks" (units of information), not atomic units: a chunk may be a digit, a word, a concept, or even a phrase: depending on the subject's level of expertise. A chess expert can memorise an entire position as a single chunk.
-
-The key is therefore not the raw volume of information, but the **number of active cognitive units at any one time**.
+> You don't remember more things, you remember fewer chunks.
 
 ## Why it matters
 
-This limit is universal and independent of intelligence. It constrains the design of any system intended to be used or understood by humans:
+**Working memory is a bottleneck**: understanding a sentence, following an argument or doing mental arithmetic means keeping several items in mind at once. Beyond a few chunks, items get lost.
 
-**In interface design**: menus should not exceed 7 ± 2 items. Dashboards with more than 9 indicators saturate working memory and degrade decision-making.
+**Grouping changes everything**: the limit is not on information but on its form. What seems impossible to remember as a jumble becomes easy once organized into familiar chunks.
 
-**In communication**: a presentation slide with 12 bullet-pointed messages forces the audience into excessive cognitive effort, and they remember less. The "one idea per slide" principle follows directly from Miller.
+## Examples
 
-**In teaching**: effective teachers and trainers sequence information into small blocks, with pauses and summaries, to respect the limits of working memory.
+**Recoding**: in his article, Miller describes a subject who trained himself to group binary digits and recode them into ordinary digits. He could then repeat forty binary digits in a row without error, far beyond what raw memory would allow.
 
-**In management**: a manager simultaneously tracking more than 7 projects or 7 direct reports is operating beyond their optimal cognitive capacity.
+**Chess players**: William Chase and Herbert Simon (1973) showed that a master reproduces a position from a real game from memory much better than a beginner. But faced with pieces placed at random, the master's advantage nearly disappears. Masters don't remember pieces, they remember familiar patterns.
 
-## Concrete examples
+**Phone numbers**: a ten-digit number is hard to remember as a string but easy in three groups.
 
-**Phone numbers**: worldwide, numbers are formatted in groups of 2 to 4 digits, precisely to make them memorable as chunks.
+## Limits
 
-**Postal codes and IBANs**: the same block-grouping logic applies, respecting Miller's limit.
+**The number seven does not hold**: reviewing many experiments, Nelson Cowan (2001) estimated the real capacity of working memory at about four chunks. He sees Miller's "seven" as a rough estimate and a rhetorical device rather than a true limit.
 
-**Shopping lists**: beyond 7 items, we reach for paper or an app, not out of laziness, but because working memory is saturated.
+**The myth of seven-item menus**: the rule that a menu should not exceed seven options is often attributed to Miller. His article says nothing about interfaces, and a menu shown on screen does not need to be memorized. [Hick's law](/en/illustrations/loi-hick/) even argues for broad rather than deep menus.
 
-**Touch interfaces**: an iOS tab bar is limited to 5 elements, an Android toolbar to 5-6. This is a deliberate choice.
+## Countermeasures
 
-**Counter-measures**: group information into meaningful chunks, limit lists and menus to 5-7 items, use hierarchies to defer details, and exploit external memory (writing, visuals) to offload working memory.
+**Chunk information meaningfully**: group information according to a logic the reader recognizes rather than presenting it as a jumble.
 
-> Working memory is not a database. It is a processing space: limited and precious.
+**Write it down**: note what you don't need to remember, to free up working memory.
+
+**Limit what must be held in mind, not what is displayed**: an instruction that requires remembering six pieces of information to act is fragile. A screen that shows twenty is not necessarily so.
