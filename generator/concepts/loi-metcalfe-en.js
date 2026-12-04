@@ -5,94 +5,42 @@ module.exports = {
   title:       "Metcalfe's Law",
   category:    'Engineering & Technology',
   tagline:     "The value of a network grows as the square of its number of users.",
-  description: "Law formulated by Robert Metcalfe: the value of a network is proportional to the square of the number of its users (n²), creating exponential network effects.",
+  description: "Idea put forward by Robert Metcalfe in the early 1980s: the cost of a network grows with its number of users, its value with the square of that number.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // Graph area
-    const gx0 = 200, gx1 = 990, gy0 = 195, gy1 = 520;
-    const maxN = 8;
-    const toX  = n => gx0 + (n - 1) * (gx1 - gx0) / (maxN - 1);
-    const toYL = n => gy1 - (gy1 - gy0) * n / maxN;
-    const toYQ = n => gy1 - (gy1 - gy0) * (n * n) / (maxN * maxN);
+    const label = (x, y, text, color, size, weight, anchor = 'middle') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    // Axes
-    const axes = `
-    <line x1="${gx0}" y1="${gy1}" x2="${gx1 + 20}" y2="${gy1}"
-          stroke="${p.muted}" stroke-width="1.5" opacity="0.28"/>
-    <line x1="${gx0}" y1="${gy1 + 5}" x2="${gx0}" y2="${gy0 - 10}"
-          stroke="${p.muted}" stroke-width="1.5" opacity="0.28"/>
-    <text x="${gx1 + 30}" y="${gy1 + 6}" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-size="12" fill="${p.muted}" opacity="0.35">n</text>
-    <text x="${gx0}" y="${gy0 - 18}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-size="12" fill="${p.muted}" opacity="0.35">value</text>`;
+    // Metcalfe's slide: cost grows with the number of users, value with its square
+    const x0 = 200;
+    const y0 = 860;
+    const width = 800;
+    const height = 540;
+    const xAt = (t) => x0 + t * width;
+    const yAt = (v) => y0 - v * height;
+    const cost = (t) => 0.08 + 0.54 * t;
+    const value = (t) => t * t;
+    // Critical mass: where value catches up with cost
+    const critical = (0.54 + Math.sqrt(0.54 * 0.54 + 4 * 0.08)) / 2;
 
-    // X-axis ticks
-    let ticks = '';
-    for (let n = 1; n <= maxN; n++) {
-      ticks += `
-      <line x1="${toX(n)}" y1="${gy1}" x2="${toX(n)}" y2="${gy1 + 6}"
-            stroke="${p.muted}" stroke-width="1" opacity="0.22"/>
-      <text x="${toX(n)}" y="${gy1 + 20}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-size="12" fill="${p.muted}" opacity="0.30">${n}</text>`;
+    let valuePath = '';
+    for (let t = 0; t <= 1.0001; t += 0.02) {
+      valuePath += `${valuePath ? 'L' : 'M'}${xAt(t).toFixed(1)},${yAt(value(t)).toFixed(1)} `;
     }
 
-    // Linear curve (muted)
-    const linearPts = Array.from({ length: maxN }, (_, i) => `${toX(i + 1)},${toYL(i + 1)}`).join(' ');
-    const linear = `<polyline points="${linearPts}" fill="none"
-      stroke="${p.muted}" stroke-width="2" opacity="0.35" stroke-dasharray="5 3"/>`;
-
-    // Quadratic curve (gold)
-    const quadPts = Array.from({ length: maxN }, (_, i) => `${toX(i + 1)},${toYQ(i + 1)}`).join(' ');
-    const quad = `<polyline points="${quadPts}" fill="none"
-      stroke="${p.gold}" stroke-width="3" opacity="0.75"/>`;
-
-    // Curve labels
-    const curveLabels = `
-    <text x="${toX(maxN) + 14}" y="${toYL(maxN) + 5}" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          fill="${p.muted}" opacity="0.45">n (users)</text>
-    <text x="${toX(maxN) + 14}" y="${toYQ(maxN) + 5}" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="13"
-          fill="${p.gold}" opacity="0.72">n² (value)</text>`;
-
-    // Three node diagrams below graph
-    const diagrams = [
-      { n: 2, cx: 280, cy: 740, r: 45 },
-      { n: 4, cx: 600, cy: 740, r: 58 },
-      { n: 8, cx: 920, cy: 740, r: 72 },
-    ];
-
-    let nodeSvg = '';
-    for (const d of diagrams) {
-      const { n, cx, cy, r } = d;
-      const links = n * (n - 1) / 2;
-      const isLarge = n === 8;
-      const col = isLarge ? p.gold : p.muted;
-      const nodes = Array.from({ length: n }, (_, i) => {
-        const a = 2 * Math.PI * i / n - Math.PI / 2;
-        return { x: Math.round(cx + r * Math.cos(a)), y: Math.round(cy + r * Math.sin(a)) };
-      });
-
-      for (let i = 0; i < n; i++) {
-        for (let j = i + 1; j < n; j++) {
-          nodeSvg += `<line x1="${nodes[i].x}" y1="${nodes[i].y}" x2="${nodes[j].x}" y2="${nodes[j].y}"
-            stroke="${col}" stroke-width="1.2" opacity="${isLarge ? '0.20' : '0.18'}"/>`;
-        }
-      }
-      for (const nd of nodes) {
-        nodeSvg += `<circle cx="${nd.x}" cy="${nd.y}" r="${isLarge ? 9 : 10}"
-          fill="${col}" fill-opacity="${isLarge ? '0.55' : '0.25'}"
-          stroke="${col}" stroke-width="1.5" opacity="${isLarge ? '0.72' : '0.45'}"/>`;
-      }
-
-      nodeSvg += `
-      <text x="${cx}" y="${cy + r + 28}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="${isLarge ? '20' : '17'}"
-            fill="${col}" opacity="${isLarge ? '0.72' : '0.45'}">n=${n} → ${links} links</text>`;
-    }
-
-    return axes + ticks + linear + quad + curveLabels + nodeSvg;
+    return `
+    <line x1="${x0}" y1="${y0}" x2="${x0 + width + 20}" y2="${y0}" stroke="${p.muted}" stroke-width="2"/>
+    <line x1="${x0}" y1="${y0}" x2="${x0}" y2="${y0 - height - 20}" stroke="${p.muted}" stroke-width="2"/>
+    <path d="M${xAt(0)},${yAt(cost(0))} L${xAt(1)},${yAt(cost(1))}" fill="none" stroke="${p.muted}" stroke-width="4"/>
+    <path d="${valuePath}" fill="none" stroke="${p.gold}" stroke-width="5"/>
+    <circle cx="${xAt(critical).toFixed(1)}" cy="${yAt(cost(critical)).toFixed(1)}" r="10" fill="${p.text}"/>
+    <line x1="${xAt(critical).toFixed(1)}" y1="${(yAt(cost(critical)) + 14).toFixed(1)}" x2="${xAt(critical).toFixed(1)}" y2="${y0}" stroke="${p.text}" stroke-width="1.5" stroke-dasharray="4 6"/>
+    ${label(xAt(critical).toFixed(1), y0 + 40, 'CRITICAL MASS', p.text, 15, 500)}
+    ${label(xAt(1) + 10, yAt(cost(1)) + 6, 'COST', p.muted, 15, 500, 'start')}
+    ${label(xAt(0.9) - 20, yAt(value(0.9)) - 10, 'VALUE', p.gold, 15, 500, 'end')}
+    ${label(x0, y0 - height - 40, 'COST AND VALUE', p.muted, 14, 500, 'start')}
+    ${label(x0 + width, y0 + 40, 'USERS', p.muted, 14, 500, 'end')}`;
   },
 };
