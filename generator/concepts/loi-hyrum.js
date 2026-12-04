@@ -2,118 +2,47 @@
 
 module.exports = {
   id:          'loi-hyrum',
-  title:       'Loi de Hyrum',
+  title:       "Loi de Hyrum",
   category:    'Ingénierie & Technologie',
-  tagline:     "Avec suffisamment d'utilisateurs, tout comportement observable devient une dépendance.",
-  description: "Loi énoncée par Hyrum Wright (ingénieur Google) : quelle que soit l'interface documentée, les utilisateurs finissent par dépendre de tous les comportements observables d'un système.",
+  tagline:     "Avec assez d'utilisateurs, tout comportement observable devient une dépendance.",
+  description: "Observation de l'ingénieur Hyrum Wright, chez Google : quoi que promette la documentation d'une interface, ses utilisateurs finissent par dépendre de tout ce qu'elle laisse observer.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const apiX = 680, apiW = 262;
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
+    const coat = (x, y, color) =>
+      `<path d="M${x},${y} l-36,26 l-10,120 l92,0 l-10,-120 Z" fill="${color}"/><circle cx="${x}" cy="${y}" r="5" fill="${color}"/>`;
 
-    // --- TOP PANEL: FEW USERS ---
-    const topApiY = 228, secH = 102;
-    const topApi = `
-    <text x="420" y="192" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-          letter-spacing="2" fill="${p.muted}" opacity="0.38">PEU D'UTILISATEURS</text>
-    <rect x="${apiX}" y="${topApiY}" width="${apiW}" height="${secH}"
-          fill="${p.gold}" fill-opacity="0.08"
-          stroke="${p.gold}" stroke-width="2" opacity="0.62" rx="10"/>
-    <text x="${apiX + apiW / 2}" y="${topApiY + 36}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="13"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.72">INTERFACE PRÉVUE</text>
-    <text x="${apiX + apiW / 2}" y="${topApiY + 58}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="11"
-          fill="${p.gold}" opacity="0.45">comportements documentés</text>
-    <rect x="${apiX}" y="${topApiY + secH}" width="${apiW}" height="${secH}" rx="0"
-          fill="${p.muted}" fill-opacity="0.03"
-          stroke="${p.muted}" stroke-width="1" opacity="0.18" stroke-dasharray="4 4"/>
-    <text x="${apiX + apiW / 2}" y="${topApiY + secH + 38}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          letter-spacing="1" fill="${p.muted}" opacity="0.25">IMPLÉMENTATION</text>
-    <text x="${apiX + apiW / 2}" y="${topApiY + secH + 58}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="11"
-          fill="${p.muted}" opacity="0.16">(opaque)</text>`;
+    const floor = 880;
 
-    // 3 user nodes → connected to interface only
-    const topUserNodes = [{ x: 300, y: 262 }, { x: 300, y: 316 }, { x: 300, y: 370 }];
-    const ifaceMidY = topApiY + secH / 2;
-    let topUsers = '';
-    for (const nd of topUserNodes) {
-      topUsers += `
-      <circle cx="${nd.x}" cy="${nd.y}" r="16"
-              fill="${p.gold}" fill-opacity="0.18"
-              stroke="${p.gold}" stroke-width="1.5" opacity="0.52"/>
-      <line x1="${nd.x + 18}" y1="${nd.y}" x2="${apiX - 8}" y2="${ifaceMidY}"
-            stroke="${p.gold}" stroke-width="1.5" opacity="0.35"/>`;
-    }
+    // The one hook meant for coats
+    const hook = `
+    <rect x="200" y="320" width="16" height="16" rx="3" fill="${p.gold}"/>
+    <path d="M216,328 q20,0 20,20" fill="none" stroke="${p.gold}" stroke-width="5" stroke-linecap="round"/>
+    ${coat(236, 352, p.gold)}`;
 
-    // Separator
-    const sep = `
-    <line x1="165" y1="462" x2="1035" y2="462"
-          stroke="${p.muted}" stroke-width="1" opacity="0.10" stroke-dasharray="4 6"/>`;
+    // Everything else in the room that can hold a coat: a door handle, a floor lamp, a chair
+    const door = `
+    <rect x="420" y="300" width="200" height="${floor - 300}" fill="none" stroke="${p.muted}" stroke-width="3"/>
+    <circle cx="590" cy="600" r="9" fill="${p.muted}"/>
+    ${coat(590, 610, p.text)}`;
+    const lamp = `
+    <line x1="820" y1="${floor}" x2="820" y2="420" stroke="${p.muted}" stroke-width="4"/>
+    <path d="M760,420 L880,420 L850,340 L790,340 Z" fill="none" stroke="${p.muted}" stroke-width="3"/>
+    ${coat(820, 520, p.text)}`;
+    const chair = `
+    <path d="M940,${floor} L940,720 L1020,720 L1020,${floor} M940,720 L940,600" fill="none" stroke="${p.muted}" stroke-width="4"/>
+    ${coat(940, 600, p.text)}`;
 
-    // --- BOTTOM PANEL: MANY USERS ---
-    const botApiY = 518, botSecH = 78;
-    const botSections = [
-      { label: 'INTERFACE PRÉVUE',    sub: 'comportements documentés', col: p.gold,  op: 0.65, fillOp: 0.08, dashes: '' },
-      { label: 'EDGE CASES',          sub: 'comportements limites',    col: p.muted, op: 0.40, fillOp: 0.04, dashes: 'stroke-dasharray="5 3"' },
-      { label: 'BUGS / QUIRKS',       sub: 'comportements anormaux',   col: p.muted, op: 0.28, fillOp: 0.03, dashes: 'stroke-dasharray="4 4"' },
-      { label: 'IMPLICITE',           sub: 'non documenté',            col: p.muted, op: 0.18, fillOp: 0.02, dashes: 'stroke-dasharray="3 5"' },
-    ];
-
-    let botApi = `
-    <text x="420" y="490" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-          letter-spacing="2" fill="${p.gold}" opacity="0.55">NOMBREUX UTILISATEURS</text>`;
-
-    for (let i = 0; i < botSections.length; i++) {
-      const sec = botSections[i];
-      const sy = botApiY + i * botSecH;
-      botApi += `
-      <rect x="${apiX}" y="${sy}" width="${apiW}" height="${botSecH}"
-            fill="${sec.col}" fill-opacity="${sec.fillOp}"
-            stroke="${sec.col}" stroke-width="${i === 0 ? 2 : 1}" opacity="${sec.op}" ${sec.dashes}/>
-      <text x="${apiX + apiW / 2}" y="${sy + 28}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="${i === 0 ? '700' : '400'}" font-size="${i === 0 ? '12' : '11'}"
-            letter-spacing="1.5" fill="${sec.col}" opacity="${Math.min(1, sec.op + 0.12)}">${sec.label}</text>
-      <text x="${apiX + apiW / 2}" y="${sy + 48}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="400" font-size="11"
-            fill="${sec.col}" opacity="${sec.op * 0.7}">${sec.sub}</text>`;
-    }
-
-    // 8 user nodes, all connected to all sections
-    const botNodes = [
-      { x: 230, y: 538 }, { x: 310, y: 538 },
-      { x: 230, y: 616 }, { x: 310, y: 616 },
-      { x: 230, y: 694 }, { x: 310, y: 694 },
-      { x: 230, y: 772 }, { x: 310, y: 772 },
-    ];
-
-    let botUsers = '';
-    for (let ni = 0; ni < botNodes.length; ni++) {
-      const nd = botNodes[ni];
-      botUsers += `
-      <circle cx="${nd.x}" cy="${nd.y}" r="14"
-              fill="${p.gold}" fill-opacity="0.18"
-              stroke="${p.gold}" stroke-width="1.5" opacity="0.52"/>`;
-      for (let si = 0; si < botSections.length; si++) {
-        const targetY = botApiY + si * botSecH + botSecH / 2;
-        const op = si === 0 ? '0.32' : si === 1 ? '0.14' : '0.07';
-        const dashes = si === 0 ? '' : `stroke-dasharray="${Math.max(2, 5 - si)} ${2 + si}"`;
-        botUsers += `
-        <line x1="${nd.x + 15}" y1="${nd.y}" x2="${apiX - 6}" y2="${targetY}"
-              stroke="${si === 0 ? p.gold : p.muted}" stroke-width="1" opacity="${op}" ${dashes}/>`;
-      }
-    }
-
-    const caption = `
-    <text x="600" y="925" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.32">Plus il y a d'utilisateurs, plus les comportements imprévus deviennent des contrats.</text>`;
-
-    return topApi + topUsers + sep + botApi + botUsers + caption;
+    return `
+    <line x1="140" y1="${floor}" x2="1060" y2="${floor}" stroke="${p.muted}" stroke-width="2"/>
+    ${hook}
+    ${door}
+    ${lamp}
+    ${chair}
+    ${label(236, 300, 'LA PATÈRE', p.gold, 15, 500)}
+    ${label(600, 960, 'tout ce qui peut porter un manteau en porte un', p.muted, 16, 400)}`;
   },
 };

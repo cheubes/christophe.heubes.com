@@ -3,8 +3,8 @@ layout: illustration
 title: "Loi de Hyrum"
 slug: loi-hyrum
 category: "Ingénierie & Technologie"
-tagline: "Avec suffisamment d'utilisateurs, tout comportement observable devient une dépendance."
-description: "Loi énoncée par Hyrum Wright (ingénieur Google) : quelle que soit l'interface documentée, les utilisateurs finissent par dépendre de tous les comportements observables d'un système."
+tagline: "Avec assez d'utilisateurs, tout comportement observable devient une dépendance."
+description: "Observation de l'ingénieur Hyrum Wright, chez Google : quoi que promette la documentation d'une interface, ses utilisateurs finissent par dépendre de tout ce qu'elle laisse observer."
 lang: fr
 ref: illustration-loi-hyrum
 flag: 🇫🇷
@@ -13,22 +13,28 @@ permalink: /illustrations/loi-hyrum/
 
 ## Définition
 
-La **loi de Hyrum** (ou *loi des interfaces implicites*) exprime une vérité inconfortable pour tout ingénieur : dès qu'un système a suffisamment d'utilisateurs, l'interface documentée devient secondaire. Ce qui compte, c'est l'ensemble des comportements que les utilisateurs ont observés : y compris les bugs, les effets de bord, et les comportements non intentionnels.
+Hyrum Wright, ingénieur chez Google, a passé des années à conduire des migrations d'infrastructure dans l'une des plus grandes bases de code du monde. Il en a tiré une observation, connue depuis sous le nom de **loi de Hyrum** : "Avec un nombre suffisant d'utilisateurs d'une API, peu importe ce que vous promettez dans le contrat : tous les comportements observables de votre système seront utilisés par quelqu'un." Elle est reprise dans *Software Engineering at Google* (2020), dont il est l'un des auteurs.
 
-Si vous corrigez un bug que personne n'était censé utiliser, vous casserez quelqu'un. Si vous optimisez une latence de 200ms à 50ms, vous casserez quelqu'un qui comptait sur ce délai pour synchroniser ses appels. Tout comportement observable finit par être une dépendance implicite.
+Une interface sépare en principe ce qui est promis, la documentation, de la manière dont le système fonctionne en interne. Mais les utilisateurs observent tout : l'ordre des résultats, les délais de réponse, les messages d'erreur, les bugs. Plus ils sont nombreux, plus il est certain que l'un d'eux s'appuie sur un détail que personne n'a jamais promis. La loi prolonge la "loi des abstractions qui fuient" de Joel Spolsky (2002) : aucune abstraction ne cache entièrement ce qu'il y a dessous.
+
+> Le contrat dit ce qu'on promet. L'usage dit ce qu'on doit.
 
 ## Pourquoi c'est important
 
-Cette loi a des implications profondes pour la conception d'API et de systèmes à grande échelle. Elle explique pourquoi les grandes entreprises tech (Google, Amazon, Stripe) investissent massivement dans la rétrocompatibilité : non par conservatisme, mais parce qu'à leur échelle, chaque changement visible casse quelqu'un.
+**Chaque changement peut casser un usage** : corriger un bug, accélérer une réponse, changer l'ordre d'une liste, tout ce qui modifie un comportement observable peut casser un usage qui en dépendait, même si la documentation ne l'a jamais garanti.
 
-Elle argumente aussi pour des pratiques comme le versioning strict d'API, les périodes de dépréciation longues, et la communication proactive des changements.
+**Le coût est payé par ceux qui maintiennent** : le système doit respecter deux contrats à la fois, celui qui est écrit et celui que l'usage a imposé. Les migrations prennent bien plus de temps que prévu, parce qu'il faut d'abord découvrir ce contrat implicite.
 
-## Exemples concrets
+**Accepter la loi est aussi un choix** : le noyau Linux en a fait une règle. Linus Torvalds répète qu'on ne casse pas l'espace utilisateur : si une modification du noyau casse un programme qui fonctionnait, c'est la modification qu'on annule, même si le programme s'appuyait sur un comportement jamais promis.
 
-**Google et les API** : des comportements involontaires ont été maintenus pendant des années parce que des milliers de développeurs en dépendaient.
+## Exemples
 
-**Python 2 vers Python 3** : la migration a duré plus d'une décennie à cause de dépendances sur des comportements « accidentels » de Python 2.
+**L'ordre des tables de hachage** : en Java, la documentation de HashMap précise que l'ordre de parcours n'est pas garanti. En pratique, il reste stable pendant des années. Chez Google, des milliers de programmes, et surtout de tests, avaient fini par en dépendre, ce qui transformait chaque changement de version de Java en chantier (Eddie Aftandilian, 2021).
 
-**Capitalisation d'un champ JSON** : un service interne le corrige, et des dizaines de consumers qui font une comparaison case-sensitive cassent en production.
+**Le 29 février 1900 d'Excel** : le tableur Lotus 1-2-3 considérait à tort 1900 comme une année bissextile. Excel a repris cette erreur pour rester compatible avec les fichiers Lotus, et Microsoft ne l'a jamais corrigée : décaler toutes les dates casserait les feuilles de calcul qui s'appuient dessus.
 
-**Bug de performance devenu fonctionnalité** : des utilisateurs ont calibré leurs timeout sur le temps de réponse « cassé ». Le corriger les casse.
+## Contre-mesures
+
+**Rendre aléatoire ce qui n'est pas garanti** : depuis 2012, le langage Go mélange volontairement l'ordre de parcours de ses tables associatives, pour que personne ne puisse en dépendre. Quand une version a oublié de le faire pour les petites tables, Go 1.3 a rétabli le mélange, quitte à casser les programmes qui s'y étaient habitués.
+
+**Réduire la surface observable** : moins une interface expose de détails, comme l'ordre des résultats, le format des messages d'erreur ou la structure interne des réponses, moins il y a de choses dont dépendre.
