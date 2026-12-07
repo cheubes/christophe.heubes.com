@@ -29,7 +29,7 @@ This is the opposite of the logic of living beings and perishable objects, whose
 
 ## Examples
 
-**Taleb's dinner**: in *Antifragile*, Taleb describes a meal where almost everything is old: the table, the chairs, the glasses, the wine, the bread, the cutlery. The objects of our daily lives are often centuries or millennia old, which is precisely why they will still be around tomorrow.
+**Taleb's dinner**: in *Antifragile*, Taleb describes a meal where almost everything is old, from the table and chairs to the glasses, wine, bread and cutlery. The objects of our daily lives are often centuries or millennia old, which is precisely why they will still be around tomorrow.
 
 **E-readers and paper books**: when e-readers launched in the late 2000s, many predicted the end of printed books. More than fifteen years later, in France, digital accounts for only about 10% of publishers' revenue, according to the French publishers' association, and two thirds of that share comes from professional and academic publishing.
 

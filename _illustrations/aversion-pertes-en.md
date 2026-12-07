@@ -25,7 +25,7 @@ This is not a matter of objective value, but a fundamental asymmetry of human ps
 
 ## Examples
 
-**The coin toss bet**: in *Thinking, Fast and Slow* (2011), Kahneman describes a simple bet: heads, you lose $100; tails, you win $150. Although the bet is favorable on average, most people turn it down. They typically need to be promised around $200, twice the loss, before they accept.
+**The coin toss bet**: in *Thinking, Fast and Slow* (2011), Kahneman describes a simple bet. Heads, you lose $100; tails, you win $150. Although the bet is favorable on average, most people turn it down. They typically need to be promised around $200, twice the loss, before they accept.
 
 **The endowment effect**: we value an object we own more than the same object we don't have. In the experiment by Kahneman, Knetsch and Thaler (1990), participants who had been given a mug asked for about twice as much to part with it as the others were willing to pay to acquire it.
 

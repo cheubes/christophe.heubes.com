@@ -31,7 +31,7 @@ Son illustration la plus célèbre vient des travaux du statisticien Abraham Wal
 
 **Le Prix de l'excellence** : en 1982, Tom Peters et Robert Waterman érigent 43 entreprises en modèles. Deux ans plus tard, Business Week relève qu'au moins 14 d'entre elles connaissent de sérieuses difficultés. Les pratiques communes aux gagnants du moment ne disent rien de ce qui les distingue des entreprises qui faisaient la même chose et ont échoué.
 
-**Les études sur les centenaires** : analyser les habitudes des personnes de 100 ans pour identifier des facteurs de longévité souffre du même biais : on n'interroge pas ceux qui sont morts.
+**Les études sur les centenaires** : analyser les habitudes des personnes de 100 ans pour identifier des facteurs de longévité souffre du même biais, puisqu'on n'interroge pas ceux qui sont morts.
 
 **"On ne fait plus rien comme avant"** : les meubles, les outils et les bâtiments anciens qui nous restent paraissent plus solides que les modernes. Ce sont pourtant des rescapés : les pièces de mauvaise qualité ont disparu depuis longtemps.
 

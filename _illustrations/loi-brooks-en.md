@@ -31,7 +31,7 @@ Intuition says that twice the people should go twice as fast. Brooks gives two r
 
 **OS/360**: the operating system for IBM's System/360 computers, one of the largest software projects of its time, went through the delays and reinforcements Brooks describes. He drew his book from that experience, along with the law that bears his name.
 
-**Open source**: in 1997, in *The Cathedral and the Bazaar*, Eric Raymond argued that Linux development partly escapes Brooks's law, because its many contributors do not all coordinate with one another: each follows only the discussions that concern them. His critics answered that Linux does not refute the law, it works around it by splitting the work, which mostly confirms that the law depends on how tasks are divided.
+**Open source**: in 1997, in *The Cathedral and the Bazaar*, Eric Raymond argued that Linux development partly escapes Brooks's law, because its many contributors do not all coordinate with one another. Each follows only the discussions that concern them. His critics answered that Linux does not refute the law, it works around it by splitting the work, which mostly confirms that the law depends on how tasks are divided.
 
 ## Limits
 

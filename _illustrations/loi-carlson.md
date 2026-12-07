@@ -27,7 +27,7 @@ La **loi de Carlson**, aussi appelée loi des séquences homogènes, est la règ
 
 ## Exemples
 
-**Les dirigeants, vingt ans après** : en observant cinq directeurs généraux pendant une semaine, Henry Mintzberg (1973) retrouve le constat de Carlson : des activités brèves et nombreuses, souvent de moins de neuf minutes, rarement plus d'une heure d'affilée.
+**Les dirigeants, vingt ans après** : en observant cinq directeurs généraux pendant une semaine, Henry Mintzberg (1973) retrouve le constat de Carlson, avec des activités brèves et nombreuses, souvent de moins de neuf minutes, rarement plus d'une heure d'affilée.
 
 **L'emploi du temps du "faiseur"** : dans un essai de 2009, Paul Graham oppose l'emploi du temps du manager, découpé en heures, à celui de celui qui fabrique (programmeur, écrivain), qui a besoin de demi-journées. Pour le second, une seule réunion peut ruiner un après-midi en le coupant en deux morceaux trop courts pour faire quoi que ce soit de difficile.
 

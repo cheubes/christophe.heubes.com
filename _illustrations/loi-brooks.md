@@ -31,7 +31,7 @@ L'intuition voudrait qu'avec deux fois plus de monde, on aille deux fois plus vi
 
 **OS/360** : le système d'exploitation des ordinateurs IBM System/360, l'un des plus gros projets logiciels de son époque, a connu les retards et les renforts que Brooks décrit. C'est de cette expérience qu'il a tiré son livre, et la loi qui porte son nom.
 
-**Le logiciel libre** : en 1997, dans *La Cathédrale et le Bazar*, Eric Raymond soutient que le développement de Linux échappe en partie à la loi de Brooks, parce que ses nombreux contributeurs ne se coordonnent pas tous entre eux : chacun ne suit que les discussions qui le concernent. Ses critiques répondent que Linux ne réfute pas la loi, il la contourne en découpant le travail, ce qui confirme surtout qu'elle dépend de la façon dont les tâches se partagent.
+**Le logiciel libre** : en 1997, dans *La Cathédrale et le Bazar*, Eric Raymond soutient que le développement de Linux échappe en partie à la loi de Brooks, parce que ses nombreux contributeurs ne se coordonnent pas tous entre eux. Chacun ne suit que les discussions qui le concernent. Ses critiques répondent que Linux ne réfute pas la loi, il la contourne en découpant le travail, ce qui confirme surtout qu'elle dépend de la façon dont les tâches se partagent.
 
 ## Limites
 

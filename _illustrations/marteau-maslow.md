@@ -29,7 +29,7 @@ Le philosophe Abraham Kaplan lui donne son nom dans *The Conduct of Inquiry* (19
 
 **Les joueurs d'échecs** : en 2008, Merim Bilalić, Peter McLeod et Fernand Gobet soumettent à des joueurs experts des positions où une combinaison classique mène au mat, alors qu'il en existe une plus courte. Une fois la solution familière trouvée, les joueurs disent chercher mieux, mais l'enregistrement de leurs mouvements oculaires montre que leur regard revient sans cesse sur les cases liées à leur première idée. C'est l'effet Einstellung : la bonne idée bloque la meilleure.
 
-**Le marteau doré** : le livre *AntiPatterns* (Brown et al., 1998) range le *golden hammer* parmi les anti-patrons du développement logiciel : une équipe qui a investi dans une technologie l'applique à tous les problèmes, qu'ils s'y prêtent ou non, au prix de performances médiocres et d'une architecture qui supporte mal la montée en charge.
+**Le marteau doré** : le livre *AntiPatterns* (Brown et al., 1998) range le *golden hammer* parmi les anti-patrons du développement logiciel. Il désigne l'équipe qui, ayant investi dans une technologie, l'applique à tous les problèmes, qu'ils s'y prêtent ou non, au prix de performances médiocres et d'une architecture qui supporte mal la montée en charge.
 
 **Le modèle de langage pour tout** : face à l'engouement pour les LLM, certaines équipes confient à un modèle de langage des tâches qu'une requête SQL ou une règle de gestion réglerait plus sûrement et pour moins cher.
 

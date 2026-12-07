@@ -31,7 +31,7 @@ Once an "anchor" is set, whether relevant or arbitrary, all subsequent adjustmen
 
 **The lottery wheel experiment**: Tversky and Kahneman (1974) asked subjects to spin a wheel (rigged to stop at 10 or 65), then estimate the percentage of African countries in the UN. The group that got 65 gave a median estimate of 45%, versus 25% for the group that got 10.
 
-**Judges and dice**: Englich, Mussweiler and Strack (2006) had experienced German judges roll loaded dice (landing on 3 or 9) before sentencing a shoplifting case. Those who rolled 9 handed down nearly 8 months in prison on average, versus about 5 months for those who rolled 3.
+**Judges and dice**: Englich, Mussweiler and Strack (2006) had experienced German judges roll loaded dice (landing on 3 or 9) before sentencing a shoplifting case. Those who rolled 9 handed down nearly eight months in prison on average, versus about five months for those who rolled 3.
 
 ## Countermeasures
 

@@ -29,13 +29,13 @@ Cela s'oppose à la logique des êtres vivants et des objets périssables, dont 
 
 ## Exemples
 
-**Le dîner de Taleb** : dans *Antifragile*, Taleb décrit un repas où presque tout est ancien : la table, les chaises, les verres, le vin, le pain, les couverts. Les objets de notre quotidien ont souvent des siècles ou des millénaires : c'est précisément pour cela qu'ils seront encore là demain.
+**Le dîner de Taleb** : dans *Antifragile*, Taleb décrit un repas où presque tout est ancien, de la table et des chaises aux verres, au vin, au pain et aux couverts. Les objets de notre quotidien ont souvent des siècles ou des millénaires : c'est précisément pour cela qu'ils seront encore là demain.
 
 **La liseuse et le livre papier** : au lancement des liseuses, à la fin des années 2000, beaucoup prédisaient la fin du livre imprimé. Plus de quinze ans plus tard, le numérique ne pèse en France qu'environ 10 % du chiffre d'affaires des éditeurs, selon le Syndicat national de l'édition, et les deux tiers de cette part viennent de l'édition professionnelle et universitaire.
 
 ## Limites
 
-**Une tendance, pas une prédiction** : l'effet Lindy décrit une moyenne statistique, pas le destin d'un objet particulier. Un livre ancien peut très bien tomber dans l'oubli demain, et la règle ne vaut pas pour ce qui s'use. Juger sur ce qui a duré expose aussi au [biais du survivant](/illustrations/biais-survivant/), puisqu'on ne voit que ce qui a survécu.
+**Une tendance, pas une prédiction** : l'effet Lindy décrit une moyenne statistique, pas le destin d'un objet particulier. Un livre ancien peut très bien tomber dans l'oubli demain. La règle ne vaut pas non plus pour ce qui s'use. Juger sur ce qui a duré expose aussi au [biais du survivant](/illustrations/biais-survivant/), puisqu'on ne voit que ce qui a survécu.
 
 ## Contre-mesures
 

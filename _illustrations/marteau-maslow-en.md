@@ -29,7 +29,7 @@ The philosopher Abraham Kaplan named it in *The Conduct of Inquiry* (1964): "Giv
 
 **Chess players**: in 2008, Merim Bilalić, Peter McLeod and Fernand Gobet gave expert players positions where a classic combination leads to checkmate, although a shorter one exists. Once they had found the familiar solution, the players said they were looking for a better one, but recordings of their eye movements showed their gaze kept returning to the squares tied to their first idea. This is the Einstellung effect: the good idea blocks the better one.
 
-**The golden hammer**: the book *AntiPatterns* (Brown et al., 1998) lists the golden hammer among software development antipatterns: a team that has invested in a technology applies it to every problem, whether or not it fits, at the cost of poor performance and an architecture that scales badly.
+**The golden hammer**: the book *AntiPatterns* (Brown et al., 1998) lists the golden hammer among software development antipatterns. It describes a team that has invested in a technology applies it to every problem, whether or not it fits, at the cost of poor performance and an architecture that scales badly.
 
 **The language model for everything**: amid the enthusiasm for LLMs, some teams hand a language model tasks that an SQL query or a business rule would handle more reliably and more cheaply.
 

@@ -31,7 +31,7 @@ Une fois qu'une "ancre" est posée, qu'elle soit pertinente ou arbitraire, tous 
 
 **L'expérience de la roue de loterie** : Tversky et Kahneman (1974) ont demandé à des sujets de faire tourner une roue (truquée, s'arrêtant sur 10 ou 65), puis d'estimer le pourcentage de pays africains à l'ONU. Le groupe ayant eu 65 a donné une estimation médiane de 45 %, contre 25 % pour le groupe 10.
 
-**Les juges et les dés** : Englich, Mussweiler et Strack (2006) ont fait lancer à des juges allemands expérimentés des dés truqués (tombant sur 3 ou 9) avant de statuer sur un cas de vol à l'étalage. Ceux qui avaient obtenu 9 ont prononcé en moyenne près de 8 mois de prison, contre environ 5 mois pour ceux qui avaient obtenu 3.
+**Les juges et les dés** : Englich, Mussweiler et Strack (2006) ont fait lancer à des juges allemands expérimentés des dés truqués (tombant sur 3 ou 9) avant de statuer sur un cas de vol à l'étalage. Ceux qui avaient obtenu 9 ont prononcé en moyenne près de huit mois de prison, contre environ cinq mois pour ceux qui avaient obtenu 3.
 
 ## Contre-mesures
 

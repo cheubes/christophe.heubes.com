@@ -27,7 +27,7 @@ In 1951, Swedish economist Sune Carlson published *Executive Behaviour*, one of 
 
 ## Examples
 
-**Executives, twenty years later**: observing five chief executives for a week, Henry Mintzberg (1973) found what Carlson had: short and numerous activities, often under nine minutes, rarely more than an hour at a stretch.
+**Executives, twenty years later**: observing five chief executives for a week, Henry Mintzberg (1973) found what Carlson had, with short and numerous activities, often under nine minutes, rarely more than an hour at a stretch.
 
 **The maker's schedule**: in a 2009 essay, Paul Graham contrasts the manager's schedule, cut into hours, with the maker's (programmer, writer), which needs half days. For the maker, a single meeting can blow a whole afternoon by breaking it into two pieces too small to do anything hard in.
 

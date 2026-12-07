@@ -31,7 +31,7 @@ Its most famous illustration comes from the statistician Abraham Wald's work on 
 
 **In Search of Excellence**: in 1982, Tom Peters and Robert Waterman held up 43 companies as models. Two years later, Business Week found that at least 14 of them were in serious trouble. The practices shared by the winners of the moment say nothing about what sets them apart from the companies that did the same and failed.
 
-**Studies on centenarians**: analyzing the habits of people aged 100 to identify longevity factors suffers from the same bias: you can't interview those who have died.
+**Studies on centenarians**: analyzing the habits of people aged 100 to identify longevity factors suffers from the same bias, since those who have died cannot be interviewed.
 
 **"They don't make them like they used to"**: the old furniture, tools and buildings still around seem sturdier than modern ones. Yet they are the survivors: the poorly made pieces disappeared long ago.
 

@@ -25,7 +25,7 @@ Ce n'est pas une question de valeur objective, mais une asymétrie fondamentale 
 
 ## Exemples
 
-**Le pari à pile ou face** : dans *Système 1 / Système 2* (2011), Kahneman décrit un pari simple : pile, on perd 100 € ; face, on gagne 150 €. Bien que le pari soit favorable en moyenne, la plupart des gens le refusent. Il faut généralement leur promettre environ 200 €, soit le double de la perte, pour qu'ils acceptent.
+**Le pari à pile ou face** : dans *Système 1 / Système 2* (2011), Kahneman décrit un pari simple. Pile, on perd 100 € ; face, on gagne 150 €. Bien que le pari soit favorable en moyenne, la plupart des gens le refusent. Il faut généralement leur promettre environ 200 €, soit le double de la perte, pour qu'ils acceptent.
 
 **L'effet de dotation** : on valorise davantage un objet qu'on possède que le même objet qu'on n'a pas. Dans l'expérience de Kahneman, Knetsch et Thaler (1990), les participants qui avaient reçu une tasse en demandaient environ deux fois plus que ce que les autres étaient prêts à payer pour l'acquérir.
 
