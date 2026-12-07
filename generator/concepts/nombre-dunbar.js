@@ -1,69 +1,49 @@
 module.exports = {
   id:          'nombre-dunbar',
-  title:       'Nombre de Dunbar',
+  title:       "Nombre de Dunbar",
   category:    'Management & Organisations',
-  tagline:     'Nous ne pouvons maintenir que ~150 relations stables.',
-  description: "Robin Dunbar a identifié une limite cognitive au nombre de relations sociales stables qu'un individu peut entretenir, organisées en cercles concentriques.",
+  tagline:     "On n'entretient qu'environ 150 relations stables.",
+  description: "Robin Dunbar a proposé une limite cognitive au nombre de relations sociales stables qu'un individu peut entretenir, organisées en couches de 5, 15, 50 et 150 personnes.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // Centre slightly above the middle of the main area
-    const cx = 600;
-    const cy = 540;
+    const label = (x, y, t, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="1.5" fill="${color}">${t}</text>`;
 
-    // Circles drawn from largest to smallest:
-    // each inner circle "covers" the fill of the previous one.
-    //
-    // cy = 540  →  circle tops:
-    //   r=385 → y_top = 155
-    //   r=285 → y_top = 255
-    //   r=185 → y_top = 355
-    //   r=90  → y_top = 450
-    //
-    // Bands ("top" area):
-    //   150 Relations    : y ∈ [155, 255]
-    //   50  Amis         : y ∈ [255, 355]
-    //   15  Amis proches : y ∈ [355, 450]
-    //   5   Intimes      : y ∈ [450, 630]
-
-    const rings = [
-      { r: 385, stroke: '#3a5068',   sw: 1.5 },
-      { r: 285, stroke: p.muted,     sw: 2.0 },
-      { r: 185, stroke: p.goldLight, sw: 2.0 },
-      { r: 90,  stroke: p.gold,      sw: 3.0 },
+    // Each layer is drawn as a grid holding one dot per person
+    const layers = [
+      { n: 5,   cols: 5,  rows: 1,  color: p.gold,      name: 'INTIMES' },
+      { n: 15,  cols: 5,  rows: 3,  color: p.goldLight, name: 'AMIS PROCHES' },
+      { n: 50,  cols: 10, rows: 5,  color: p.text,      name: 'AMIS' },
+      { n: 150, cols: 15, rows: 10, color: p.muted,     name: 'RELATIONS STABLES' },
     ];
 
-    // numY = number baseline, centred in the upper part of each band
-    const bands = [
-      { num: '150', grp: 'Relations',    numY: 205, numC: p.muted,     grpC: p.muted  },
-      { num: '50',  grp: 'Amis',         numY: 305, numC: p.text,      grpC: p.muted  },
-      { num: '15',  grp: 'Amis proches', numY: 403, numC: p.goldLight, grpC: p.text   },
-      { num: '5',   grp: 'Intimes',      numY: 486, numC: p.gold,      grpC: p.text   },
-    ];
+    const STEP = 19;
+    const GAP = 92;
+    const BASE = 720;
+    const widths = layers.map(l => (l.cols - 1) * STEP);
+    const totalW = widths.reduce((a, b) => a + b, 0) + GAP * (layers.length - 1);
 
+    let x = 600 - totalW / 2;
     let svg = '';
+    layers.forEach((l, k) => {
+      for (let r = 0; r < l.rows; r++) {
+        for (let c = 0; c < l.cols; c++) {
+          svg += `<circle cx="${x + c * STEP}" cy="${BASE - r * STEP}" r="6.5" fill="${l.color}"/>`;
+        }
+      }
+      const mid = x + widths[k] / 2;
+      svg += label(mid, BASE + 70, String(l.n), l.color, 40, 700);
+      svg += label(mid, BASE + 102, l.name, l.color, 13, 600);
+      if (k < layers.length - 1) svg += label(x + widths[k] + GAP / 2, BASE - 12, '×3', p.muted, 22, 500);
+      x += widths[k] + GAP;
+    });
 
-    // Circles (outer → inner)
-    for (const ring of rings) {
-      svg += `\n    <circle cx="${cx}" cy="${cy}" r="${ring.r}"
-            fill="${p.bg}" stroke="${ring.stroke}" stroke-width="${ring.sw}"/>`;
-    }
-
-    // Centre dot
-    svg += `\n    <circle cx="${cx}" cy="${cy}" r="7" fill="${p.gold}"/>`;
-
-    // Labels in the upper part of each band
-    for (const b of bands) {
-      svg += `
-    <text x="${cx}" y="${b.numY}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="46"
-          fill="${b.numC}">${b.num}</text>
-    <text x="${cx}" y="${b.numY + 38}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="22"
-          fill="${b.grpC}">${b.grp}</text>`;
-    }
-
-    return svg;
+    return `
+      ${label(600, 430, 'CHAQUE COUCHE EST ENVIRON TROIS FOIS PLUS GRANDE QUE LA PRÉCÉDENTE', p.muted, 15, 500)}
+      <line x1="${600 - totalW / 2 - 20}" y1="${BASE + 24}" x2="${600 + totalW / 2 + 20}" y2="${BASE + 24}"
+            stroke="${p.muted}" stroke-width="1" opacity="0.4"/>
+      ${svg}`;
   },
 };
