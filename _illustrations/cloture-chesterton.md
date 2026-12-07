@@ -23,23 +23,15 @@ La règle est simple : **ne jamais supprimer une chose avant de comprendre pour
 
 ## Pourquoi c'est important
 
-Ce principe s'oppose à la réforme aveugle et à l'optimisation sans compréhension :
+**Une raison oubliée n'est pas une raison absente** : une règle, une procédure ou une institution survit souvent à la mémoire de ceux qui l'ont créée. Son utilité devient invisible justement quand elle fonctionne, puisque le problème qu'elle prévient ne se produit plus.
 
-**En développement logiciel** : supprimer du code mort sans comprendre pourquoi il a été écrit peut éliminer une protection contre un cas limite rare mais critique. La règle de lint ignorée depuis deux ans protégeait peut-être contre une vulnérabilité réelle. De même, refactoriser "cette couche absurde d'abstraction" peut révéler, trop tard, qu'elle absorbait des problèmes de performance ou de concurrence non documentés.
-
-**En management** : supprimer un point hebdomadaire jugé inutile peut faire disparaître le seul moment où deux équipes se synchronisaient. La perte ne se voit que des semaines plus tard, sous forme de doublons, de malentendus et de décisions contradictoires.
-
-**En santé publique** : la vaccination a rendu la rougeole si rare qu'on ne voit plus ce qu'elle empêche et certains finissent par la juger inutile. Quand la couverture vaccinale baisse, la maladie revient : la région Europe de l'OMS a recensé plus de 80 000 cas en 2018, trois fois plus qu'en 2017.
-
-La clôture de Chesterton s'applique particulièrement aux systèmes complexes, évolutifs ou hérités, où la mémoire organisationnelle est fragmentée et les raisons originelles oubliées.
+**Surtout dans les systèmes anciens** : la clôture de Chesterton s'applique particulièrement aux systèmes complexes, évolutifs ou hérités, où la mémoire organisationnelle est fragmentée et les raisons d'origine oubliées.
 
 ## Exemples
 
-**La règle métier incompréhensible** : toute entreprise mature a ses "règles absurdes" : délais arbitraires, validations redondantes, formats étranges. Souvent, elles codifient une régulation légale, une fraude passée ou un incident client grave. Les supprimer sans investigation peut coûter cher.
+**La rougeole** : la vaccination a rendu la maladie si rare qu'on ne voit plus ce qu'elle empêche. Certains finissent par juger le vaccin inutile. Quand la couverture vaccinale baisse, la maladie revient : la région Europe de l'OMS a recensé plus de 80 000 cas en 2018, trois fois plus qu'en 2017.
 
-**Le test unitaire "bizarre"** : ce test qui vérifie quelque chose d'apparemment évident a probablement été écrit après un bug en production. Le supprimer parce qu'il "teste du code trivial" est dangereux.
-
-**La réglementation bancaire** : les règles de séparation des activités, les réserves obligatoires et les limites d'exposition sont chacune nées d'une crise financière. Les assouplir sans comprendre leur origine peut rouvrir la porte aux crises qu'elles devaient prévenir.
+**Les moineaux de Mao** : en 1958, la Chine lance la campagne des "quatre nuisibles" contre les rats, les mouches, les moustiques et les moineaux, accusés de manger les grains. En deux ans, les moineaux disparaissent localement. Or ils mangeaient aussi des insectes, qui prolifèrent ensuite dans les cultures, et les moineaux sont retirés de la liste en 1960. Une étude d'économistes de l'université de Chicago (2025) conclut que la campagne a aggravé la Grande Famine, même si d'autres causes, comme les chiffres de production gonflés et les erreurs de répartition des récoltes, ont pesé lourd.
 
 ## Contre-mesures
 

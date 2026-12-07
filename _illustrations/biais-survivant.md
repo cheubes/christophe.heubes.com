@@ -21,21 +21,13 @@ Son illustration la plus célèbre vient des travaux du statisticien Abraham Wal
 
 ## Pourquoi c'est important
 
-Ce biais fausse profondément notre perception de la réalité :
-
 **En entrepreneuriat** : on lit les biographies de Steve Jobs, Elon Musk, Jeff Bezos. On ne lit pas les mémoires des milliers d'entrepreneurs au profil similaire qui ont échoué. Résultat : on surestime l'impact du charisme, de la vision, de la prise de risque, en ignorant la part de chance et de contexte.
 
-**En finance** : les fonds d'investissement qui ont disparu ne figurent plus dans les bases de données de performance. Les comparaisons de rendement ne portent que sur les survivants, ce qui gonfle les moyennes.
-
-**En médecine** : certains traitements semblent efficaces parce que les patients qui ont arrêté (ou sont décédés) ne sont plus comptabilisés dans les statistiques de succès.
-
-**En histoire** : on étudie les empires qui ont duré, les stratégies militaires gagnantes, les innovations qui ont percé. Le cimetière des idées, des civilisations et des inventions disparues reste largement invisible.
+**En finance** : les fonds d'investissement qui ont disparu ne figurent plus dans les bases de données de performance. Edwin Elton, Martin Gruber et Christopher Blake (1996) montrent que les comparaisons limitées aux fonds survivants gonflent la performance moyenne des fonds américains.
 
 ## Exemples
 
 **Les avions de Wald** : pendant la Seconde Guerre mondiale, le statisticien Abraham Wald, membre du Statistical Research Group de l'université Columbia, étudiait les impacts relevés sur les avions rentrés de mission, que l'on voulait renforcer là où ils étaient le plus touchés. Wald fit remarquer que c'était précisément là qu'il ne fallait **pas** ajouter de blindage, car les avions touchés à ces endroits survivaient. Les endroits vraiment critiques étaient ceux sans impact : les avions touchés là ne rentraient pas.
-
-**Les conseils de "self-made" millionnaires** : quand un entrepreneur à succès attribue sa réussite à une routine précise, un état d'esprit ou une méthode, il ignore les milliers de personnes ayant suivi le même chemin sans résultat. Le conseil devient un biais de sélection habillé en leçon.
 
 **Le Prix de l'excellence** : en 1982, Tom Peters et Robert Waterman érigent 43 entreprises en modèles. Deux ans plus tard, Business Week relève qu'au moins 14 d'entre elles connaissent de sérieuses difficultés. Les pratiques communes aux gagnants du moment ne disent rien de ce qui les distingue des entreprises qui faisaient la même chose et ont échoué.
 

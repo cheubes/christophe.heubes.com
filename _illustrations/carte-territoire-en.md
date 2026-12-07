@@ -25,13 +25,9 @@ Korzybski immediately explains why the map is still valuable: "A map is not the 
 
 ## Why it matters
 
-Every time we use a model, a map, a concept or a word, we are working with a simplification. We must keep that in mind:
-
 **In management**: a dashboard is a map. It measures certain indicators, not complete operational reality. Optimizing metrics rather than the underlying reality is the map/territory confusion par excellence (see also: [Goodhart's Law](/en/illustrations/loi-goodhart/)).
 
 **In science**: as the statistician George Box (1979) put it, "all models are wrong but some are useful". Newtonian physics is "wrong" at quantum and relativistic scales, but it remains an extraordinarily useful map for most applications.
-
-**In economics**: economic models assume rational agents, perfect markets and stable preferences. Reality (the territory) is infinitely more complex. Crises often occur when we forget that the model is not reality.
 
 **In language**: a category ("the French", "millennials") is not the set of individuals it describes. Treating abstractions as concrete realities is a source of bias and faulty reasoning.
 
@@ -39,11 +35,7 @@ Every time we use a model, a map, a concept or a word, we are working with a sim
 
 **The city map**: a map of London does not show ongoing roadworks, closed streets, smells, sounds or crowds. It is a useful abstraction, not London.
 
-**Financial models**: the 2008 crisis was partly caused by risk models built on the normal distribution, which underestimated the probability of extreme events and assumed that mortgage defaults would remain weakly correlated. Their designers had confused their map with real financial territory.
-
-**Medical diagnosis**: diagnostic categories (DSM, ICD) are maps of human suffering. Useful for communicating and treating, they do not capture the complexity of each individual patient.
-
-**The org chart**: the official structure of an organization is not its actual functioning. Real flows of power, information and decision-making rarely follow the boxes and hierarchical lines.
+**Financial models**: the 2008 crisis was partly caused by risk models built on the normal distribution, which underestimated the probability of extreme events and assumed that mortgage defaults would remain weakly correlated. The most famous, the Gaussian copula proposed by David Li in 2000, priced the risk of thousands of pooled loans from a single correlation parameter. Their designers had confused their map with real financial territory.
 
 ## Countermeasures
 

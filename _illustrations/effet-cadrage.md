@@ -19,25 +19,17 @@ L'**effet de cadrage** (ou *framing effect*) est un biais cognitif décrit par A
 
 ## Pourquoi c'est important
 
-L'effet de cadrage infiltre chaque domaine où des décisions sont prises à partir d'informations :
-
 **En médecine** : "90 % de survie" suscite beaucoup plus d'adhésion que "10 % de mortalité". Les médecins eux-mêmes ne sont pas immunisés contre ce biais.
 
-**En politique** : les mêmes statistiques sur l'immigration, l'emploi ou la criminalité peuvent être cadrées positivement ou négativement pour orienter l'opinion. La formulation est souvent plus puissante que les données elles-mêmes.
-
-**En marketing** : "contient 90 % de matières naturelles" plutôt que "contient 10 % d'additifs" : même produit, perception radicalement différente.
+**Un effet robuste** : en 2014, le projet Many Labs refait l'expérience de la maladie asiatique en parallèle dans une trentaine de laboratoires de plusieurs pays. L'effet de cadrage y est retrouvé de façon solide.
 
 ## Exemples
 
-**Le problème de la maladie asiatique** (Tversky et Kahneman, 1981) : une épidémie menace 600 personnes et les participants doivent choisir entre deux programmes, l'un sûr, l'autre risqué. Un premier groupe lit les options formulées en vies sauvées : "avec le programme A, 200 personnes seront sauvées ; avec le programme B, il y a une chance sur trois de sauver les 600 et deux chances sur trois de n'en sauver aucune". Ils sont 72 % à choisir A. Un second groupe lit les mêmes options formulées en morts : "avec le programme C, 400 personnes mourront ; avec le programme D, il y a une chance sur trois que personne ne meure et deux chances sur trois que les 600 meurent". Ils ne sont plus que 22 % à choisir C, l'option sûre, pourtant identique à A.
+**Le problème de la maladie asiatique** : en 1981, Amos Tversky et Daniel Kahneman soumettent ce dilemme à des étudiants. Une épidémie menace 600 personnes et les participants doivent choisir entre deux programmes, l'un sûr, l'autre risqué. Un premier groupe lit les options formulées en vies sauvées : "avec le programme A, 200 personnes seront sauvées ; avec le programme B, il y a une chance sur trois de sauver les 600 et deux chances sur trois de n'en sauver aucune". Ils sont 72 % à choisir A. Un second groupe lit les mêmes options formulées en morts : "avec le programme C, 400 personnes mourront ; avec le programme D, il y a une chance sur trois que personne ne meure et deux chances sur trois que les 600 meurent". Ils ne sont plus que 22 % à choisir C, l'option sûre, pourtant identique à A.
 
-**Le choix d'un traitement** (McNeil, Pauker, Sox et Tversky, 1982) : des patients, des étudiants et des médecins devaient choisir entre chirurgie et radiothérapie pour un cancer du poumon. Quand le risque immédiat de la chirurgie était décrit par "90 survivent sur 100", 18 % préféraient la radiothérapie. Décrit par "10 meurent sur 100", ils étaient 44 %.
+**Le choix d'un traitement** : dans une étude de Barbara McNeil, Stephen Pauker, Harold Sox et Amos Tversky (1982), des patients, des étudiants et des médecins devaient choisir entre chirurgie et radiothérapie pour un cancer du poumon. Quand le risque immédiat de la chirurgie était décrit par "90 survivent sur 100", 18 % préféraient la radiothérapie. Décrit par "10 meurent sur 100", ils étaient 44 %.
 
-**Les labels alimentaires** (Levin et Gaeth, 1988) : un même bœuf haché étiqueté "75 % maigre" est jugé meilleur et moins gras que s'il est étiqueté "25 % de gras". L'effet s'atténue après dégustation, mais ne disparaît pas.
-
-**La communication de crise** : "nous avons résolu 90 % des incidents" ou "10 % des incidents ne sont toujours pas résolus" : la même réalité opérationnelle peut être cadrée comme un succès ou comme un échec.
-
-**Les assurances** : les franchises et exclusions présentées positivement ("vous êtes couverts pour ...") génèrent plus d'adhésion que la liste des cas non couverts.
+**Les labels alimentaires** : dans l'étude d'Irwin Levin et Gary Gaeth (1988), un même bœuf haché étiqueté "75 % maigre" est jugé meilleur et moins gras que s'il est étiqueté "25 % de gras". L'effet s'atténue après dégustation, mais ne disparaît pas.
 
 ## Contre-mesures
 

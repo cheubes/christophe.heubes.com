@@ -23,23 +23,15 @@ The rule is simple: **never remove something before understanding why it exists*
 
 ## Why it matters
 
-This principle counters blind reform and optimization without understanding:
+**A forgotten reason is not a missing reason**: a rule, a procedure or an institution often outlives the memory of those who created it. Its usefulness becomes invisible precisely when it works, since the problem it prevents no longer occurs.
 
-**In software development**: removing dead code without understanding why it was written can eliminate protection against a rare but critical edge case. The lint rule ignored for two years may have been guarding against a real vulnerability. Likewise, refactoring "that absurd layer of abstraction" may reveal, too late, that it was absorbing undocumented performance or concurrency problems.
-
-**In management**: canceling a weekly meeting deemed useless can remove the only moment when two teams synchronized. The loss only shows weeks later, as duplicated work, misunderstandings and conflicting decisions.
-
-**In public health**: vaccination has made measles so rare that people no longer see what it prevents and some end up judging it useless. When vaccination coverage drops, the disease returns: the WHO European Region recorded more than 80,000 cases in 2018, three times as many as in 2017.
-
-Chesterton's Fence applies especially to complex, evolving or legacy systems, where organizational memory is fragmented and original reasons forgotten.
+**Especially in old systems**: Chesterton's Fence applies especially to complex, evolving or legacy systems, where organizational memory is fragmented and the original reasons forgotten.
 
 ## Examples
 
-**The incomprehensible business rule**: every mature company has its "absurd rules": arbitrary deadlines, redundant validations, odd formats. Often they codify a legal regulation, a past fraud or a serious customer incident. Removing them without investigation can be costly.
+**Measles**: vaccination has made the disease so rare that people no longer see what it prevents. Some end up judging the vaccine useless. When vaccination coverage drops, the disease returns: the WHO European Region recorded more than 80,000 cases in 2018, three times as many as in 2017.
 
-**The "weird" unit test**: the test that checks something apparently obvious was probably written after a production bug. Deleting it because it "tests trivial code" is dangerous.
-
-**Banking regulation**: the separation of activities, mandatory reserves and exposure limits were each born from a financial crisis. Relaxing them without understanding their origin can reopen the door to the crises they were meant to prevent.
+**Mao's sparrows**: in 1958, China launched the "Four Pests" campaign against rats, flies, mosquitoes and sparrows, accused of eating grain. Within two years, sparrows had disappeared locally. But they also ate insects, which then swarmed the crops, and sparrows were taken off the list in 1960. A study by University of Chicago economists (2025) concludes that the campaign worsened the Great Famine, even though other causes, such as inflated production figures and errors in distributing harvests, weighed heavily.
 
 ## Countermeasures
 

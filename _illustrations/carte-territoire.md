@@ -25,13 +25,9 @@ Korzybski précise aussitôt pourquoi la carte reste précieuse : "Une carte n'
 
 ## Pourquoi c'est important
 
-Chaque fois que nous utilisons un modèle, une carte, un concept ou un mot, nous travaillons avec une simplification. Il faut le garder en tête :
-
 **En management** : un tableau de bord est une carte. Il mesure certains indicateurs, pas la réalité opérationnelle complète. Optimiser les métriques plutôt que la réalité sous-jacente est la confusion carte/territoire par excellence (voir aussi : [Loi de Goodhart](/illustrations/loi-goodhart/)).
 
 **En science** : comme le résumait le statisticien George Box (1979), "tous les modèles sont faux, mais certains sont utiles". La physique newtonienne est "fausse" aux échelles quantique et relativiste, mais elle reste une carte extraordinairement utile pour la plupart des applications.
-
-**En économie** : les modèles économiques supposent des agents rationnels, des marchés parfaits, des préférences stables. La réalité (le territoire) est infiniment plus complexe. Les crises surviennent souvent quand on oublie que le modèle n'est pas la réalité.
 
 **Dans le langage** : une catégorie ("les Français", "les millennials") n'est pas l'ensemble des individus qu'elle décrit. Traiter les abstractions comme des réalités concrètes est une source de préjugés et de raisonnements erronés.
 
@@ -39,11 +35,7 @@ Chaque fois que nous utilisons un modèle, une carte, un concept ou un mot, nous
 
 **Le plan de ville** : un plan de Paris ne montre pas les rénovations en cours, les rues fermées, les odeurs, les bruits, la foule. C'est une abstraction utile, pas Paris.
 
-**Les modèles financiers** : la crise de 2008 s'explique en partie par des modèles de risque fondés sur la loi normale, qui sous-estimaient la probabilité des événements extrêmes et supposaient que les défauts de remboursement immobiliers resteraient peu corrélés entre eux. Leurs concepteurs avaient confondu leur carte avec le territoire financier réel.
-
-**Le diagnostic médical** : les catégories diagnostiques (DSM, CIM) sont des cartes de la souffrance humaine. Utiles pour communiquer et traiter, elles ne capturent pas la complexité de chaque patient individuel.
-
-**L'organigramme** : la structure officielle d'une organisation n'est pas son fonctionnement réel. Les vrais flux de pouvoir, d'information et de décision traversent rarement les cases et les lignes hiérarchiques.
+**Les modèles financiers** : la crise de 2008 s'explique en partie par des modèles de risque fondés sur la loi normale, qui sous-estimaient la probabilité des événements extrêmes et supposaient que les défauts de remboursement immobiliers resteraient peu corrélés entre eux. Le plus célèbre, la copule gaussienne proposée par David Li en 2000, évaluait le risque de milliers de crédits regroupés à partir d'un seul paramètre de corrélation. Leurs concepteurs avaient confondu leur carte avec le territoire financier réel.
 
 ## Contre-mesures
 

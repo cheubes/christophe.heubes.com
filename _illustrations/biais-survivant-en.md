@@ -21,21 +21,13 @@ Its most famous illustration comes from the statistician Abraham Wald's work on 
 
 ## Why it matters
 
-This bias profoundly distorts our perception of reality:
-
 **In entrepreneurship**: we read the biographies of Steve Jobs, Elon Musk and Jeff Bezos. We don't read the memoirs of the thousands of entrepreneurs with similar profiles who failed. As a result, we overestimate the role of charisma, vision and risk-taking, while ignoring luck and context.
 
-**In finance**: investment funds that have disappeared no longer appear in performance databases. Performance comparisons are made only among survivors, which inflates averages.
-
-**In medicine**: some treatments appear effective because patients who dropped out (or died) are no longer counted in the success statistics.
-
-**In history**: we study empires that endured, winning military strategies, innovations that broke through. The graveyard of disappeared ideas, civilizations and inventions remains largely invisible.
+**In finance**: investment funds that have disappeared no longer appear in performance databases. Edwin Elton, Martin Gruber and Christopher Blake (1996) showed that comparisons limited to surviving funds inflate the average performance of American funds.
 
 ## Examples
 
 **Wald's planes**: during World War II, the statistician Abraham Wald, a member of the Statistical Research Group at Columbia University, studied the hits recorded on planes returning from missions, which the military wanted to reinforce where they were hit most. Wald pointed out that those were precisely the areas that did **not** need extra armor, because planes hit there survived. The truly critical spots were the ones with no damage: planes hit there never came back.
-
-**Advice from self-made millionaires**: when a successful entrepreneur attributes their success to a precise routine, mindset or method, they ignore the thousands of people who followed the same path without result. The advice becomes selection bias dressed up as a lesson.
 
 **In Search of Excellence**: in 1982, Tom Peters and Robert Waterman held up 43 companies as models. Two years later, Business Week found that at least 14 of them were in serious trouble. The practices shared by the winners of the moment say nothing about what sets them apart from the companies that did the same and failed.
 
