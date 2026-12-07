@@ -55,7 +55,6 @@ MAPPING = [
     ('nombre-dunbar',         'Management & Organisations', 'Management & Organisations'),
     ('paradoxe-abilene',      'Management & Organisations', 'Management & Organisations'),
     ('principe-peter',        'Management & Organisations', 'Management & Organisations'),
-    ('principe-shirky',       'Management & Organisations', 'Management & Organisations'),
     # ── ENGINEERING & TECHNOLOGY ───────────────────────────────────────────
     ('loi-brooks',            'Ingénierie & Technologie', 'Engineering & Technology'),
     ('loi-conway',            'Ingénierie & Technologie', 'Engineering & Technology'),
