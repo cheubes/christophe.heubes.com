@@ -4,7 +4,7 @@ title: "Occam's Razor"
 slug: rasoir-ockham
 category: "Epistemology"
 tagline: "Between two equivalent explanations, choose the simpler one."
-description: "Principle of parsimony attributed to William of Ockham: given equal results, the explanation requiring the fewest assumptions should be preferred."
+description: "Principle of parsimony attributed to William of Ockham: between two explanations that account equally well for the facts, prefer the one with the fewest assumptions."
 lang: en
 ref: illustration-rasoir-ockham
 flag: 🇬🇧
@@ -13,37 +13,36 @@ permalink: /en/illustrations/rasoir-ockham/
 
 ## Definition
 
-**Occam's Razor** is a principle of parsimony formulated in the 14th century by the Franciscan philosopher William of Ockham. Its most well-known Latin formulation:
+**Occam's razor** is a principle of parsimony: between two explanations that account equally well for the facts, prefer the one with the fewest assumptions. It is named after William of Ockham, a 14th-century English Franciscan philosopher and theologian, who wrote that "plurality should not be posited without necessity" (*pluralitas non est ponenda sine necessitate*). The most quoted phrase, "entities should not be multiplied beyond necessity", appears nowhere in his work, however: it comes from the Irish theologian John Punch, in 1639. The expression "Occam's razor" itself only appeared in the 19th century.
 
-> *"Entia non sunt multiplicanda praeter necessitatem."*
-> Entities should not be multiplied beyond necessity.
+The razor is neither a proof nor a law of nature. It is a rule of method, which only decides between explanations of equal power. Like [Hanlon's razor](/en/illustrations/principe-hanlon/), it sets aside assumptions that nothing requires.
 
-In plain terms: **given two explanations producing the same result, prefer the one requiring fewer assumptions**. This is not a law of nature, but a reasoning heuristic: a tool for cutting away the superfluous.
-
-The term "razor" is a metaphor: we "shave off" unnecessary hypotheses to keep only the essential.
+> Every added assumption has to pay for itself with one more fact explained.
 
 ## Why it matters
 
-Occam's Razor is a safeguard against over-explanation:
+**A safeguard against overfitting**: with enough assumptions, an explanation can account for anything, and then predicts nothing. Statistics formalized this intuition: the Akaike information criterion (1974) and its successors penalize every parameter added to a model, keeping only those that genuinely improve the explanation.
 
-**In science**: when two theories explain observed data equally well, the simpler one is provisionally preferred. This is how Newton prevailed over Ptolemy, and Darwin over complex creationist theories.
+**A search priority**: faced with a symptom or a failure, the razor says where to start. Medical students learn the saying attributed to Theodore Woodward in the late 1940s: "When you hear hoofbeats, think of horses, not zebras." Debugging follows the same rule: test the simple causes before suspecting the compiler.
 
-**In diagnostic medicine**: the rule "diagnose common diseases first" is a form of Occam's Razor. A coughing patient probably has a cold, not an exotic cancer, even though both explain the cough.
+## Examples
 
-**In engineering**: faced with a bug, the simplest explanation (a wrong variable, an index out of bounds) should be tested before suspecting deep memory corruption or a compiler bug.
+**Kepler's orbits**: since antiquity, astronomers had described planetary motion with circles carried by other circles, the epicycles. Copernicus, by placing the Sun at the center, still kept some. In 1609, in *Astronomia nova*, Johannes Kepler replaced them with a single ellipse per planet, a description both simpler and more accurate.
 
-**In management**: if a team is underperforming, start by checking simple causes (unclear objectives, lack of resources) before invoking complex cultural problems.
+**Overfitting in machine learning**: a model with enough parameters can reproduce its training data perfectly, noise included, and get new data wrong. Limiting its complexity is applying the razor.
 
-## Concrete examples
+**Conspiracy theories**: they explain an event by piling up assumptions, secret coordination, silent witnesses, falsified evidence, where an ordinary explanation accounts for the same facts.
 
-**The motion of planets**: Copernicus's heliocentric model was simpler than Ptolemy's epicycles, and proved more accurate. Occam's Razor had pointed in the right direction.
+## Limits
 
-**Conspiracy theories**: they systematically violate Occam's Razor, they require dozens of additional assumptions (secret coordination, witness silence, evidence falsification) where a simple explanation suffices.
+**Simplicity is not truth**: the razor points to the explanation to examine first, not the one that is true. In medicine, the dictum attributed to the American physician John Hickam answers the zebra saying: patients can have as many diseases as they damn well please.
 
-**Debugging**: faced with unexpected behaviour, the experienced engineer tests trivial hypotheses first before considering deep dysfunction. 80% of bugs have simple causes.
+**It only decides between equals**: general relativity is more complex than Newtonian mechanics, but it explains more, such as the advance of Mercury's perihelion. The razor does not apply to explanations that don't account for the same facts.
 
-**The limits of the razor**: simplicity is not synonymous with truth. Some phenomena (quantum mechanics, evolution) are inherently complex. The razor is a starting point, not a verdict.
+## Countermeasures
 
-**Counter-measures**: list all the assumptions of an explanation before accepting it, compare the number of assumptions between competing explanations, and only add complexity when reality demands it.
+**List the assumptions**: write down explicitly everything an explanation assumes before accepting it.
 
-> Unnecessary complexity explains nothing better: it only conceals more.
+**Compare at equal power**: check that the competing explanations account for the same facts before choosing the simpler one.
+
+**Add complexity only on evidence**: add an assumption only when a fact requires it.
