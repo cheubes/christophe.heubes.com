@@ -21,15 +21,9 @@ Ce biais n'est pas uniquement passif (ignorer l'information contraire) : il est
 
 ## Pourquoi c'est important
 
-Le biais de confirmation affecte profondément la qualité des décisions :
-
-**En médecine diagnostique** : une fois qu'un médecin a une hypothèse, il tend à chercher des signes qui la confirment et à minimiser ceux qui la contredisent. C'est l'une des principales sources d'erreurs de diagnostic.
+**En médecine diagnostique** : une fois qu'un médecin a une hypothèse, il tend à chercher les signes qui la confirment et à minimiser ceux qui la contredisent. Le médecin urgentiste Pat Croskerry (2002) range ce biais parmi les causes d'erreurs de diagnostic.
 
 **En science** : les chercheurs peuvent, consciemment ou non, collecter des données, analyser des résultats ou rédiger des conclusions de manière à confirmer leur hypothèse initiale. La réplication et la revue par les pairs existent en partie pour contrebalancer ce biais.
-
-**En management** : un dirigeant convaincu d'une stratégie va naturellement interpréter les données ambiguës comme des confirmations et expliquer les signaux contraires comme des "exceptions".
-
-**Dans les débats politiques et sociaux** : les algorithmes de recommandation peuvent amplifier le biais de confirmation en créant des "bulles de filtre" : on ne voit plus que ce qui conforte déjà nos opinions.
 
 ## Exemples
 
@@ -37,11 +31,11 @@ Le biais de confirmation affecte profondément la qualité des décisions :
 
 **Les mêmes études, deux conclusions** : Lord, Ross et Lepper (1979) ont fait lire à des partisans et à des opposants de la peine de mort les mêmes deux études, l'une favorable à son effet dissuasif, l'autre défavorable. Chaque camp a jugé plus solide l'étude qui allait dans son sens et tous en sont ressortis plus convaincus qu'avant.
 
-**L'investisseur convaincu** : persuadé qu'une action va monter, il lit les analyses favorables, ignore les avertissements et réinterprète chaque mouvement baissier comme une "correction temporaire".
+## Limites
 
-**Le recrutement** : un recruteur qui a une bonne impression dès les premières minutes cherche inconsciemment à confirmer ce jugement et interprète les réponses ambiguës positivement.
+**Une stratégie souvent raisonnable** : Joshua Klayman et Young-Won Ha (1987) montrent que tester les cas qui devraient confirmer son hypothèse est souvent une bonne façon de la vérifier. Ce n'est un biais que dans certaines situations, comme celle de la tâche 2-4-6.
 
-**Les théories du complot** : elles sont structurellement imperméables à la contradiction : toute preuve contraire est réinterprétée comme preuve supplémentaire de la conspiration. Le biais de confirmation est le carburant des systèmes de croyances fermés.
+**Des bulles de filtre à relativiser** : on accuse souvent les algorithmes de recommandation d'enfermer chacun dans ses opinions. Sur Facebook, Eytan Bakshy, Solomon Messing et Lada Adamic (2015) trouvent pourtant que ce sont les choix des utilisateurs, plus que le classement du fil d'actualité, qui limitent leur exposition aux idées opposées. L'étude a été menée par des chercheurs de Facebook.
 
 ## Contre-mesures
 

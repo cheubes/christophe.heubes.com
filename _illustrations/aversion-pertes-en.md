@@ -21,15 +21,7 @@ This is not a matter of objective value, but a fundamental asymmetry of human ps
 
 ## Why it matters
 
-Loss aversion explains a multitude of irrational behaviors:
-
-**In investing**: investors hold losing positions for too long (hoping to "recover") and sell winning positions too early (afraid to "lose again"). This is the disposition effect, described by Shefrin and Statman (1985).
-
-**In management**: fear of losing existing benefits (salary, status, perks) is a far more powerful driver of resistance to change than the promise of future gain.
-
-**In negotiation**: framing an offer as "avoiding a loss" rather than an "opportunity for gain" often makes it more persuasive.
-
-**In public policy**: removing an existing benefit, even an inefficient one, sparks far more opposition than declining to create an equivalent one. Those who receive it experience its removal as a loss, whereas a benefit that never existed is only a missed gain.
+**In investing**: investors hold losing positions for too long, hoping to "get even", and sell winning positions too early. This is the disposition effect, described by Hersh Shefrin and Meir Statman (1985). In 1998, Terrance Odean confirmed it on the accounts of 10,000 clients of an American brokerage: they realized their gains far more readily than their losses.
 
 ## Examples
 
@@ -37,9 +29,13 @@ Loss aversion explains a multitude of irrational behaviors:
 
 **The endowment effect**: we value an object we own more than the same object we don't have. In the experiment by Kahneman, Knetsch and Thaler (1990), participants who had been given a mug asked for about twice as much to part with it as the others were willing to pay to acquire it.
 
-**Status quo bias**: we prefer to change nothing even when changing would be objectively advantageous, because any change involves potential losses.
+**Status quo bias**: in 1988, William Samuelson and Richard Zeckhauser showed that an option is chosen more often when it is presented as the current situation. Among Harvard faculty, new health plans attracted newcomers far more than those who had already chosen theirs.
 
-**Marketing "losses"**: "don't miss this offer" or "last day to take advantage" directly exploit loss aversion to accelerate purchasing decisions.
+## Limits
+
+**Less general than often claimed**: David Gal and Derek Rucker (2018) argue that loss aversion was turned into a law too quickly. For small amounts in particular, studies do not always find it.
+
+**An order of magnitude that holds**: the meta-analysis by Alexander Brown, Taisuke Imai, Ferdinand Vieider and Colin Camerer (2024), which pools 607 estimates from 150 articles, finds an average coefficient of 1.96. A loss therefore weighs on average about twice as much as an equivalent gain.
 
 ## Countermeasures
 

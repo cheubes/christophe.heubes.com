@@ -21,15 +21,9 @@ This bias is not merely passive (ignoring contrary information): it is often act
 
 ## Why it matters
 
-Confirmation bias profoundly affects the quality of decisions:
-
-**In diagnostic medicine**: once a doctor has a hypothesis, they tend to look for signs that confirm it and minimize those that contradict it. This is one of the main sources of diagnostic errors.
+**In diagnostic medicine**: once a doctor has a hypothesis, they tend to look for signs that confirm it and downplay those that contradict it. Emergency physician Pat Croskerry (2002) lists this bias among the causes of diagnostic errors.
 
 **In science**: researchers can, consciously or unconsciously, collect data, analyze results or write conclusions in ways that confirm their initial hypothesis. Replication and peer review exist partly to counterbalance this bias.
-
-**In management**: a leader convinced of a strategy will naturally interpret ambiguous data as confirmations and explain contrary signals as "exceptions".
-
-**In political and social debates**: recommendation algorithms can amplify confirmation bias by creating "filter bubbles": we end up seeing only what already reinforces our opinions.
 
 ## Examples
 
@@ -37,11 +31,11 @@ Confirmation bias profoundly affects the quality of decisions:
 
 **Same studies, two conclusions**: Lord, Ross and Lepper (1979) had supporters and opponents of the death penalty read the same two studies, one supporting its deterrent effect, the other not. Each side rated the study that agreed with it as more convincing and both came away more convinced than before.
 
-**The convinced investor**: persuaded that a stock will rise, they read favorable analyses, ignore warnings and reinterpret every downward movement as a "temporary correction".
+## Limits
 
-**Recruitment**: a recruiter who has a good impression in the first few minutes unconsciously seeks to confirm that judgment, interpreting ambiguous answers positively.
+**Often a reasonable strategy**: Joshua Klayman and Young-Won Ha (1987) showed that testing the cases expected to confirm a hypothesis is often a good way to check it. It is a bias only in certain situations, such as the 2-4-6 task.
 
-**Conspiracy theories**: they are structurally impervious to contradiction: any contrary evidence is reinterpreted as further proof of the conspiracy. Confirmation bias is the fuel of closed belief systems.
+**Filter bubbles in perspective**: recommendation algorithms are often blamed for locking people into their opinions. On Facebook, however, Eytan Bakshy, Solomon Messing and Lada Adamic (2015) found that users' own choices, more than News Feed ranking, limited their exposure to opposing views. The study was conducted by Facebook researchers.
 
 ## Countermeasures
 

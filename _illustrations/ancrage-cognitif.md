@@ -21,17 +21,15 @@ Une fois qu'une "ancre" est posée, qu'elle soit pertinente ou arbitraire, tous 
 
 ## Pourquoi c'est important
 
-L'ancrage est l'un des biais cognitifs les plus robustes et les plus exploités :
-
-**En négociation** : la première offre posée sur la table (même absurde) fixe le cadre de référence. Le vendeur qui annonce 120 000 € en premier rend 90 000 € "raisonnable", même si le bien vaut 70 000 €.
+**En négociation** : la première offre fixe le cadre de toute la discussion. Sur trois expériences, Adam Galinsky et Thomas Mussweiler (2001) montrent qu'elle prédit fortement le prix final et que celui qui la formule obtient en général un meilleur résultat, qu'il soit acheteur ou vendeur.
 
 **Dans le commerce** : afficher un prix "barré" (ancien prix) avant le prix promotionnel exploite directement l'ancrage. La perception de la remise dépend de l'ancre, pas de la valeur réelle.
 
-**En médecine** : le premier diagnostic posé par un médecin sert d'ancre pour tous les suivants. Les erreurs de diagnostic persistent souvent parce que personne ne remet en question l'ancre initiale.
+**En médecine** : le médecin urgentiste Pat Croskerry (2002) range l'ancrage parmi les biais à l'origine d'erreurs de diagnostic. On se fixe sur les premiers éléments du tableau clinique et on ne révise pas ce jugement quand de nouvelles informations arrivent.
 
 ## Exemples
 
-**L'expérience de la roue de loterie** : Kahneman et Tversky ont demandé à des sujets de faire tourner une roue (truquée, s'arrêtant sur 10 ou 65), puis d'estimer le pourcentage de pays africains à l'ONU. Le groupe ayant eu 65 a donné une estimation médiane de 45 %, contre 25 % pour le groupe 10.
+**L'expérience de la roue de loterie** : Tversky et Kahneman (1974) ont demandé à des sujets de faire tourner une roue (truquée, s'arrêtant sur 10 ou 65), puis d'estimer le pourcentage de pays africains à l'ONU. Le groupe ayant eu 65 a donné une estimation médiane de 45 %, contre 25 % pour le groupe 10.
 
 **Les juges et les dés** : Englich, Mussweiler et Strack (2006) ont fait lancer à des juges allemands expérimentés des dés truqués (tombant sur 3 ou 9) avant de statuer sur un cas de vol à l'étalage. Ceux qui avaient obtenu 9 ont prononcé en moyenne près de 8 mois de prison, contre environ 5 mois pour ceux qui avaient obtenu 3.
 

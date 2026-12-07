@@ -21,15 +21,7 @@ Ce n'est pas une question de valeur objective, mais une asymétrie fondamentale 
 
 ## Pourquoi c'est important
 
-L'aversion aux pertes explique une multitude de comportements irrationnels :
-
-**En investissement** : les investisseurs conservent trop longtemps leurs positions perdantes (espoir de "récupérer") et vendent trop tôt leurs positions gagnantes (peur de "reperdre"). C'est l'effet de disposition, décrit par Shefrin et Statman (1985).
-
-**En management** : la peur de perdre des acquis (salaire, statut, avantages) est un moteur de résistance au changement bien plus puissant que la promesse d'un gain futur.
-
-**En négociation** : formuler une offre comme "évitement d'une perte" plutôt que comme "opportunité de gain" la rend souvent plus persuasive.
-
-**En politique publique** : supprimer une aide existante, même inefficace, suscite bien plus d'opposition que renoncer à créer une aide équivalente. Ceux qui en bénéficient vivent sa suppression comme une perte, alors qu'une aide jamais créée n'est qu'un gain manqué.
+**En investissement** : les investisseurs conservent trop longtemps leurs positions perdantes, dans l'espoir de "se refaire", et vendent trop tôt leurs positions gagnantes. C'est l'effet de disposition, décrit par Hersh Shefrin et Meir Statman (1985). En 1998, Terrance Odean le confirme sur les comptes de 10 000 clients d'un courtier américain : ils réalisent leurs gains bien plus volontiers que leurs pertes.
 
 ## Exemples
 
@@ -37,9 +29,13 @@ L'aversion aux pertes explique une multitude de comportements irrationnels :
 
 **L'effet de dotation** : on valorise davantage un objet qu'on possède que le même objet qu'on n'a pas. Dans l'expérience de Kahneman, Knetsch et Thaler (1990), les participants qui avaient reçu une tasse en demandaient environ deux fois plus que ce que les autres étaient prêts à payer pour l'acquérir.
 
-**Le biais du statu quo** : on préfère ne rien changer même quand changer serait objectivement avantageux, parce que tout changement implique de potentielles pertes.
+**Le biais du statu quo** : en 1988, William Samuelson et Richard Zeckhauser montrent qu'une option est plus souvent choisie quand elle est présentée comme la situation actuelle. Chez les enseignants de Harvard, les nouveaux plans de santé attirent bien davantage les nouveaux arrivants que ceux qui avaient déjà choisi le leur.
 
-**Les "pertes" marketing** : "ne ratez pas cette offre" ou "dernier jour pour en profiter" exploitent directement l'aversion aux pertes pour accélérer les décisions d'achat.
+## Limites
+
+**Un effet moins général qu'on ne le dit** : David Gal et Derek Rucker (2018) soutiennent que l'aversion aux pertes a été érigée en loi trop vite. Pour de petits montants notamment, les études ne la retrouvent pas toujours.
+
+**Un ordre de grandeur qui tient** : la méta-analyse d'Alexander Brown, Taisuke Imai, Ferdinand Vieider et Colin Camerer (2024), qui rassemble 607 estimations issues de 150 articles, trouve un coefficient moyen de 1,96. Une perte pèse donc en moyenne à peu près deux fois plus qu'un gain équivalent.
 
 ## Contre-mesures
 

@@ -21,13 +21,13 @@ Baruch Fischhoff l'a démontré expérimentalement en 1975 : des participants �
 
 ## Pourquoi c'est important
 
-Ce biais est particulièrement dangereux dans l'évaluation des décisions passées :
-
 **Évaluation des décisions** : les post-mortems deviennent inexacts, car on juge des décisions avec la certitude du recul, sans reproduire l'incertitude du moment.
 
 **Surconfiance** : si on a l'impression d'avoir "su" à l'avance, on se croit à tort bon prévisionniste.
 
 **Culture d'apprentissage** : en entreprise, il conduit à des autopsies biaisées ("c'était évident que ce projet allait échouer") qui désignent des coupables au lieu de comprendre ce qui était réellement prévisible.
+
+**Un effet robuste** : la méta-analyse de Rebecca Guilbault et ses collègues (2004), qui porte sur 95 études, retrouve le biais de façon constante, avec un effet modéré. Les techniques censées le réduire n'y montrent guère d'efficacité.
 
 ## Exemples
 
@@ -35,13 +35,7 @@ Ce biais est particulièrement dangereux dans l'évaluation des décisions pass�
 
 **Le jugement de négligence** : Kamin et Rachlinski (1995) ont présenté le cas d'une ville qui devait décider de prendre ou non des précautions contre une inondation. Environ un quart des participants jugeait ces précautions nécessaires. Parmi ceux à qui l'on disait que l'inondation avait eu lieu, plus de la moitié estimait la ville coupable de négligence.
 
-**Crash boursier** : "Tout le monde voyait que ça allait s'effondrer." Une certitude rétrospective qui efface l'incertitude réelle de l'époque.
-
-**Victoire électorale** : "Avec un candidat comme ça, le résultat ne faisait aucun doute." Pourtant, personne ne l'annonçait avec certitude avant le scrutin.
-
-**Bug en production** : "On aurait dû tester ce cas de toute façon." Mais ce cas n'était pas évident avant que le bug se produise.
-
-**Accident industriel** : après un accident, les enquêteurs sous-estiment à quel point les signaux d'alerte étaient ambigus avant l'événement.
+**Les médecins** : en 1981, Hal Arkes et ses collègues présentent un même cas clinique à des médecins, avec quatre diagnostics possibles. Ceux à qui l'on indique le diagnostic final estiment qu'ils lui auraient accordé une probabilité plus élevée que ne le font ceux qui l'ignorent.
 
 ## Contre-mesures
 

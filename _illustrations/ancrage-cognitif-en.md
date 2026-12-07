@@ -21,17 +21,15 @@ Once an "anchor" is set, whether relevant or arbitrary, all subsequent adjustmen
 
 ## Why it matters
 
-Anchoring is one of the most robust and exploited cognitive biases:
-
-**In negotiation**: the first offer placed on the table (even an absurd one) sets the reference frame. A seller who opens at $120,000 makes $90,000 seem "reasonable", even if the property is worth $70,000.
+**In negotiation**: the first offer sets the frame for the whole discussion. Across three experiments, Adam Galinsky and Thomas Mussweiler (2001) showed that it strongly predicts the final price and that whoever makes it usually gets a better outcome, whether buyer or seller.
 
 **In retail**: displaying a "struck-through" price (old price) before the promotional price directly exploits anchoring. The perception of the discount depends on the anchor, not the real value.
 
-**In medicine**: the first diagnosis given by a doctor acts as an anchor for all subsequent ones. Diagnostic errors often persist because no one questions the initial anchor.
+**In medicine**: emergency physician Pat Croskerry (2002) lists anchoring among the biases behind diagnostic errors. Clinicians lock onto the first features of a presentation and fail to revise that judgment as new information arrives.
 
 ## Examples
 
-**The lottery wheel experiment**: Kahneman and Tversky asked subjects to spin a wheel (rigged to stop at 10 or 65), then estimate the percentage of African countries in the UN. The group that got 65 gave a median estimate of 45%, versus 25% for the group that got 10.
+**The lottery wheel experiment**: Tversky and Kahneman (1974) asked subjects to spin a wheel (rigged to stop at 10 or 65), then estimate the percentage of African countries in the UN. The group that got 65 gave a median estimate of 45%, versus 25% for the group that got 10.
 
 **Judges and dice**: Englich, Mussweiler and Strack (2006) had experienced German judges roll loaded dice (landing on 3 or 9) before sentencing a shoplifting case. Those who rolled 9 handed down nearly 8 months in prison on average, versus about 5 months for those who rolled 3.
 

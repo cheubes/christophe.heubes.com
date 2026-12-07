@@ -21,13 +21,7 @@ Amos Tversky et Daniel Kahneman ont décrit cette heuristique en 1973. Ses effet
 
 ## Pourquoi c'est important
 
-Ce biais déforme notre évaluation des risques et oriente des décisions individuelles comme collectives :
-
 **Évaluation des risques** : la couverture médiatique intensive d'événements rares (attentats, crashs aériens) les rend plus présents à l'esprit, donc plus redoutés, que des dangers bien plus fréquents mais silencieux.
-
-**Politiques publiques** : les gouvernements surréagissent aux événements spectaculaires, tandis que des menaces lentes et invisibles (obésité, tabac, changement climatique) sont chroniquement sous-traitées.
-
-**Marchés financiers** : après un événement négatif récent, les investisseurs surestiment la probabilité qu'il se répète.
 
 ## Exemples
 
@@ -35,9 +29,7 @@ Ce biais déforme notre évaluation des risques et oriente des décisions indivi
 
 **Terrorisme et aviation** : après le 11-Septembre, beaucoup d'Américains ont préféré la voiture à l'avion. Gerd Gigerenzer (2004) a estimé à environ 1 500 le nombre de morts supplémentaires sur les routes dans l'année qui a suivi, soit environ six fois le nombre de personnes tuées à bord des quatre avions détournés.
 
-**Assurance catastrophe** : les souscriptions d'assurance contre les catastrophes naturelles bondissent après un séisme, puis retombent à mesure que le souvenir s'estompe.
-
-**Gestion de projet** : les managers qui ont récemment vécu un projet en retard surestiment le risque de retard dans leurs prévisions suivantes.
+**L'assurance inondation** : aux États-Unis, Justin Gallagher (2014) observe que les souscriptions d'assurance contre les inondations augmentent de près de 10 % dans un comté l'année qui suit une inondation, puis retombent progressivement en une quinzaine d'années, à mesure que le souvenir s'estompe.
 
 ## Contre-mesures
 

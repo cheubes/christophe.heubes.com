@@ -21,13 +21,7 @@ Amos Tversky and Daniel Kahneman described this heuristic in 1973. Its effects o
 
 ## Why it matters
 
-This bias distorts our assessment of risk and shapes both individual and collective decisions:
-
 **Risk assessment**: intense media coverage of rare events (terrorist attacks, plane crashes) makes them more present in our minds, and therefore more feared, than far more frequent but silent dangers.
-
-**Public policy**: governments overreact to spectacular events, while slow and invisible threats (obesity, tobacco, climate change) are chronically undertreated.
-
-**Financial markets**: after a recent negative event, investors overestimate the probability that it will happen again.
 
 ## Examples
 
@@ -35,9 +29,7 @@ This bias distorts our assessment of risk and shapes both individual and collect
 
 **Terrorism and air travel**: after 9/11, many Americans chose to drive rather than fly. Gerd Gigerenzer (2004) estimated that around 1,500 additional people died on the roads in the following year, about six times the number of people killed aboard the four hijacked planes.
 
-**Disaster insurance**: disaster insurance sales surge after an earthquake, then fall back as the memory fades.
-
-**Project management**: managers who recently experienced a delayed project overestimate the risk of delay in their next estimates.
+**Flood insurance**: in the United States, Justin Gallagher (2014) found that flood insurance take-up in a county rises by nearly 10% in the year after a flood, then gradually falls back over about fifteen years as the memory fades.
 
 ## Countermeasures
 

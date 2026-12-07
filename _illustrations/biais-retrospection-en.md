@@ -21,13 +21,13 @@ Baruch Fischhoff demonstrated this experimentally in 1975: participants told the
 
 ## Why it matters
 
-This bias is particularly dangerous when evaluating past decisions:
-
 **Decision evaluation**: post-mortems become inaccurate, because decisions are judged with the certainty of hindsight, without reproducing the uncertainty of the moment.
 
 **Overconfidence**: if we feel we "knew" in advance, we mistakenly believe we are good forecasters.
 
 **Learning culture**: in organizations, it leads to biased retrospectives ("it was obvious that project would fail") that look for culprits instead of understanding what was actually predictable.
+
+**A robust effect**: the meta-analysis by Rebecca Guilbault and her colleagues (2004), covering 95 studies, finds the bias consistently, with a moderate effect. Techniques meant to reduce it show little effectiveness.
 
 ## Examples
 
@@ -35,13 +35,7 @@ This bias is particularly dangerous when evaluating past decisions:
 
 **Judging negligence**: Kamin and Rachlinski (1995) presented the case of a city deciding whether to take precautions against a flood. About a quarter of participants judged the precautions necessary. Among those told that the flood had occurred, more than half found the city negligent.
 
-**Stock market crash**: "Everyone could see it was going to collapse." A retrospective certainty that erases the genuine uncertainty of the time.
-
-**Election result**: "With a candidate like that, the result was never in doubt." Yet nobody announced it with confidence before the vote.
-
-**Production bug**: "We should have tested that case anyway." But the case was not obvious before the bug occurred.
-
-**Industrial accident**: after the fact, investigators underestimate how ambiguous the warning signals were before the event.
+**Physicians**: in 1981, Hal Arkes and his colleagues gave physicians the same clinical case with four possible diagnoses. Those told the final diagnosis believed they would have given it a higher probability than did those who did not know it.
 
 ## Countermeasures
 
