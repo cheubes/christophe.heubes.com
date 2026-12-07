@@ -21,23 +21,13 @@ The term was introduced by psychologist Edward Thorndike in a 1920 article, *A C
 
 ## Why it matters
 
-The halo effect deeply biases our professional and personal judgments:
-
 **In recruiting**: appearance weighs far beyond what it reveals. Dion, Berscheid and Walster (1972) showed that people judged attractive from a photo were also credited with a better personality and a happier future: what is beautiful seems good.
-
-**In management**: during annual reviews, an employee who shines on one visible point (ease in meetings, responsiveness) is often rated highly on every criterion, including those no one has ever observed.
-
-**In marketing**: premium brands seem better even when the product is objectively identical and the success of a flagship product rubs off on the rest of the range.
 
 **The horn effect**: the mechanism also works in reverse. A single negative trait degrades the entire perception.
 
 ## Examples
 
-**Job interview**: a well-dressed candidate is judged more intelligent, regardless of their answers.
-
-**Apple**: the brand's products are perceived as more reliable and innovative than equivalent competitors, thanks to the brand's halo.
-
-**Rating a teacher** (Nisbett and Wilson, 1977): students watched the same instructor, filmed either warm or cold. In the warm version, they rated his appearance, mannerisms and even his accent as more appealing, yet denied that his warmth had influenced those judgments.
+**Rating a teacher**: in 1977, Richard Nisbett and Timothy Wilson had students watch the same instructor, filmed either warm or cold. In the warm version, they rated his appearance, mannerisms and even his accent as more appealing, yet denied that his warmth had influenced those judgments.
 
 **Successful companies**: in *The Halo Effect* (2007), Phil Rosenzweig shows that the business press credits successful companies with remarkable strategy, culture and leadership, then judges those same qualities deficient as soon as results decline, even though the practices described have not changed.
 

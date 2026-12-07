@@ -21,9 +21,7 @@ Le nom vient d'une anecdote de l'Inde coloniale, racontée plus bas, et l'expres
 
 ## Pourquoi c'est important
 
-L'effet cobra est une mise en garde contre la naïveté des systèmes d'incitation :
-
-**Les acteurs s'adaptent** : les individus réagissent aux règles, souvent de manière créative. Concevoir une politique sans anticiper ces adaptations, c'est risquer d'aggraver le problème qu'on cherche à résoudre.
+**Les acteurs s'adaptent** : les individus réagissent aux règles, souvent de manière créative. Concevoir une politique sans anticiper ces adaptations, c'est risquer d'aggraver le problème qu'on cherche à résoudre. C'est aussi le mécanisme que décrit la [loi de Goodhart](/illustrations/loi-goodhart/).
 
 **Les effets sont différés** : le détournement reste souvent invisible tant que l'incitation semble fonctionner. Dans l'anecdote des cobras, c'est l'arrêt de la prime qui transforme un gaspillage en catastrophe.
 
@@ -33,13 +31,9 @@ L'effet cobra est une mise en garde contre la naïveté des systèmes d'incitati
 
 **Les cobras de Delhi** : pour réduire le nombre de cobras, l'administration britannique aurait offert une prime pour chaque cobra mort. Des habitants se seraient mis à en élever pour toucher la prime. Quand l'administration l'a supprimée, les éleveurs ont relâché leurs cobras devenus sans valeur et la ville en a compté plus qu'au départ. Aucune archive ne confirme cette histoire, probablement apocryphe, mais elle résume parfaitement le mécanisme.
 
-**Les rats de Hanoï** (1902) : pour lutter contre la peste, l'administration coloniale française paie une prime pour chaque queue de rat rapportée. On voit bientôt circuler des rats sans queue : les habitants coupent la queue et relâchent l'animal, qui continue à se reproduire. Des élevages de rats sont même découverts en périphérie de la ville. L'épisode a été documenté par l'historien Michael Vann (2003).
+**Les rats de Hanoï** : en 1902, pour lutter contre la peste, l'administration coloniale française paie une prime pour chaque queue de rat rapportée. On voit bientôt circuler des rats sans queue : les habitants coupent la queue et relâchent l'animal, qui continue à se reproduire. Des élevages de rats sont même découverts en périphérie de la ville. L'épisode a été documenté par l'historien Michael Vann (2003).
 
-**Les restrictions de circulation à Mexico** (1989) : le programme "Hoy No Circula" interdit à chaque voiture de rouler un jour par semaine, selon sa plaque. Beaucoup de ménages achètent alors une seconde voiture, souvent plus ancienne et plus polluante. L'économiste Lucas Davis (2008) ne trouve aucune amélioration mesurable de la qualité de l'air.
-
-**Les métriques de performance** : des objectifs chiffrés (nombre d'appels traités, taux de clôture de tickets) poussent à optimiser le chiffre au détriment du service réel (voir aussi : [Loi de Goodhart](/illustrations/loi-goodhart/)).
-
-**Les tests scolaires standardisés** : les enseignants "préparent aux tests" plutôt qu'à la compréhension profonde.
+**Les restrictions de circulation à Mexico** : en 1989, le programme "Hoy No Circula" interdit à chaque voiture de rouler un jour par semaine, selon sa plaque. Beaucoup de ménages achètent alors une seconde voiture, souvent plus ancienne et plus polluante. L'économiste Lucas Davis (2008) ne trouve aucune amélioration mesurable de la qualité de l'air.
 
 ## Contre-mesures
 

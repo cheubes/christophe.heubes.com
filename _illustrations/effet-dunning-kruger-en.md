@@ -13,33 +13,27 @@ permalink: /en/illustrations/effet-dunning-kruger/
 
 ## Definition
 
-The **Dunning-Kruger effect** is a cognitive bias identified by psychologists Justin Kruger and David Dunning in a 1999 article published in the *Journal of Personality and Social Psychology*, titled *Unskilled and Unaware of It*. On tests of humor, grammar and logical reasoning, participants in the bottom quarter scored on average in the 12th percentile, but estimated themselves in the 62nd. The top performers, for their part, slightly underestimated their rank.
+The **Dunning-Kruger effect** is a cognitive bias identified by psychologists Justin Kruger and David Dunning in a 1999 article published in the *Journal of Personality and Social Psychology*, titled *Unskilled and Unaware of It*. The least competent clearly overestimated their level.
 
 The proposed explanation: **knowing what you don't know already requires a level of competence that novices have not yet acquired**. The skills needed to do well are the same skills needed to judge whether you are doing well. By nature, our own ignorance is invisible to us.
-
-Later research shows that part of the effect stems from statistical artifacts, such as regression to the mean and the general tendency to rate oneself above average (Nuhfer et al., 2016; Gignac and Zajenkowski, 2020). The effect is observed in many domains, but it is more modest and more debated than often claimed.
 
 > Our gaps hide our gaps from us.
 
 ## Why it matters
 
-This bias appears across almost every professional and social context:
-
-**In management**: an inexperienced leader may make rapid, decisive decisions where an expert hesitates, not because they see more clearly, but because they haven't yet measured the risks. Their apparent confidence can be perceived as leadership while actually reflecting unconscious ignorance.
-
-**In public debate**: people least informed on a topic (epidemiology, economics, law) are often the most assertive in their positions. The complexity is simply invisible to them.
-
-**In recruiting**: candidates who overestimate their competence sometimes perform better in interviews than experts who self-assess more accurately.
-
 **In learning**: without outside feedback, a beginner has no reliable way to measure their gaps, since their criteria for judging are as incomplete as their knowledge. External assessments and detailed corrections are therefore essential to progress.
+
+**Outside the lab**: in 2008, Joyce Ehrlinger, David Dunning, Justin Kruger and their colleagues found the effect in five studies, including during real university exams and when a reward was promised for accurate self-assessment.
 
 ## Examples
 
-**Self-taught investors**: a few months after starting to trade, many believe they can beat the market. The correction typically arrives with the first real downturn.
+**The founding study**: on tests of humor, grammar and logical reasoning, Kruger and Dunning's (1999) participants in the bottom quarter scored on average in the 12th percentile, but estimated themselves in the 62nd. The top performers, for their part, slightly underestimated their rank.
 
-**Driving**: young drivers (less than two years since getting their license) are statistically both the most accident-prone and the most confident in their driving ability.
+## Limits
 
-**Junior developers' estimates**: a junior developer often judges a feature "simple" because they do not yet see the edge cases, security or maintenance concerns that an experienced developer anticipates right away.
+**Partly a statistical artifact**: later research shows that part of the effect stems from regression to the mean and the general tendency to rate oneself above average (Nuhfer et al., 2016; Gignac and Zajenkowski, 2020).
+
+**More modest than its fame suggests**: the effect is observed in many domains, but it is weaker and more debated than its popularity suggests.
 
 ## Countermeasures
 

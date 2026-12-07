@@ -21,23 +21,13 @@ Le terme a été introduit par le psychologue Edward Thorndike dans un article d
 
 ## Pourquoi c'est important
 
-L'effet de halo biaise profondément nos jugements professionnels et personnels :
-
 **En recrutement** : l'apparence pèse bien au-delà de ce qu'elle dit. Dion, Berscheid et Walster (1972) ont montré que des personnes jugées séduisantes sur photo se voyaient aussi attribuer une meilleure personnalité et un avenir plus heureux : ce qui est beau paraît bon.
-
-**En management** : lors des évaluations annuelles, un collaborateur brillant sur un point visible (aisance en réunion, réactivité) est souvent noté haut sur tous les critères, y compris ceux qu'on n'a jamais observés.
-
-**En marketing** : les marques premium semblent meilleures même quand le produit est objectivement identique et la réussite d'un produit phare rejaillit sur tout le reste de la gamme.
 
 **L'effet de corne** : le mécanisme fonctionne aussi à l'envers. Un seul trait négatif dégrade toute la perception.
 
 ## Exemples
 
-**Entretien d'embauche** : un candidat bien habillé est jugé plus intelligent, indépendamment de ses réponses.
-
-**Apple** : les produits de la marque sont perçus comme plus fiables et innovants qu'un concurrent équivalent, grâce au halo de la marque.
-
-**L'évaluation d'un enseignant** (Nisbett et Wilson, 1977) : des étudiants regardent un même professeur, filmé soit chaleureux, soit froid. Dans la version chaleureuse, ils jugent son physique, ses manières et même son accent plus agréables et nient pourtant que sa chaleur ait influencé ces jugements.
+**L'évaluation d'un enseignant** : en 1977, Richard Nisbett et Timothy Wilson font regarder à des étudiants un même professeur, filmé soit chaleureux, soit froid. Dans la version chaleureuse, ils jugent son physique, ses manières et même son accent plus agréables et nient pourtant que sa chaleur ait influencé ces jugements.
 
 **Les entreprises qui réussissent** : dans *The Halo Effect* (2007), Phil Rosenzweig montre que la presse économique prête une stratégie, une culture et un leadership remarquables aux entreprises qui réussissent, puis juge ces mêmes qualités défaillantes dès que les résultats baissent, alors que les pratiques décrites sont restées les mêmes.
 

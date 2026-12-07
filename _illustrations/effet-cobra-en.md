@@ -21,9 +21,7 @@ The name comes from an anecdote from colonial India, told below, and the express
 
 ## Why it matters
 
-The cobra effect is a warning against naive incentive design:
-
-**People adapt**: individuals react to rules, often creatively. Designing a policy without anticipating these adaptations risks worsening the very problem it was meant to solve.
+**People adapt**: individuals react to rules, often creatively. Designing a policy without anticipating these adaptations risks worsening the very problem it was meant to solve. It is also the mechanism described by [Goodhart's law](/en/illustrations/loi-goodhart/).
 
 **The effects are delayed**: the gaming often stays invisible as long as the incentive seems to work. In the cobra anecdote, it is the end of the bounty that turns waste into disaster.
 
@@ -33,13 +31,9 @@ The cobra effect is a warning against naive incentive design:
 
 **The cobras of Delhi**: to reduce the number of cobras, the British administration reportedly offered a bounty for every dead cobra. Some locals allegedly started breeding them to collect it. When the administration canceled the bounty, the breeders released their now worthless cobras and the city ended up with more than before. No archive confirms this story, which is probably apocryphal, but it captures the mechanism perfectly.
 
-**The rats of Hanoi** (1902): to fight the plague, the French colonial administration paid a bounty for every rat tail brought in. Tailless rats soon appeared in the streets: residents cut off the tail and released the animal, which kept breeding. Rat farms were even discovered on the outskirts of the city. The episode was documented by the historian Michael Vann (2003).
+**The rats of Hanoi**: in 1902, to fight the plague, the French colonial administration paid a bounty for every rat tail brought in. Tailless rats soon appeared in the streets: residents cut off the tail and released the animal, which kept breeding. Rat farms were even discovered on the outskirts of the city. The episode was documented by the historian Michael Vann (2003).
 
-**Driving restrictions in Mexico City** (1989): the "Hoy No Circula" program banned each car from the road one day a week, based on its license plate. Many households responded by buying a second car, often older and more polluting. The economist Lucas Davis (2008) found no measurable improvement in air quality.
-
-**Performance metrics**: numerical targets (calls handled, ticket closure rates) push people to optimize the number at the expense of actual service (see also: [Goodhart's Law](/en/illustrations/loi-goodhart/)).
-
-**Standardized school tests**: teachers "teach to the test" rather than for deep understanding.
+**Driving restrictions in Mexico City**: in 1989, the "Hoy No Circula" program banned each car from the road one day a week, based on its license plate. Many households responded by buying a second car, often older and more polluting. The economist Lucas Davis (2008) found no measurable improvement in air quality.
 
 ## Countermeasures
 
