@@ -3,7 +3,7 @@ layout: illustration
 title: "Clôture de Chesterton"
 slug: cloture-chesterton
 category: "Épistémologie"
-tagline: "Ne supprime pas ce que tu ne comprends pas encore."
+tagline: "Ne pas supprimer ce qu'on ne comprend pas encore."
 description: "Principe formulé par G. K. Chesterton en 1929 : avant de supprimer une règle ou une structure existante, il faut comprendre pourquoi elle a été mise en place."
 lang: fr
 ref: illustration-cloture-chesterton
@@ -15,9 +15,11 @@ permalink: /illustrations/cloture-chesterton/
 
 La **clôture de Chesterton** est un principe de prudence intellectuelle formulé par G. K. Chesterton dans son essai *The Thing* (1929), au chapitre "The Drift from Domesticity".
 
-La règle est simple : **ne supprime jamais une chose avant de comprendre pourquoi elle existe**. Ce que tu perçois comme inutile ou obsolète a peut-être une raison que tu ne vois pas encore.
+La règle est simple : **ne jamais supprimer une chose avant de comprendre pourquoi elle existe**. Ce qui paraît inutile ou obsolète a peut-être une raison qu'on ne voit pas encore. Chesterton l'illustre par une parabole :
 
-> En matière de réforme des choses, par opposition à leur déformation, il existe un principe clair et simple, un principe que l'on qualifiera sans doute de paradoxe. Il existe en pareil cas une certaine institution ou une certaine loi ; disons, pour simplifier, une clôture ou une barrière érigée en travers d'une route. Le réformateur de type plus moderne s'en approche gaiement et dit : "Je n'en vois pas l'utilité ; débarrassons-nous-en." À quoi le réformateur plus intelligent fera bien de répondre : "Si vous n'en voyez pas l'utilité, je ne vous laisserai certainement pas la supprimer. Allez-vous-en et réfléchissez. Puis, quand vous pourrez revenir me dire que vous en voyez l'utilité, je vous permettrai peut-être de la détruire."
+"En matière de réforme des choses, par opposition à leur déformation, il existe un principe clair et simple, un principe que l'on qualifiera sans doute de paradoxe. Il existe en pareil cas une certaine institution ou une certaine loi ; disons, pour simplifier, une clôture ou une barrière érigée en travers d'une route. Le réformateur de type plus moderne s'en approche gaiement et dit : 'Je n'en vois pas l'utilité ; débarrassons-nous-en.' À quoi le réformateur plus intelligent fera bien de répondre : 'Si vous n'en voyez pas l'utilité, je ne vous laisserai certainement pas la supprimer. Allez-vous-en et réfléchissez. Puis, quand vous pourrez revenir me dire que vous en voyez l'utilité, je vous permettrai peut-être de la détruire.'"
+
+> Avant de démonter une clôture, savoir pourquoi on l'a posée.
 
 ## Pourquoi c'est important
 

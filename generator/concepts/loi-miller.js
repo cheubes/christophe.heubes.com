@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Miller",
   category:    'Psychologie & Comportement',
   tagline:     "La mémoire de travail ne retient qu'une poignée d'éléments à la fois.",
-  description: "Idée tirée de l'article de George Miller (1956) : la mémoire immédiate est limitée à quelques blocs d'information, et regrouper l'information en blocs permet d'en retenir davantage.",
+  description: "Idée tirée de l'article de George Miller (1956) : la mémoire immédiate est limitée à quelques blocs d'information, et regrouper l'information en blocs permet d'en retenir davantage.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

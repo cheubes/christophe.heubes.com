@@ -15,7 +15,7 @@ permalink: /en/illustrations/biais-survivant/
 
 **Survivorship bias** is a cognitive error in which conclusions are drawn only from cases that survived a selection process, while forgetting that eliminated cases are invisible and yet statistically the majority.
 
-The most famous example comes from World War II. The statistician Abraham Wald, a member of the Statistical Research Group at Columbia University, studied the hits recorded on planes returning from missions, which the military wanted to reinforce where they were hit most. Wald pointed out that those were precisely the areas that did **not** need extra armor, because planes hit there survived. The truly critical spots were the ones with no damage: planes hit there never came back.
+Its most famous illustration comes from the statistician Abraham Wald's work on aircraft armor during World War II.
 
 > What we don't see matters as much as what we do.
 
@@ -32,6 +32,8 @@ This bias profoundly distorts our perception of reality:
 **In history**: we study empires that endured, winning military strategies, innovations that broke through. The graveyard of disappeared ideas, civilizations and inventions remains largely invisible.
 
 ## Examples
+
+**Wald's planes**: during World War II, the statistician Abraham Wald, a member of the Statistical Research Group at Columbia University, studied the hits recorded on planes returning from missions, which the military wanted to reinforce where they were hit most. Wald pointed out that those were precisely the areas that did **not** need extra armor, because planes hit there survived. The truly critical spots were the ones with no damage: planes hit there never came back.
 
 **Advice from self-made millionaires**: when a successful entrepreneur attributes their success to a precise routine, mindset or method, they ignore the thousands of people who followed the same path without result. The advice becomes selection bias dressed up as a lesson.
 

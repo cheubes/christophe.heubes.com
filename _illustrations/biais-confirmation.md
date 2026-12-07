@@ -13,7 +13,7 @@ permalink: /illustrations/biais-confirmation/
 
 ## Définition
 
-Le **biais de confirmation** est l'une des erreurs cognitives les plus universelles et les plus documentées. Il désigne la tendance à rechercher, interpréter, mémoriser et favoriser les informations qui confirment nos croyances ou hypothèses préexistantes, tout en accordant moins d'attention, ou en rejetant, celles qui les contredisent.
+Le **biais de confirmation** est l'une des erreurs cognitives les plus universelles et les plus documentées. Il désigne la tendance à rechercher, interpréter, mémoriser et favoriser les informations qui confirment nos croyances ou hypothèses préexistantes, tout en accordant moins d'attention, ou en rejetant, celles qui les contredisent. Le psychologue britannique Peter Wason l'a mis en évidence dès 1960 avec sa tâche 2-4-6.
 
 Ce biais n'est pas uniquement passif (ignorer l'information contraire) : il est souvent actif. On construit ses sources, ses réseaux, ses lectures pour maximiser la confirmation. On pose des questions dont la forme induit la réponse souhaitée.
 

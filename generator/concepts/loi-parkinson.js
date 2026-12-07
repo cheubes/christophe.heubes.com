@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Parkinson",
   category:    'Management & Organisations',
   tagline:     "Le travail se dilate pour remplir tout le temps disponible.",
-  description: "Formulée par l'historien C. Northcote Parkinson dans un essai satirique de 1955 : le travail s'étend pour occuper tout le temps qu'on lui accorde.",
+  description: "Formulée par l'historien C. Northcote Parkinson dans un essai satirique de 1955 : le travail s'étend pour occuper tout le temps qu'on lui accorde.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

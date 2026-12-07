@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Hick",
   category:    'Psychologie & Comportement',
   tagline:     "Plus il y a de choix, plus la décision prend du temps.",
-  description: "Loi formulée par le psychologue William Edmund Hick en 1952 : le temps pour choisir entre plusieurs options croît avec le logarithme de leur nombre.",
+  description: "Loi formulée par le psychologue William Edmund Hick en 1952 : le temps pour choisir entre plusieurs options croît avec le logarithme de leur nombre.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

@@ -15,7 +15,7 @@ permalink: /illustrations/aversion-pertes/
 
 L'**aversion aux pertes** est un principe central de la théorie des perspectives (*prospect theory*), formulée par Daniel Kahneman et Amos Tversky en 1979. Il stipule que la souffrance psychologique causée par une perte est environ **deux fois plus intense** que le plaisir procuré par un gain équivalent.
 
-Ce n'est pas une question de valeur objective. C'est une asymétrie fondamentale de la psychologie humaine : perdre 100 € "pèse" psychologiquement autant que de gagner 200 €.
+Ce n'est pas une question de valeur objective, mais une asymétrie fondamentale de la psychologie humaine.
 
 > On ne joue pas pour gagner. On joue pour ne pas perdre.
 
@@ -33,7 +33,7 @@ L'aversion aux pertes explique une multitude de comportements irrationnels :
 
 ## Exemples
 
-**Le pari à pile ou face** : dans *Système 1 / Système 2* (2011), Kahneman décrit un pari simple : pile, vous perdez 100 € ; face, vous gagnez 150 €. Bien que le pari soit favorable en moyenne, la plupart des gens le refusent. Il faut généralement leur promettre environ 200 €, soit le double de la perte, pour qu'ils acceptent.
+**Le pari à pile ou face** : dans *Système 1 / Système 2* (2011), Kahneman décrit un pari simple : pile, on perd 100 € ; face, on gagne 150 €. Bien que le pari soit favorable en moyenne, la plupart des gens le refusent. Il faut généralement leur promettre environ 200 €, soit le double de la perte, pour qu'ils acceptent.
 
 **L'effet de dotation** : on valorise davantage un objet qu'on possède que le même objet qu'on n'a pas. Dans l'expérience de Kahneman, Knetsch et Thaler (1990), les participants qui avaient reçu une tasse en demandaient environ deux fois plus que ce que les autres étaient prêts à payer pour l'acquérir.
 

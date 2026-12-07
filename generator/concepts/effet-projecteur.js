@@ -40,9 +40,9 @@ module.exports = {
 
     return `${ring(370, 610, false)}
     ${ring(830, 610, true)}
-    ${label(370, 330, 'CE QUE TU IMAGINES', p.muted, 22, 500)}
+    ${label(370, 330, 'CE QU\'ON IMAGINE', p.muted, 22, 500)}
     ${label(830, 330, 'CE QUI SE PASSE', p.muted, 22, 500)}
-    ${label(370, 880, 'tous les regards sur toi', p.text, 20, 400)}
+    ${label(370, 880, 'tous les regards sur soi', p.text, 20, 400)}
     ${label(830, 880, 'la plupart regardent ailleurs', p.text, 20, 400)}`;
   },
 };

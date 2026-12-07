@@ -15,7 +15,7 @@ permalink: /illustrations/biais-survivant/
 
 Le **biais du survivant** est une erreur cognitive qui consiste à ne tirer des conclusions que des cas ayant survécu à un processus de sélection, en oubliant que les cas éliminés sont invisibles et pourtant statistiquement majoritaires.
 
-L'exemple le plus célèbre vient de la Seconde Guerre mondiale. Le statisticien Abraham Wald, membre du Statistical Research Group de l'université Columbia, étudiait les impacts relevés sur les avions rentrés de mission, que l'on voulait renforcer là où ils étaient le plus touchés. Wald fit remarquer que c'était précisément là qu'il ne fallait **pas** ajouter de blindage, car les avions touchés à ces endroits survivaient. Les endroits vraiment critiques étaient ceux sans impact : les avions touchés là ne rentraient pas.
+Son illustration la plus célèbre vient des travaux du statisticien Abraham Wald sur le blindage des avions, pendant la Seconde Guerre mondiale.
 
 > Ce qu'on ne voit pas compte autant que ce qu'on voit.
 
@@ -32,6 +32,8 @@ Ce biais fausse profondément notre perception de la réalité :
 **En histoire** : on étudie les empires qui ont duré, les stratégies militaires gagnantes, les innovations qui ont percé. Le cimetière des idées, des civilisations et des inventions disparues reste largement invisible.
 
 ## Exemples
+
+**Les avions de Wald** : pendant la Seconde Guerre mondiale, le statisticien Abraham Wald, membre du Statistical Research Group de l'université Columbia, étudiait les impacts relevés sur les avions rentrés de mission, que l'on voulait renforcer là où ils étaient le plus touchés. Wald fit remarquer que c'était précisément là qu'il ne fallait **pas** ajouter de blindage, car les avions touchés à ces endroits survivaient. Les endroits vraiment critiques étaient ceux sans impact : les avions touchés là ne rentraient pas.
 
 **Les conseils de "self-made" millionnaires** : quand un entrepreneur à succès attribue sa réussite à une routine précise, un état d'esprit ou une méthode, il ignore les milliers de personnes ayant suivi le même chemin sans résultat. Le conseil devient un biais de sélection habillé en leçon.
 

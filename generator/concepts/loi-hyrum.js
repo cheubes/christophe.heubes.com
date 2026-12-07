@@ -5,7 +5,7 @@ module.exports = {
   title:       "Loi de Hyrum",
   category:    'Ingénierie & Technologie',
   tagline:     "Avec assez d'utilisateurs, tout comportement observable devient une dépendance.",
-  description: "Observation de l'ingénieur Hyrum Wright, chez Google : quoi que promette la documentation d'une interface, ses utilisateurs finissent par dépendre de tout ce qu'elle laisse observer.",
+  description: "Observation de l'ingénieur Hyrum Wright, chez Google : quoi que promette la documentation d'une interface, ses utilisateurs finissent par dépendre de tout ce qu'elle laisse observer.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

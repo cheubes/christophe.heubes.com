@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Hofstadter",
   category:    'Management & Organisations',
   tagline:     "Tout prend plus longtemps que prévu, même en tenant compte de cette loi.",
-  description: "Loi formulée par Douglas Hofstadter en 1979 : les durées sont sous-estimées, même quand on corrige l'estimation pour en tenir compte.",
+  description: "Loi formulée par Douglas Hofstadter en 1979 : les durées sont sous-estimées, même quand on corrige l'estimation pour en tenir compte.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

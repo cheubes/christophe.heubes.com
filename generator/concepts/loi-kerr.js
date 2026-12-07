@@ -5,7 +5,7 @@ module.exports = {
   title:       "Loi de Kerr",
   category:    'Économie & Incitations',
   tagline:     "On récompense A, on espère B, et on obtient A.",
-  description: "Principe tiré de l'article de Steven Kerr (1975) : quand le système de récompense pousse vers un comportement, il est vain d'en espérer un autre.",
+  description: "Principe tiré de l'article de Steven Kerr (1975) : quand le système de récompense pousse vers un comportement, il est vain d'en espérer un autre.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

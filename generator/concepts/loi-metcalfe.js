@@ -5,7 +5,7 @@ module.exports = {
   title:       "Loi de Metcalfe",
   category:    'Ingénierie & Technologie',
   tagline:     "La valeur d'un réseau croît comme le carré du nombre de ses utilisateurs.",
-  description: "Idée formulée par Robert Metcalfe au début des années 1980 : le coût d'un réseau croît avec le nombre de ses utilisateurs, sa valeur avec le carré de ce nombre.",
+  description: "Idée formulée par Robert Metcalfe au début des années 1980 : le coût d'un réseau croît avec le nombre de ses utilisateurs, sa valeur avec le carré de ce nombre.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

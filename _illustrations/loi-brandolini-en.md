@@ -13,9 +13,7 @@ permalink: /en/illustrations/loi-brandolini/
 
 ## Definition
 
-**Brandolini's law**, or the bullshit asymmetry principle, was formulated on X (formerly Twitter) on January 11, 2013 by Alberto Brandolini, an Italian software developer:
-
-> "The bullshit asimmetry [sic]: the amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it."
+**Brandolini's law**, or the bullshit asymmetry principle, was formulated on X (formerly Twitter) on January 11, 2013 by Alberto Brandolini, an Italian software developer: "The bullshit asimmetry [sic]: the amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it."
 
 In other words, refuting a false claim takes about ten times more energy than producing it. Brandolini said he wrote it after reading Daniel Kahneman's *Thinking, Fast and Slow*, while watching a televised debate between former Prime Minister Silvio Berlusconi and journalist Marco Travaglio. The ten-to-one ratio is a figure of speech, not a measurement.
 

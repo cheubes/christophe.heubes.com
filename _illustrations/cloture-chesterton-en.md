@@ -15,9 +15,11 @@ permalink: /en/illustrations/cloture-chesterton/
 
 **Chesterton's Fence** is a principle of intellectual caution formulated by G. K. Chesterton in his essay *The Thing* (1929), in the chapter "The Drift from Domesticity".
 
-The rule is simple: **never remove something before understanding why it exists**. What you perceive as useless or obsolete may have a reason you cannot yet see.
+The rule is simple: **never remove something before understanding why it exists**. What looks useless or obsolete may have a reason no one can see yet. Chesterton illustrates it with a parable:
 
-> "In the matter of reforming things, as distinct from deforming them, there is one plain and simple principle; a principle which will probably be called a paradox. There exists in such a case a certain institution or law; let us say, for the sake of simplicity, a fence or gate erected across a road. The more modern type of reformer goes gaily up to it and says, 'I don't see the use of this; let us clear it away.' To which the more intelligent type of reformer will do well to answer: 'If you don't see the use of it, I certainly won't let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.'"
+"In the matter of reforming things, as distinct from deforming them, there is one plain and simple principle; a principle which will probably be called a paradox. There exists in such a case a certain institution or law; let us say, for the sake of simplicity, a fence or gate erected across a road. The more modern type of reformer goes gaily up to it and says, 'I don't see the use of this; let us clear it away.' To which the more intelligent type of reformer will do well to answer: 'If you don't see the use of it, I certainly won't let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.'"
+
+> Before tearing down a fence, find out why it was put up.
 
 ## Why it matters
 

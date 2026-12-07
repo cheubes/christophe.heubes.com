@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Conway",
   category:    'Ingénierie & Technologie',
   tagline:     "Les systèmes reflètent la structure de communication de leur organisation.",
-  description: "Formulée par Melvin Conway en 1968 : une organisation qui conçoit un système produit un design qui copie sa propre structure de communication.",
+  description: "Formulée par Melvin Conway en 1968 : une organisation qui conçoit un système produit un design qui copie sa propre structure de communication.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

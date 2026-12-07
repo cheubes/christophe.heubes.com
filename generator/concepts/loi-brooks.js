@@ -5,7 +5,7 @@ module.exports = {
   title:       "Loi de Brooks",
   category:    'Ingénierie & Technologie',
   tagline:     "Ajouter des développeurs à un projet en retard le retarde davantage.",
-  description: "Loi formulée par Fred Brooks dans The Mythical Man-Month (1975) : ajouter du monde à un projet logiciel en retard le retarde encore, à cause de la formation des nouveaux venus et d'une coordination qui croît plus vite que l'effectif.",
+  description: "Loi formulée par Fred Brooks dans The Mythical Man-Month (1975) : ajouter du monde à un projet logiciel en retard le retarde encore, à cause de la formation des nouveaux venus et d'une coordination qui croît plus vite que l'effectif.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

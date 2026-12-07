@@ -4,8 +4,8 @@ module.exports = {
   id:          'aversion-pertes',
   title:       'Aversion aux pertes',
   category:    'Biais & Heuristiques',
-  tagline:     "Perdre 100 € fait plus mal que gagner 100 € ne fait plaisir.",
-  description: "Principe issu de la théorie des perspectives (Kahneman &amp; Tversky) : les pertes ont un impact psychologique environ deux fois plus fort que des gains équivalents.",
+  tagline:     "Perdre 100 € fait plus mal que gagner 100 € ne fait plaisir.",
+  description: "Principe issu de la théorie des perspectives (Kahneman & Tversky) : les pertes ont un impact psychologique environ deux fois plus fort que des gains équivalents.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

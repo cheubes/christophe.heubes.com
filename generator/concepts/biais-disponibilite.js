@@ -5,7 +5,7 @@ module.exports = {
   title:       'Biais de disponibilité',
   category:    'Biais & Heuristiques',
   tagline:     "On juge probable ce qui vient facilement à l'esprit.",
-  description: "Heuristique décrite par Tversky et Kahneman (1973) : on évalue la probabilité d'un événement selon la facilité avec laquelle des exemples nous viennent à l'esprit, et non selon les statistiques réelles.",
+  description: "Heuristique décrite par Tversky et Kahneman (1973) : on évalue la probabilité d'un événement selon la facilité avec laquelle des exemples nous viennent à l'esprit, et non selon les statistiques réelles.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

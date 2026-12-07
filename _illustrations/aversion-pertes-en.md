@@ -15,7 +15,7 @@ permalink: /en/illustrations/aversion-pertes/
 
 **Loss aversion** is a central principle of prospect theory, formulated by Daniel Kahneman and Amos Tversky in 1979. It states that the psychological suffering caused by a loss is approximately **twice as intense** as the pleasure produced by an equivalent gain.
 
-This is not a matter of objective value. It is a fundamental asymmetry of human psychology: losing $100 weighs psychologically as much as gaining $200.
+This is not a matter of objective value, but a fundamental asymmetry of human psychology.
 
 > We don't play to win. We play not to lose.
 

@@ -19,7 +19,9 @@ En clair : **toute représentation d'une réalité (carte, modèle, théorie, c
 
 Cette idée a été reprise et popularisée par Gregory Bateson, la programmation neuro-linguistique (PNL), la philosophie du langage et les sciences cognitives.
 
-> "Une carte n'est pas le territoire qu'elle représente, mais, si elle est correcte, elle a une structure semblable à celle du territoire, ce qui explique son utilité."
+Korzybski précise aussitôt pourquoi la carte reste précieuse : "Une carte n'est pas le territoire qu'elle représente, mais, si elle est correcte, elle a une structure semblable à celle du territoire, ce qui explique son utilité."
+
+> Une carte utile n'est pas celle qui montre tout, mais celle dont on connaît les manques.
 
 ## Pourquoi c'est important
 

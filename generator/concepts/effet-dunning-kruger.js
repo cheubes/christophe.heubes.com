@@ -3,7 +3,7 @@ module.exports = {
   title:       'Effet Dunning-Kruger',
   category:    'Psychologie & Comportement',
   tagline:     "Pour mesurer son incompétence, il faut de la compétence.",
-  description: "Biais cognitif décrit par Kruger et Dunning en 1999 : les personnes les moins compétentes surestiment nettement leur niveau, faute des compétences nécessaires pour mesurer leurs erreurs.",
+  description: "Biais cognitif décrit par Kruger et Dunning en 1999 : les personnes les moins compétentes surestiment nettement leur niveau, faute des compétences nécessaires pour mesurer leurs erreurs.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

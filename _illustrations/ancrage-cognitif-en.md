@@ -13,7 +13,7 @@ permalink: /en/illustrations/ancrage-cognitif/
 
 ## Definition
 
-**Anchoring bias** is a bias described by Daniel Kahneman and Amos Tversky in their foundational work on the psychology of judgment. It refers to the tendency to give excessive weight to the first piece of information received when making a decision or estimate.
+**Anchoring bias** is a bias described by Amos Tversky and Daniel Kahneman in 1974, in their foundational article "Judgment under Uncertainty: Heuristics and Biases" (*Science*). It refers to the tendency to give excessive weight to the first piece of information received when making a decision or estimate.
 
 Once an "anchor" is set, whether relevant or arbitrary, all subsequent adjustments remain close to it. Even when we consciously know the anchor is irrelevant, it continues to influence the final outcome.
 

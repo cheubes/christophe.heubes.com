@@ -5,7 +5,7 @@ module.exports = {
   title:       'Biais de rétrospection',
   category:    'Biais & Heuristiques',
   tagline:     '"Je le savais depuis le début."',
-  description: "Biais documenté par Baruch Fischhoff (1975) : après avoir connu l'issue d'un événement, on surestime la probabilité qu'on lui aurait attribuée à l'avance, car la mémoire se réécrit.",
+  description: "Biais documenté par Baruch Fischhoff (1975) : après avoir connu l'issue d'un événement, on surestime la probabilité qu'on lui aurait attribuée à l'avance, car la mémoire se réécrit.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

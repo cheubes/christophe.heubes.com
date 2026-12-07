@@ -5,7 +5,7 @@ module.exports = {
   title:       'Loss Aversion',
   category:    'Biases & Heuristics',
   tagline:     "Losing $100 hurts more than gaining $100 feels good.",
-  description: "Principle from prospect theory (Kahneman &amp; Tversky): losses have roughly twice the psychological impact of equivalent gains.",
+  description: "Principle from prospect theory (Kahneman & Tversky): losses have roughly twice the psychological impact of equivalent gains.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

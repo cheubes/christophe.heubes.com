@@ -5,7 +5,7 @@ module.exports = {
   title:       "Loi de Gall",
   category:    'Ingénierie & Technologie',
   tagline:     "Un système complexe qui fonctionne est né d'un système simple qui fonctionnait.",
-  description: "Maxime de John Gall (Systemantics, 1975) : les systèmes complexes qui fonctionnent sont issus de systèmes simples qui fonctionnaient, et ceux conçus complexes d'emblée ne fonctionnent pas.",
+  description: "Maxime de John Gall (Systemantics, 1975) : les systèmes complexes qui fonctionnent sont issus de systèmes simples qui fonctionnaient, et ceux conçus complexes d'emblée ne fonctionnent pas.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

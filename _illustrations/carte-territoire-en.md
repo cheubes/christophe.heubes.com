@@ -19,7 +19,9 @@ In plain terms: **any representation of a reality (map, model, theory, concept, 
 
 This idea was taken up and popularized by Gregory Bateson, neuro-linguistic programming (NLP), the philosophy of language and cognitive science.
 
-> "A map is not the territory it represents, but, if correct, it has a similar structure to the territory, which accounts for its usefulness."
+Korzybski immediately explains why the map is still valuable: "A map is not the territory it represents, but, if correct, it has a similar structure to the territory, which accounts for its usefulness."
+
+> A useful map is not one that shows everything, but one whose gaps are known.
 
 ## Why it matters
 

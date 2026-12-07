@@ -13,9 +13,7 @@ permalink: /illustrations/loi-brandolini/
 
 ## Définition
 
-La **loi de Brandolini**, ou principe d'asymétrie du *bullshit*, a été formulée le 11 janvier 2013 sur X (ex-Twitter) par Alberto Brandolini, un développeur italien :
-
-> "The bullshit asimmetry [sic]: the amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it."
+La **loi de Brandolini**, ou principe d'asymétrie du *bullshit*, a été formulée le 11 janvier 2013 sur X (ex-Twitter) par Alberto Brandolini, un développeur italien : "The bullshit asimmetry [sic]: the amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it."
 
 Autrement dit, réfuter une affirmation fausse demande environ dix fois plus d'énergie que la produire. Brandolini a raconté l'avoir écrite après avoir lu *Système 1 / Système 2* de Daniel Kahneman, devant un débat télévisé entre l'ancien président du Conseil Silvio Berlusconi et le journaliste Marco Travaglio. Le rapport de un à dix est une formule, pas une mesure.
 

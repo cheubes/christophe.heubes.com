@@ -13,7 +13,7 @@ permalink: /en/illustrations/effet-cadrage/
 
 ## Definition
 
-The **framing effect** is a cognitive bias described by Amos Tversky and Daniel Kahneman in 1981, notably through their famous Asian disease problem. It refers to the phenomenon whereby a decision changes depending on whether information is presented from a positive or negative angle, even when the underlying reality is strictly identical. "Save 200 out of 600 people" and "let 400 out of 600 people die" are objectively equivalent, yet people choose differently depending on the wording.
+The **framing effect** is a cognitive bias described by Amos Tversky and Daniel Kahneman in 1981, notably through their famous Asian disease problem. It refers to the phenomenon whereby a decision changes depending on whether information is presented from a positive or negative angle, even when the underlying reality is strictly identical.
 
 > It's not reality that decides, it's the word chosen to describe it.
 

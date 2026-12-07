@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Carlson",
   category:    'Management & Organisations',
   tagline:     "Un travail mené d'une traite avance mieux qu'un travail haché.",
-  description: "Règle tirée de l'étude de Sune Carlson sur les dirigeants suédois (1951) : chaque interruption se paie à la reprise, le temps de se remettre dans le sujet.",
+  description: "Règle tirée de l'étude de Sune Carlson sur les dirigeants suédois (1951) : chaque interruption se paie à la reprise, le temps de se remettre dans le sujet.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

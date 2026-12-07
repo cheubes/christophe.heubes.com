@@ -3,7 +3,7 @@ module.exports = {
   title:       "Loi de Tesler",
   category:    'Ingénierie & Technologie',
   tagline:     "La complexité est incompressible : elle se déplace, elle ne disparaît pas.",
-  description: "Idée défendue par Larry Tesler (Xerox PARC, Apple) : toute application a une part de complexité irréductible, que l'on peut seulement déplacer entre l'utilisateur et le système.",
+  description: "Idée défendue par Larry Tesler (Xerox PARC, Apple) : toute application a une part de complexité irréductible, que l'on peut seulement déplacer entre l'utilisateur et le système.",
 
   render(ctx) {
     const { palette: p, font } = ctx;

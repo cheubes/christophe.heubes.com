@@ -13,7 +13,7 @@ permalink: /illustrations/ancrage-cognitif/
 
 ## Définition
 
-L'**ancrage cognitif** est un biais décrit par Daniel Kahneman et Amos Tversky dans leurs travaux fondateurs sur la psychologie du jugement. Il désigne la tendance à accorder un poids excessif à la première information reçue lors d'une prise de décision ou d'une estimation.
+L'**ancrage cognitif** est un biais décrit par Amos Tversky et Daniel Kahneman en 1974, dans leur article fondateur "Judgment under Uncertainty: Heuristics and Biases" (*Science*). Il désigne la tendance à accorder un poids excessif à la première information reçue lors d'une prise de décision ou d'une estimation.
 
 Une fois qu'une "ancre" est posée, qu'elle soit pertinente ou arbitraire, tous les ajustements ultérieurs en restent proches. Même quand on sait consciemment que l'ancre est sans rapport, elle continue d'influencer le résultat final.
 

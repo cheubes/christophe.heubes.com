@@ -2,8 +2,8 @@ module.exports = {
   id:          'cloture-chesterton',
   title:       'Clôture de Chesterton',
   category:    'Épistémologie',
-  tagline:     "Ne supprime pas ce que tu ne comprends pas encore.",
-  description: "Principe formulé par G. K. Chesterton en 1929 : avant de supprimer une règle ou une structure existante, il faut comprendre pourquoi elle a été mise en place.",
+  tagline:     "Ne pas supprimer ce qu'on ne comprend pas encore.",
+  description: "Principe formulé par G. K. Chesterton en 1929 : avant de supprimer une règle ou une structure existante, il faut comprendre pourquoi elle a été mise en place.",
 
   render(ctx) {
     const { palette: p, font } = ctx;
