@@ -21,7 +21,7 @@ On l'écrit souvent T = a + b × log₂(n + 1), où n est le nombre d'options, a
 
 ## Pourquoi c'est important
 
-**Elle plaide pour la largeur plutôt que la profondeur** : puisque le temps croît avec le logarithme du nombre d'options, un seul écran de seize choix demande moins de temps que quatre écrans successifs de deux choix. Découper une décision en étapes ne la rend pas plus rapide, au contraire.
+**Elle plaide pour la largeur plutôt que la profondeur** : puisque le temps croît avec le logarithme du nombre d'options, un seul écran de seize choix demande moins de temps que quatre écrans successifs de deux choix. Découper une décision en étapes ne la rend pas plus rapide, au contraire. La [loi de Miller](/illustrations/loi-miller/) n'impose pas non plus de limiter un menu à sept éléments.
 
 ## Exemples
 

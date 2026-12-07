@@ -35,7 +35,7 @@ Cela s'oppose à la logique des êtres vivants et des objets périssables, dont 
 
 ## Limites
 
-**Une tendance, pas une prédiction** : l'effet Lindy décrit une moyenne statistique, pas le destin d'un objet particulier. Un livre ancien peut très bien tomber dans l'oubli demain, et la règle ne vaut pas pour ce qui s'use.
+**Une tendance, pas une prédiction** : l'effet Lindy décrit une moyenne statistique, pas le destin d'un objet particulier. Un livre ancien peut très bien tomber dans l'oubli demain, et la règle ne vaut pas pour ce qui s'use. Juger sur ce qui a duré expose aussi au [biais du survivant](/illustrations/biais-survivant/), puisqu'on ne voit que ce qui a survécu.
 
 ## Contre-mesures
 

@@ -27,7 +27,7 @@ The mechanism is simple: an indicator is useful because it tracks something that
 
 **No one needs to cheat**: the law does not only describe fraud. Honest people asked to move a number naturally choose the actions that move it most. Strathern gives the example of British degree classifications: the more a good grade becomes expected, the less it distinguishes students.
 
-**It affects everything managed by numbers**: companies, hospitals, schools, administrations. It is close to the [cobra effect](/en/illustrations/effet-cobra/), where an incentive produces the opposite of its goal. It also illustrates the distinction between [the map and the territory](/en/illustrations/carte-territoire/): an indicator is only a representation of reality, and it is the representation that people end up acting on.
+**It affects everything managed by numbers**: companies, hospitals, schools, administrations. It is close to the [cobra effect](/en/illustrations/effet-cobra/), where an incentive produces the opposite of its goal. It also illustrates the distinction between [the map and the territory](/en/illustrations/carte-territoire/): an indicator is only a representation of reality, and it is the representation that people end up acting on. [Kerr's law](/en/illustrations/loi-kerr/) describes a related gap, seen from the side of whoever sets the reward.
 
 ## Examples
 

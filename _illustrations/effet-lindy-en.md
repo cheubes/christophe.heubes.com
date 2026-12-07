@@ -35,7 +35,7 @@ This is the opposite of the logic of living beings and perishable objects, whose
 
 ## Limits
 
-**A tendency, not a prediction**: the Lindy effect describes a statistical average, not the fate of a particular thing. An old book may well fall into oblivion tomorrow, and the rule does not apply to what wears out.
+**A tendency, not a prediction**: the Lindy effect describes a statistical average, not the fate of a particular thing. An old book may well fall into oblivion tomorrow, and the rule does not apply to what wears out. Judging by what has lasted also exposes one to [survivorship bias](/en/illustrations/biais-survivant/), since only what survived is visible.
 
 ## Countermeasures
 

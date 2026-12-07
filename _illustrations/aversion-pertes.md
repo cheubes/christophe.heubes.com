@@ -15,7 +15,7 @@ permalink: /illustrations/aversion-pertes/
 
 L'**aversion aux pertes** est un principe central de la théorie des perspectives (*prospect theory*), formulée par Daniel Kahneman et Amos Tversky en 1979. Il stipule que la souffrance psychologique causée par une perte est environ **deux fois plus intense** que le plaisir procuré par un gain équivalent.
 
-Ce n'est pas une question de valeur objective, mais une asymétrie fondamentale de la psychologie humaine.
+Ce n'est pas une question de valeur objective, mais une asymétrie fondamentale de la psychologie humaine. Elle explique en partie l'[effet de cadrage](/illustrations/effet-cadrage/) : présenter un même choix en pertes plutôt qu'en gains change la décision.
 
 > On ne joue pas pour gagner. On joue pour ne pas perdre.
 

@@ -27,7 +27,7 @@ People do not betray goals: they follow what is rewarded, because that is what w
 
 **The gap is not always unintended**: sometimes the person handing out rewards actually gets what they want, and only their discourse is misleading. At other times, concern for fairness outweighs efficiency. For Kerr, only the first two causes are genuine design flaws.
 
-**This is not Goodhart's law**: [Goodhart's law](/en/illustrations/loi-goodhart/) describes an indicator that degrades once it becomes a target. Kerr's law describes a reward that misses the mark from the start.
+**This is not Goodhart's law**: [Goodhart's law](/en/illustrations/loi-goodhart/) describes an indicator that degrades once it becomes a target. Kerr's law describes a reward that misses the mark from the start. It is also close to the [cobra effect](/en/illustrations/effet-cobra/), where the reward produces the opposite of the intended goal.
 
 ## Examples
 

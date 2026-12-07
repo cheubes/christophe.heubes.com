@@ -25,7 +25,7 @@ La loi est volontairement récursive : savoir qu'on sous-estime ne suffit pas �
 
 **Même le pire scénario est trop optimiste** : dans la même étude, les étudiants donnaient aussi une estimation pour le cas où tout irait aussi mal que possible. Elle s'élevait à 49 jours, encore en deçà des 55 jours réels. C'est la loi de Hofstadter en chiffres : la marge de sécurité est elle-même sous-estimée.
 
-**On regarde le plan, pas le passé** : les mêmes chercheurs ont montré que, pour estimer une durée, on imagine le déroulement de la tâche à venir plutôt que de se souvenir du temps qu'ont réellement pris les tâches précédentes.
+**On regarde le plan, pas le passé** : les mêmes chercheurs ont montré que, pour estimer une durée, on imagine le déroulement de la tâche à venir plutôt que de se souvenir du temps qu'ont réellement pris les tâches précédentes. La [loi de Parkinson](/illustrations/loi-parkinson/) décrit le mouvement inverse : quand le délai est large, le travail s'étend pour le remplir.
 
 ## Exemples
 

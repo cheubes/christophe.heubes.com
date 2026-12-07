@@ -27,7 +27,7 @@ Les gens ne trahissent pas les objectifs : ils suivent ce qui est récompensé,
 
 **Le décalage n'est pas toujours involontaire** : parfois, celui qui récompense obtient en réalité ce qu'il veut et seul son discours est trompeur. D'autres fois, le souci d'équité l'emporte sur l'efficacité. Pour Kerr, seules les deux premières causes sont de vrais défauts de conception.
 
-**Ce n'est pas la loi de Goodhart** : la [loi de Goodhart](/illustrations/loi-goodhart/) décrit un indicateur qui se dégrade quand il devient une cible. La loi de Kerr décrit une récompense qui vise à côté dès le départ.
+**Ce n'est pas la loi de Goodhart** : la [loi de Goodhart](/illustrations/loi-goodhart/) décrit un indicateur qui se dégrade quand il devient une cible. La loi de Kerr décrit une récompense qui vise à côté dès le départ. Elle est aussi proche de l'[effet cobra](/illustrations/effet-cobra/), où la récompense produit l'inverse du but recherché.
 
 ## Exemples
 

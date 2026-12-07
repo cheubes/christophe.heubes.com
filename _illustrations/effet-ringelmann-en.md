@@ -21,7 +21,7 @@ Ringelmann attributed this loss to poor coordination: efforts never synchronize 
 
 ## Why it matters
 
-**All collective work**: adding people to a group increases its output less than we hope.
+**All collective work**: adding people to a group increases its output less than we hope. In a software project, [Brooks's law](/en/illustrations/loi-brooks/) adds the cost of coordination between newcomers and veterans.
 
 **Coordination or motivation**: in 1974, Alan Ingham and his colleagues repeated the experiment with fake groups. Blindfolded participants believed they were pulling with others when they were actually pulling alone. Their effort dropped anyway: coordination does not explain everything.
 

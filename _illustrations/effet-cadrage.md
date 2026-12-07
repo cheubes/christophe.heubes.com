@@ -21,7 +21,7 @@ L'**effet de cadrage** (ou *framing effect*) est un biais cognitif décrit par A
 
 **En médecine** : "90 % de survie" suscite beaucoup plus d'adhésion que "10 % de mortalité". Les médecins eux-mêmes ne sont pas immunisés contre ce biais.
 
-**Un effet robuste** : en 2014, le projet Many Labs refait l'expérience de la maladie asiatique en parallèle dans une trentaine de laboratoires de plusieurs pays. L'effet de cadrage y est retrouvé de façon solide.
+**Un effet robuste** : en 2014, le projet Many Labs refait l'expérience de la maladie asiatique en parallèle dans une trentaine de laboratoires de plusieurs pays. L'effet de cadrage y est retrouvé de façon solide. L'expérience joue sur l'[aversion aux pertes](/illustrations/aversion-pertes/) : formulées en morts, les mêmes options poussent à prendre le risque.
 
 ## Exemples
 

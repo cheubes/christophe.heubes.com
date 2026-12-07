@@ -25,7 +25,7 @@ The law is deliberately recursive: knowing that you underestimate is not enough 
 
 **Even the worst case is too optimistic**: in the same study, students also gave an estimate for the case where everything went as poorly as it possibly could. It came to 49 days, still short of the actual 55. This is Hofstadter's law in numbers: the safety margin is itself underestimated.
 
-**People look at the plan, not the past**: the same researchers showed that to estimate a duration, people picture how the coming task will unfold rather than recall how long previous tasks actually took.
+**People look at the plan, not the past**: the same researchers showed that to estimate a duration, people picture how the coming task will unfold rather than recall how long previous tasks actually took. [Parkinson's law](/en/illustrations/loi-parkinson/) describes the opposite movement: when the deadline is generous, the work expands to fill it.
 
 ## Examples
 

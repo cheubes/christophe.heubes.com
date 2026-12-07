@@ -27,7 +27,7 @@ Le mécanisme est simple : un indicateur est utile parce qu'il suit quelque cho
 
 **Personne n'a besoin de tricher** : la loi ne décrit pas seulement la fraude. Des personnes honnêtes, à qui l'on demande de faire bouger un chiffre, choisissent naturellement les actions qui le font bouger le plus. Strathern prend l'exemple des mentions universitaires britanniques : plus une bonne mention devient attendue, moins elle distingue les étudiants.
 
-**Elle touche tout ce qu'on pilote par les chiffres** : entreprises, hôpitaux, écoles, administrations. Elle est proche de l'[effet cobra](/illustrations/effet-cobra/), où une incitation produit l'inverse de son but. Elle illustre aussi la distinction entre [la carte et le territoire](/illustrations/carte-territoire/) : un indicateur n'est qu'une représentation de la réalité, mais c'est sur la représentation qu'on finit par agir.
+**Elle touche tout ce qu'on pilote par les chiffres** : entreprises, hôpitaux, écoles, administrations. Elle est proche de l'[effet cobra](/illustrations/effet-cobra/), où une incitation produit l'inverse de son but. Elle illustre aussi la distinction entre [la carte et le territoire](/illustrations/carte-territoire/) : un indicateur n'est qu'une représentation de la réalité, mais c'est sur la représentation qu'on finit par agir. La [loi de Kerr](/illustrations/loi-kerr/) décrit un écart voisin, vu du côté de celui qui fixe la récompense.
 
 ## Exemples
 

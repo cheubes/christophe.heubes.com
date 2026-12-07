@@ -21,7 +21,7 @@ The **framing effect** is a cognitive bias described by Amos Tversky and Daniel 
 
 **In medicine**: "a 90% survival rate" generates far more acceptance than "a 10% mortality rate". Even doctors are not immune to this bias.
 
-**A robust effect**: in 2014, the Many Labs project reran the Asian disease experiment in parallel in some thirty labs across several countries. The framing effect held up firmly.
+**A robust effect**: in 2014, the Many Labs project reran the Asian disease experiment in parallel in some thirty labs across several countries. The framing effect held up firmly. The experiment plays on [loss aversion](/en/illustrations/aversion-pertes/): framed in deaths, the same options push people toward risk.
 
 ## Examples
 

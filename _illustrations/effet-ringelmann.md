@@ -21,7 +21,7 @@ Ringelmann attribuait cette perte à un défaut de coordination : les efforts n
 
 ## Pourquoi c'est important
 
-**Tout travail collectif** : ajouter des personnes à un groupe augmente moins sa production qu'on ne l'espère.
+**Tout travail collectif** : ajouter des personnes à un groupe augmente moins sa production qu'on ne l'espère. Dans un projet logiciel, la [loi de Brooks](/illustrations/loi-brooks/) y ajoute le coût de la coordination entre nouveaux venus et anciens.
 
 **Coordination ou motivation** : en 1974, Alan Ingham et ses collègues reprennent l'expérience avec de faux groupes. Les participants, les yeux bandés, croient tirer avec d'autres alors qu'ils tirent seuls. Leur effort baisse quand même : la coordination n'explique pas tout.
 

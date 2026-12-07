@@ -23,7 +23,7 @@ L'intuition voudrait qu'avec deux fois plus de monde, on aille deux fois plus vi
 
 **Le réflexe inverse reste la norme** : selon une étude britannique citée par Steve McConnell (1999), environ la moitié des responsables de projets "en dérive", qui dépassaient de plus de 30 % leur calendrier ou leur budget, ont tenté de les reprendre en main en ajoutant du personnel. Le renfort est la réponse la plus visible à un retard, et souvent la plus coûteuse.
 
-**Le coût retombe sur ceux qui font avancer le projet** : ceux qui le connaissent passent leur temps à former et à répondre aux questions, au moment précis où le calendrier exige qu'ils produisent. Brooks décrit l'engrenage : le retard appelle des renforts, qui créent du retard, qui appellent de nouveaux renforts.
+**Le coût retombe sur ceux qui font avancer le projet** : ceux qui le connaissent passent leur temps à former et à répondre aux questions, au moment précis où le calendrier exige qu'ils produisent. Brooks décrit l'engrenage : le retard appelle des renforts, qui créent du retard, qui appellent de nouveaux renforts. S'y ajoute un effet plus général, l'[effet Ringelmann](/illustrations/effet-ringelmann/), selon lequel chacun fournit moins d'effort dans un groupe plus grand.
 
 ## Exemples
 

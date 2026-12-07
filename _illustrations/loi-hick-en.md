@@ -21,7 +21,7 @@ It is often written T = a + b × log₂(n + 1), where n is the number of options
 
 ## Why it matters
 
-**It argues for breadth over depth**: since time grows with the logarithm of the number of options, a single screen of sixteen choices takes less time than four successive screens of two choices. Splitting a decision into steps does not make it faster, quite the opposite.
+**It argues for breadth over depth**: since time grows with the logarithm of the number of options, a single screen of sixteen choices takes less time than four successive screens of two choices. Splitting a decision into steps does not make it faster, quite the opposite. Nor does [Miller's law](/en/illustrations/loi-miller/) require limiting a menu to seven items.
 
 ## Examples
 

@@ -37,7 +37,7 @@ His real contribution lies elsewhere. Immediate memory is not measured in amount
 
 **The number seven does not hold**: reviewing many experiments, Nelson Cowan (2001) estimated the real capacity of working memory at about four chunks. He sees Miller's "seven" as a rough estimate and a rhetorical device rather than a true limit.
 
-**The myth of seven-item menus**: the rule that a menu should not exceed seven options is often attributed to Miller. His article says nothing about interfaces, and a menu shown on screen does not need to be memorized. [Hick's law](/en/illustrations/loi-hick/) even argues for broad rather than deep menus.
+**The myth of seven-item menus**: the rule that a menu should not exceed seven options is often attributed to Miller. His article says nothing about interfaces, and a menu shown on screen does not need to be memorized. [Hick's law](/en/illustrations/loi-hick/) even argues for broad rather than deep menus. For the time it takes to choose from a menu, [Hick's law](/en/illustrations/loi-hick/) is the more relevant one.
 
 ## Countermeasures
 

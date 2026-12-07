@@ -23,7 +23,7 @@ Intuition says that twice the people should go twice as fast. Brooks gives two r
 
 **The opposite reflex is still the norm**: according to a British study cited by Steve McConnell (1999), about half the managers of "runaway" projects, those more than 30% over schedule or budget, tried to bring them under control by adding staff. Reinforcement is the most visible response to a delay and often the most expensive one.
 
-**The cost falls on the people moving the project forward**: those who know it spend their time training and answering questions, at the very moment the schedule needs them to deliver. Brooks describes the spiral: delay calls for reinforcements, which create delay, which calls for more reinforcements.
+**The cost falls on the people moving the project forward**: those who know it spend their time training and answering questions, at the very moment the schedule needs them to deliver. Brooks describes the spiral: delay calls for reinforcements, which create delay, which calls for more reinforcements. A more general effect adds to it, the [Ringelmann effect](/en/illustrations/effet-ringelmann/), whereby each person puts in less effort in a larger group.
 
 ## Examples
 
