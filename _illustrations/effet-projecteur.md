@@ -21,7 +21,7 @@ Le biais vient de notre point de départ. Nous vivons notre situation de l'inté
 
 ## Pourquoi c'est important
 
-L'effet de projecteur a un coût : on se tait en réunion, on renonce à essayer quelque chose de nouveau, on rumine une gêne que les autres ont déjà oubliée. Il appartient à une famille de biais égocentriques qui faussent l'image que nous croyons renvoyer.
+**Un coût bien réel** : on se tait en réunion, on renonce à essayer quelque chose de nouveau, on rumine une gêne que les autres ont déjà oubliée. L'effet appartient à une famille de biais égocentriques qui faussent l'image que nous croyons renvoyer.
 
 **L'illusion de transparence** : nous croyons que nos états intérieurs se voient. Dans les expériences de Gilovich, Savitsky et Medvec (1998), des participants qui mentaient, ou qui goûtaient une boisson désagréable en gardant un visage neutre, surestimaient la part des observateurs capables de le deviner.
 
@@ -31,13 +31,11 @@ L'effet de projecteur a un coût : on se tait en réunion, on renonce à essaye
 
 ## Exemples
 
-**Le t-shirt Barry Manilow** (Gilovich, Medvec et Savitsky, 2000) : des étudiants enfilent un t-shirt à l'effigie de Barry Manilow, chanteur jugé ringard par leurs camarades, puis entrent dans une salle où d'autres étudiants remplissent un questionnaire. Ils pensent qu'environ la moitié de la salle a remarqué le t-shirt. En réalité, c'est à peu près deux fois moins.
+**Le t-shirt Barry Manilow** : dans l'étude de 2000, des étudiants enfilent un t-shirt à l'effigie de Barry Manilow, chanteur jugé ringard par leurs camarades, puis entrent dans une salle où d'autres étudiants remplissent un questionnaire. Ils pensent qu'environ la moitié de la salle a remarqué le t-shirt. En réalité, c'est à peu près deux fois moins.
 
 **Le t-shirt flatteur** : dans la même étude, d'autres étudiants portent un t-shirt à l'effigie d'une personnalité qu'ils apprécient, comme Bob Marley ou Martin Luther King. Ils surestiment là aussi le nombre de personnes qui l'ont remarqué : le biais ne tient pas seulement à la gêne.
 
 **La discussion de groupe** : dans la même série d'études, des participants à une discussion surestiment à quel point les autres ont remarqué leurs interventions, les bonnes remarques comme les maladresses.
-
-**La réunion** : on se trompe de chiffre pendant une présentation et on y repense toute la semaine. Les collègues, eux, l'ont oublié le lendemain.
 
 ## Contre-mesures
 

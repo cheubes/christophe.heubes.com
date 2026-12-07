@@ -23,7 +23,7 @@ Producing a false claim takes a single sentence. Refuting it means finding sourc
 
 ## Why it matters
 
-The asymmetry gives a structural advantage to whoever makes claims without evidence: they can produce faster than anyone can contradict them.
+**An edge for the one making claims**: the asymmetry favors whoever makes claims without evidence, since they can produce faster than anyone can contradict them.
 
 **The Gish gallop**: in 1994, anthropologist Eugenie Scott gave this name to the technique of creationist Duane Gish, who swamped his debate opponents with an avalanche of claims. Each one can be refuted, but not all of them in the time allowed.
 

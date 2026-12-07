@@ -27,7 +27,7 @@ Overton's central idea is that elected officials rarely move the window: they fo
 
 **Crises widen it all at once**: in normal times, the window moves slowly. A crisis can make measures that were unthinkable the day before acceptable within days.
 
-**Exaggerating to shift it**: some activists claim a tactic of defending extreme positions so that less extreme ones look moderate by contrast. Its effectiveness is debated, and Joseph Lehman has stressed that the model describes how ideas evolve without recommending extreme positions.
+**Exaggerating to shift it**: some activists claim a tactic of defending extreme positions so that less extreme ones look moderate by contrast.
 
 ## Examples
 
@@ -36,6 +36,10 @@ Overton's central idea is that elected officials rarely move the window: they fo
 **Smoking in public places**: smoking on a train, in an office or in a café was long commonplace. In France, the ban applied to workplaces in 2007, then to cafés and restaurants in 2008. What seemed unthinkable became obvious.
 
 **"Whatever it takes"**: in March 2020, facing Covid-19, the French state massively funded furlough schemes and guaranteed business loans. The European Commission, for its part, suspended the budget rules of the Stability and Growth Pact. Measures deemed unthinkable a few weeks earlier became policy.
+
+## Limits
+
+**A descriptive model, not a tactic**: the effectiveness of this tactic is debated, and Joseph Lehman has stressed that the model describes how ideas evolve without recommending extreme positions.
 
 ## Countermeasures
 

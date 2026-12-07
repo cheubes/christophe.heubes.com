@@ -23,21 +23,21 @@ The phenomenon was popularized in 1968 by psychologist Robert Rosenthal and Leno
 
 ## Why it matters
 
-Expectations do not stay in the head of the person who holds them: they show up in their behavior, often without them realizing it.
-
 **The four channels**: Rosenthal (1973) identifies four ways expectations are conveyed. With those we expect a lot from, we create a warmer climate, give more and more specific feedback, assign more challenging material and offer more opportunities to respond.
 
 **The Golem effect**: the mechanism also works the other way. Low expectations degrade the performance of those who are subject to them (Babad, Inbar and Rosenthal, 1982).
 
-**A real but modest effect**: the 1968 study was sharply criticized for its methodology, and replications produced mixed results. Stephen Raudenbush's meta-analysis (1984) shows the effect appears mainly when teachers do not yet know their students. Lee Jussim and Kent Harber (2005) conclude that these prophecies do exist in the classroom but are generally small and weigh more heavily on struggling students or those from stigmatized groups.
-
 ## Examples
 
-**The classroom** (Rosenthal and Jacobson, 1968): students at a school took a test presented as able to identify those about to "bloom" intellectually. Teachers were then given the names of about 20% of the students, who had actually been picked at random. Eight months later, these students had progressed more than the others, especially in the first two grades.
+**The classroom**: in 1968, Rosenthal and Jacobson had students at a school take a test presented as able to identify those about to "bloom" intellectually. Teachers were then given the names of about 20% of the students, who had actually been picked at random. Eight months later, these students had progressed more than the others, especially in the first two grades.
 
-**The "bright" rats** (Rosenthal and Fode, 1963): students were given rats described as coming from a line that was either good or bad at mazes. The rats had actually been assigned at random, but those labeled bright learned faster, probably because the students handled them differently.
+**The "bright" rats**: in an experiment by Robert Rosenthal and Kermit Fode (1963), students were given rats described as coming from a line that was either good or bad at mazes. The rats had actually been assigned at random, but those labeled bright learned faster, probably because the students handled them differently.
 
-**The army** (Eden and Shani, 1982): in the Israel Defense Forces, instructors were told that some trainees had high command potential. These trainees, chosen at random, went on to score higher on exams and to show a more favorable attitude toward the course.
+**The army**: in a study by Dov Eden and Abraham Shani (1982) in the Israel Defense Forces, instructors were told that some trainees had high command potential. These trainees, chosen at random, went on to score higher on exams and to show a more favorable attitude toward the course.
+
+## Limits
+
+**A real but modest effect**: the 1968 study was sharply criticized for its methodology, and replications produced mixed results. Stephen Raudenbush's meta-analysis (1984) shows the effect appears mainly when teachers do not yet know their students. Lee Jussim and Kent Harber (2005) conclude that these prophecies do exist in the classroom but are generally small and weigh more heavily on struggling students or those from stigmatized groups.
 
 ## Countermeasures
 

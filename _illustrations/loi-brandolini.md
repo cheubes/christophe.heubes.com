@@ -23,7 +23,7 @@ Produire une affirmation fausse ne demande qu'une phrase. La réfuter oblige à 
 
 ## Pourquoi c'est important
 
-L'asymétrie donne un avantage structurel à celui qui affirme sans preuve : il produit plus vite qu'on ne peut le contredire.
+**Un avantage à celui qui affirme** : l'asymétrie avantage celui qui affirme sans preuve, car il produit plus vite qu'on ne peut le contredire.
 
 **Le Gish gallop** : en 1994, l'anthropologue Eugenie Scott nomme ainsi la technique du créationniste Duane Gish, qui noyait ses adversaires de débat sous une avalanche d'affirmations. Chacune peut se réfuter, mais pas toutes dans le temps imparti.
 

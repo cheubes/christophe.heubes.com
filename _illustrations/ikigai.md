@@ -25,8 +25,6 @@ La psychiatre Mieko Kamiya en a fait un objet de réflexion dans *Ikigai ni tsui
 
 **Okinawa et les zones bleues** : le mot s'est diffusé en Occident dans les années 2000, notamment grâce au journaliste Dan Buettner. Celui-ci présente l'ikigai comme l'un des secrets de longévité des habitants d'Okinawa, dans ses travaux sur les "zones bleues", ces régions où l'on vit particulièrement longtemps.
 
-**Un lien avec la santé, pas une recette** : l'étude d'Ohsaki (Sone et al., 2008) a suivi plus de 43 000 adultes japonais pendant sept ans. Ceux qui déclaraient ne pas avoir d'ikigai présentaient une mortalité plus élevée, en particulier de causes cardiovasculaires et externes. Il s'agit d'une corrélation : elle ne montre pas qu'avoir un ikigai fait vivre plus longtemps.
-
 ## Exemples
 
 **Les patients de Kamiya** : au sanatorium de Nagashima Aiseien, Mieko Kamiya s'interroge sur ce qui permet à des malades isolés à vie, privés de leur famille et de leur métier, de continuer à trouver une raison de vivre. Sa réponse ne passe ni par la carrière ni par le revenu.
@@ -34,6 +32,10 @@ La psychiatre Mieko Kamiya en a fait un objet de réflexion dans *Ikigai ni tsui
 **Deux formes d'ikigai** : Gordon Mathews observe que certains Japonais trouvent leur ikigai dans l'engagement envers un groupe, une famille ou une entreprise, d'autres dans l'accomplissement personnel. Les deux formes peuvent coexister chez une même personne.
 
 **La joie des petites choses** : parmi les cinq piliers qu'il propose, Ken Mogi insiste sur le plaisir des petites choses, comme le premier café de la journée. Un ikigai n'a pas besoin d'être grand pour compter.
+
+## Limites
+
+**Un lien avec la santé, pas une recette** : l'étude d'Ohsaki (Sone et al., 2008) a suivi plus de 43 000 adultes japonais pendant sept ans. Ceux qui déclaraient ne pas avoir d'ikigai présentaient une mortalité plus élevée, en particulier de causes cardiovasculaires et externes. Il s'agit d'une corrélation : elle ne montre pas qu'avoir un ikigai fait vivre plus longtemps.
 
 ## Contre-mesures
 

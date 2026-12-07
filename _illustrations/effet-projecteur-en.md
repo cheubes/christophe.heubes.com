@@ -21,7 +21,7 @@ The bias comes from our starting point. We experience our own situation from the
 
 ## Why it matters
 
-The spotlight effect has a cost: we stay quiet in meetings, we give up on trying something new, we dwell on an embarrassment others have long forgotten. It belongs to a family of egocentric biases that distort the image we believe we project.
+**A real cost**: we stay quiet in meetings, we give up on trying something new, we dwell on an embarrassment others have long forgotten. The effect belongs to a family of egocentric biases that distort the image we believe we project.
 
 **The illusion of transparency**: we believe our inner states show. In experiments by Gilovich, Savitsky and Medvec (1998), participants who lied, or who tasted an unpleasant drink while keeping a straight face, overestimated the share of observers who could tell.
 
@@ -31,13 +31,11 @@ The spotlight effect has a cost: we stay quiet in meetings, we give up on trying
 
 ## Examples
 
-**The Barry Manilow T-shirt** (Gilovich, Medvec and Savitsky, 2000): students put on a T-shirt bearing the face of Barry Manilow, a singer their peers considered uncool, then walked into a room where other students were filling out a questionnaire. They thought about half the room had noticed the shirt. In reality, only about half that number had.
+**The Barry Manilow T-shirt**: in the 2000 study, students put on a T-shirt bearing the face of Barry Manilow, a singer their peers considered uncool, then walked into a room where other students were filling out a questionnaire. They thought about half the room had noticed the shirt. In reality, only about half that number had.
 
 **The flattering T-shirt**: in the same study, other students wore a T-shirt featuring a figure they liked, such as Bob Marley or Martin Luther King. They also overestimated how many people had noticed it: the bias is not just about embarrassment.
 
 **The group discussion**: in the same series of studies, participants in a discussion overestimated how much others had noticed their contributions, the good remarks as well as the blunders.
-
-**The meeting**: you get a figure wrong during a presentation and think about it all week. Your colleagues forgot it the next day.
 
 ## Countermeasures
 

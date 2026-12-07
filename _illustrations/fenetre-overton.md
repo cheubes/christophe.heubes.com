@@ -27,7 +27,7 @@ L'idée centrale d'Overton est que les élus déplacent rarement la fenêtre : 
 
 **Les crises l'élargissent d'un coup** : en temps normal, la fenêtre se déplace lentement. Une crise peut rendre acceptables en quelques jours des mesures impensables la veille.
 
-**Exagérer pour déplacer** : certains militants revendiquent une tactique consistant à défendre des positions extrêmes pour que des positions moins extrêmes paraissent modérées par contraste. Son efficacité est discutée. Joseph Lehman a d'ailleurs rappelé que le modèle décrit comment les idées évoluent, sans recommander de positions extrêmes.
+**Exagérer pour déplacer** : certains militants revendiquent une tactique consistant à défendre des positions extrêmes pour que des positions moins extrêmes paraissent modérées par contraste.
 
 ## Exemples
 
@@ -36,6 +36,10 @@ L'idée centrale d'Overton est que les élus déplacent rarement la fenêtre : 
 **Le tabac dans les lieux publics** : fumer dans un train, un bureau ou un café a longtemps été banal. En France, l'interdiction s'applique aux lieux de travail en 2007, puis aux cafés et aux restaurants en 2008. Ce qui paraissait impensable est devenu une évidence.
 
 **Le "quoi qu'il en coûte"** : en mars 2020, face au Covid-19, l'État français prend massivement en charge le chômage partiel et garantit les prêts des entreprises. La Commission européenne suspend de son côté les règles budgétaires du pacte de stabilité. Des mesures jugées impensables quelques semaines plus tôt deviennent la politique en vigueur.
+
+## Limites
+
+**Un modèle descriptif, pas une tactique** : l'efficacité de cette tactique est discutée. Joseph Lehman a d'ailleurs rappelé que le modèle décrit comment les idées évoluent, sans recommander de positions extrêmes.
 
 ## Contre-mesures
 

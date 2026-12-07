@@ -15,15 +15,13 @@ permalink: /illustrations/effet-ringelmann/
 
 L'**effet Ringelmann** désigne la baisse de l'effort individuel à mesure que la taille d'un groupe augmente. Il doit son nom à Maximilien Ringelmann, ingénieur agronome français, qui mesurait dans les années 1880 la force d'hommes tirant sur une corde, seuls ou en groupe. Ses résultats, publiés en 1913, comptent parmi les premières expériences de psychologie sociale.
 
-Le constat est net : à deux, chacun ne fournit plus que 93 % de sa force individuelle ; à trois, 85 % ; à huit, 49 %. Le groupe de huit tire donc à peu près comme quatre personnes seules.
-
 Ringelmann attribuait cette perte à un défaut de coordination : les efforts ne se synchronisent jamais parfaitement. Les recherches ultérieures ont montré qu'une part importante vient aussi d'une baisse de motivation, appelée paresse sociale (*social loafing*) : dans un groupe, l'effort de chacun se voit moins et compte moins à ses propres yeux.
 
 > Plus on est nombreux, plus il est facile de tirer un peu moins fort.
 
 ## Pourquoi c'est important
 
-L'effet Ringelmann concerne tout travail collectif : ajouter des personnes à un groupe augmente moins sa production qu'on ne l'espère.
+**Tout travail collectif** : ajouter des personnes à un groupe augmente moins sa production qu'on ne l'espère.
 
 **Coordination ou motivation** : en 1974, Alan Ingham et ses collègues reprennent l'expérience avec de faux groupes. Les participants, les yeux bandés, croient tirer avec d'autres alors qu'ils tirent seuls. Leur effort baisse quand même : la coordination n'explique pas tout.
 
@@ -31,11 +29,13 @@ L'effet Ringelmann concerne tout travail collectif : ajouter des personnes à u
 
 ## Exemples
 
-**Applaudir et crier** (Latané, Williams et Harkins, 1979) : des étudiants doivent applaudir ou crier le plus fort possible, seuls ou en groupe. Le bruit produit par personne diminue à mesure que le groupe grandit. Grâce à des casques et à de faux groupes, les chercheurs montrent qu'environ la moitié de cette perte vient d'une baisse d'effort, et non de la seule coordination.
+**La corde de Ringelmann** : à deux, chacun ne fournit plus que 93 % de sa force individuelle ; à trois, 85 % ; à huit, 49 %. Le groupe de huit tire donc à peu près comme quatre personnes seules.
 
-**Les relais de natation** (Williams, Nida, Baca et Latané, 1989) : des nageurs universitaires nagent moins vite en relais qu'en course individuelle quand leur temps personnel n'est pas annoncé, mais plus vite quand il l'est. Rendre l'effort de chacun visible suffit à inverser l'effet.
+**Applaudir et crier** : dans une étude de Bibb Latané, Kipling Williams et Stephen Harkins (1979), des étudiants doivent applaudir ou crier le plus fort possible, seuls ou en groupe. Le bruit produit par personne diminue à mesure que le groupe grandit. Grâce à des casques et à de faux groupes, les chercheurs montrent qu'environ la moitié de cette perte vient d'une baisse d'effort, et non de la seule coordination.
 
-**Le brainstorming** (Diehl et Stroebe, 1987) : quatre personnes qui réfléchissent chacune de leur côté produisent davantage d'idées qu'un groupe de quatre qui réfléchit ensemble. La principale cause est le blocage de production : pendant que l'un parle, les autres attendent leur tour et oublient ou abandonnent leurs idées.
+**Les relais de natation** : dans une étude de Kipling Williams et ses collègues (1989), des nageurs universitaires nagent moins vite en relais qu'en course individuelle quand leur temps personnel n'est pas annoncé, mais plus vite quand il l'est. Rendre l'effort de chacun visible suffit à inverser l'effet.
+
+**Le brainstorming** : Michael Diehl et Wolfgang Stroebe (1987) montrent que quatre personnes qui réfléchissent chacune de leur côté produisent davantage d'idées qu'un groupe de quatre qui réfléchit ensemble. La principale cause est le blocage de production : pendant que l'un parle, les autres attendent leur tour et oublient ou abandonnent leurs idées.
 
 ## Contre-mesures
 

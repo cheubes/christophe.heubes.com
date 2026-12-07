@@ -25,8 +25,6 @@ Psychiatrist Mieko Kamiya made it a subject of reflection in *Ikigai ni tsuite* 
 
 **Okinawa and the blue zones**: the word spread in the West in the 2000s, notably through journalist Dan Buettner. He presented ikigai as one of the longevity secrets of the people of Okinawa, in his work on "blue zones," the regions where people live especially long lives.
 
-**A link with health, not a recipe**: the Ohsaki study (Sone et al., 2008) followed more than 43,000 Japanese adults for seven years. Those who reported having no ikigai had higher mortality, particularly from cardiovascular and external causes. This is a correlation: it does not show that having an ikigai makes you live longer.
-
 ## Examples
 
 **Kamiya's patients**: at the Nagashima Aiseien sanatorium, Mieko Kamiya asked what allowed patients isolated for life, cut off from their families and their trades, to keep finding a reason to live. Her answer involved neither career nor income.
@@ -34,6 +32,10 @@ Psychiatrist Mieko Kamiya made it a subject of reflection in *Ikigai ni tsuite* 
 **Two forms of ikigai**: Gordon Mathews observed that some Japanese people find their ikigai in commitment to a group, a family or a company, and others in personal fulfillment. The two forms can coexist in the same person.
 
 **The joy of little things**: among the five pillars he proposes, Ken Mogi emphasizes the pleasure of small things, such as the first coffee of the day. An ikigai does not need to be big to matter.
+
+## Limits
+
+**A link with health, not a recipe**: the Ohsaki study (Sone et al., 2008) followed more than 43,000 Japanese adults for seven years. Those who reported having no ikigai had higher mortality, particularly from cardiovascular and external causes. This is a correlation: it does not show that having an ikigai makes you live longer.
 
 ## Countermeasures
 

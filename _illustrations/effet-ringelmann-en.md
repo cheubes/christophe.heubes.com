@@ -15,15 +15,13 @@ permalink: /en/illustrations/effet-ringelmann/
 
 The **Ringelmann effect** is the drop in individual effort as the size of a group increases. It is named after Maximilien Ringelmann, a French agricultural engineer who, in the 1880s, measured the force of men pulling on a rope, alone or in groups. His results, published in 1913, are among the earliest experiments in social psychology.
 
-The finding is clear-cut: in pairs, each person exerts only 93% of their individual force; in threes, 85%; in eights, 49%. A group of eight therefore pulls about as hard as four people on their own.
-
 Ringelmann attributed this loss to poor coordination: efforts never synchronize perfectly. Later research showed that a large part also comes from a drop in motivation, called social loafing: in a group, each person's effort is less visible and matters less in their own eyes.
 
 > The more of us there are, the easier it is to pull a little less hard.
 
 ## Why it matters
 
-The Ringelmann effect applies to all collective work: adding people to a group increases its output less than we hope.
+**All collective work**: adding people to a group increases its output less than we hope.
 
 **Coordination or motivation**: in 1974, Alan Ingham and his colleagues repeated the experiment with fake groups. Blindfolded participants believed they were pulling with others when they were actually pulling alone. Their effort dropped anyway: coordination does not explain everything.
 
@@ -31,11 +29,13 @@ The Ringelmann effect applies to all collective work: adding people to a group i
 
 ## Examples
 
-**Clapping and shouting** (Latané, Williams and Harkins, 1979): students were asked to clap or shout as loudly as possible, alone or in groups. The noise produced per person decreased as the group grew. Using headphones and fake groups, the researchers showed that about half of this loss came from reduced effort, not just from coordination.
+**Ringelmann's rope**: in pairs, each person exerts only 93% of their individual force; in threes, 85%; in eights, 49%. A group of eight therefore pulls about as hard as four people on their own.
 
-**Swimming relays** (Williams, Nida, Baca and Latané, 1989): college swimmers swam slower in relays than in individual races when their personal times were not announced, but faster when they were. Making each person's effort visible was enough to reverse the effect.
+**Clapping and shouting**: in a study by Bibb Latané, Kipling Williams and Stephen Harkins (1979), students were asked to clap or shout as loudly as possible, alone or in groups. The noise produced per person decreased as the group grew. Using headphones and fake groups, the researchers showed that about half of this loss came from reduced effort, not just from coordination.
 
-**Brainstorming** (Diehl and Stroebe, 1987): four people thinking separately come up with more ideas than a group of four thinking together. The main cause is production blocking: while one person speaks, the others wait their turn and forget or drop their ideas.
+**Swimming relays**: in a study by Kipling Williams and his colleagues (1989), college swimmers swam slower in relays than in individual races when their personal times were not announced, but faster when they were. Making each person's effort visible was enough to reverse the effect.
+
+**Brainstorming**: Michael Diehl and Wolfgang Stroebe (1987) showed that four people thinking separately come up with more ideas than a group of four thinking together. The main cause is production blocking: while one person speaks, the others wait their turn and forget or drop their ideas.
 
 ## Countermeasures
 
