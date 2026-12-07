@@ -3,81 +3,51 @@ module.exports = {
   title:       "Tesler's Law",
   category:    'Engineering & Technology',
   tagline:     "Complexity is incompressible: it shifts, it doesn't disappear.",
-  description: "Law formulated by Larry Tesler (Xerox, Apple): every system has an irreducible amount of complexity that cannot be eliminated — only moved between the user and the developer.",
+  description: "Idea championed by Larry Tesler (Xerox PARC, Apple): every application has an irreducible share of complexity that can only be shifted between the user and the system.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const top = 250, base = 810;
-    const H = base - top;
-    const H80 = Math.round(H * 0.80);
-    const H20 = H - H80;
-    const bw = 180;
-    const axc = 380, bxc = 820;
+    const label = (x, y, text, color, size, weight, anchor = 'middle') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    // ── Conservation reference line ───────────────────────────────────────
-    const refLine = `
-    <line x1="${axc - bw / 2 - 20}" y1="${top}" x2="${bxc + bw / 2 + 20}" y2="${top}"
-          stroke="${p.gold}" stroke-width="1" stroke-dasharray="6 5" opacity="0.35"/>
-    <text x="600" y="${top - 14}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.55">TOTAL COMPLEXITY = CONSTANT</text>`;
+    const gear = (cx, cy, radius) => {
+      let teeth = '';
+      for (let i = 0; i < 8; i++) {
+        teeth += `<rect x="${cx - 5}" y="${cy - radius - 8}" width="10" height="12" fill="${p.gold}" transform="rotate(${i * 45} ${cx} ${cy})"/>`;
+      }
+      return `${teeth}<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="${p.gold}" stroke-width="4"/><circle cx="${cx}" cy="${cy}" r="${(radius * 0.3).toFixed(1)}" fill="${p.gold}"/>`;
+    };
 
-    // ── Bar A — Complex UI ────────────────────────────────────────────────
-    const aL = axc - bw / 2;
-    const barA = `
-    <text x="${axc}" y="${top - 38}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="15"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.65">COMPLEX UI</text>
-    <rect x="${aL}" y="${top}" width="${bw}" height="${H80}" rx="4"
-          fill="${p.muted}" opacity="0.52"/>
-    <text x="${axc}" y="${top + H80 / 2 - 12}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="14"
-          letter-spacing="1" fill="${p.text}" opacity="0.85">USER</text>
-    <text x="${axc}" y="${top + H80 / 2 + 20}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="34"
-          fill="${p.text}" opacity="0.78">80%</text>
-    <rect x="${aL}" y="${top + H80}" width="${bw}" height="${H20}" rx="4"
-          fill="${p.gold}" opacity="0.52"/>
-    <text x="${axc}" y="${top + H80 + H20 / 2 - 7}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          fill="${p.bg}" opacity="0.85">SYSTEM</text>
-    <text x="${axc}" y="${top + H80 + H20 / 2 + 13}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="18"
-          fill="${p.bg}" opacity="0.85">20%</text>`;
+    // The same device cut in two: the controls the user sees above, the machinery below
+    const device = (x, buttons, gears) => {
+      const width = 320;
+      const top = 320;
+      const split = 470;
+      const bottom = 820;
+      let out = `
+    <rect x="${x}" y="${top}" width="${width}" height="${bottom - top}" rx="16" fill="none" stroke="${p.muted}" stroke-width="3"/>
+    <line x1="${x}" y1="${split}" x2="${x + width}" y2="${split}" stroke="${p.muted}" stroke-width="2" stroke-dasharray="6 6"/>`;
+      const columns = buttons > 4 ? 8 : buttons;
+      const step = width / (columns + 1);
+      for (let i = 0; i < buttons; i++) {
+        const column = i % columns;
+        const row = Math.floor(i / columns);
+        out += `<circle cx="${(x + step * (column + 1)).toFixed(1)}" cy="${top + 45 + row * 34}" r="${buttons > 4 ? 10 : 18}" fill="${p.text}"/>`;
+      }
+      const slots = [[80, 560], [200, 560], [140, 660], [260, 660], [80, 750], [200, 750]];
+      for (let i = 0; i < gears; i++) out += gear(x + slots[i][0], slots[i][1], 32);
+      return out;
+    };
 
-    // ── Bar B — Simple UI ─────────────────────────────────────────────────
-    const bL = bxc - bw / 2;
-    const barB = `
-    <text x="${bxc}" y="${top - 38}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="15"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.82">SIMPLE UI</text>
-    <rect x="${bL}" y="${top}" width="${bw}" height="${H20}" rx="4"
-          fill="${p.muted}" opacity="0.30"/>
-    <text x="${bxc}" y="${top + H20 / 2 - 7}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="11"
-          fill="${p.text}" opacity="0.70">USER</text>
-    <text x="${bxc}" y="${top + H20 / 2 + 13}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="17"
-          fill="${p.text}" opacity="0.70">20%</text>
-    <rect x="${bL}" y="${top + H20}" width="${bw}" height="${H80}" rx="4"
-          fill="${p.gold}" opacity="0.76"/>
-    <text x="${bxc}" y="${top + H20 + H80 / 2 - 12}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="14"
-          letter-spacing="1" fill="${p.bg}" opacity="0.90">SYSTEM</text>
-    <text x="${bxc}" y="${top + H20 + H80 / 2 + 20}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="34"
-          fill="${p.bg}" opacity="0.85">80%</text>`;
-
-    // ── Annotation between bars ───────────────────────────────────────────
-    const annotation = `
-    <text x="600" y="533" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          letter-spacing="1" fill="${p.muted}" opacity="0.42">complexity doesn't disappear</text>
-    <text x="600" y="551" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          letter-spacing="1" fill="${p.muted}" opacity="0.42">it just moves</text>`;
-
-    return refLine + barA + barB + annotation;
+    return `
+    ${device(180, 24, 1)}
+    ${device(700, 1, 6)}
+    ${label(160, 400, 'WHAT THE', p.text, 14, 500, 'end')}
+    ${label(160, 422, 'USER SEES', p.text, 14, 500, 'end')}
+    ${label(160, 650, 'WHAT THE', p.gold, 14, 500, 'end')}
+    ${label(160, 672, 'SYSTEM DOES', p.gold, 14, 500, 'end')}
+    ${label(340, 870, 'COMPLEX INTERFACE', p.muted, 15, 500)}
+    ${label(860, 870, 'SIMPLE INTERFACE', p.muted, 15, 500)}`;
   },
 };

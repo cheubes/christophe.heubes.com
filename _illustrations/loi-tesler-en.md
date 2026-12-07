@@ -4,7 +4,7 @@ title: "Tesler's Law"
 slug: loi-tesler
 category: "Engineering & Technology"
 tagline: "Complexity is incompressible: it shifts, it doesn't disappear."
-description: "Law formulated by Larry Tesler (Xerox, Apple): every system has an irreducible amount of complexity that cannot be eliminated, only shifted between user and developer."
+description: "Idea championed by Larry Tesler (Xerox PARC, Apple): every application has an irreducible share of complexity that can only be shifted between the user and the system."
 lang: en
 ref: illustration-loi-tesler
 flag: 🇬🇧
@@ -13,32 +13,34 @@ permalink: /en/illustrations/loi-tesler/
 
 ## Definition
 
-**Tesler's Law**, also known as the *Law of Conservation of Complexity*, was formulated by Larry Tesler, an engineer at Xerox PARC and later Apple in the 1980s. His original formulation:
+Larry Tesler, an interface pioneer at Xerox PARC and then at Apple, championed a simple idea: every application contains a share of complexity that no design can remove. The only question is who deals with it, the user or the people who design and build the software. This is **Tesler's law**, or the law of conservation of complexity, sometimes called the "waterbed theory": what you push down on one side rises on the other.
 
-> "Every application must have an inherent amount of irreducible complexity. The only question is: who will have to deal with it: the user, the system developer, or the programmer?"
+Tesler came down clearly on the user's side: "If a million users each waste a minute a day dealing with complexity that an engineer could have eliminated in a week by making the software a little more complex, you are penalizing the user to make the engineer's job easier." The idea spread through an interview published in Dan Saffer's *Designing for Interaction* (2006).
 
-The complexity of a system never disappears. It only **shifts**: if you hide it from the user, it ends up in the code, the configuration, the maintenance, or the infrastructure. Simplifying an interface means absorbing complexity on the developer side: not eliminating it.
+> Making things simpler for users means doing more of the work for them.
 
 ## Why it matters
 
-This law has profound implications for design, engineering, and management:
+**A simple interface has a cost**: every step spared to the user has to be handled by the software, which must guess, check or correct on the user's behalf. That work is done once, at design time, instead of being repeated by every user.
 
-**In UX**: a simple "Send" button doesn't mean sending is simple. Data validation, error handling, conflict resolution: all of it exists somewhere, managed by the system rather than the user.
+**The arithmetic almost always tips the same way**: software has far more users than developers. A minute saved per user quickly outweighs a week of development.
 
-**In development**: "zero-configuration" frameworks move complexity from configuration to convention. High-level abstractions hide low-level complexity. Nothing is free.
+## Examples
 
-**In organisations**: a team that "simplifies" its process often transfers the burden to another team, another department, or a customer.
+**Gypsy and the end of modes**: in the mid-1970s at Xerox PARC, Tesler and Tim Mott designed Gypsy, one of the first text editors without "modes". In the editors of the time, users had to switch modes to insert, delete or move text and remember which mode was active. Gypsy took that burden off the user and gave it to the software. It also featured one of the first versions of cut and paste.
 
-**The limits of simplification**: you cannot simplify indefinitely. There is a threshold below which further reducing visible complexity creates hidden complexity that is more dangerous, the kind the user doesn't see until it's too late.
+**Cut, copy and paste**: Tesler later brought it to Apple, where the Lisa and the Macintosh made it one of the basic commands of personal computers. Moving text became a simple gesture because the system handled what users previously had to do by hand.
 
-## Concrete examples
+## Limits
 
-**GPS navigation**: the "enter a destination" interface is simple. But behind it, route planning, map updates, and real-time traffic management are enormously complex: absorbed by the system.
+**Total complexity is not fixed**: designer Bruce Tognazzini observes that people resist reductions in complexity. When an application gets simpler, its users take on more ambitious tasks, and complexity comes back by another route.
 
-**No-code platforms**: they allow building apps without writing code. But the moment a need falls outside the template, complexity resurfaces, more opaque and harder to manage than raw code.
+**Not all complexity is incompressible**: in 1986, in "No Silver Bullet", Fred Brooks distinguished essential complexity, which comes from the problem itself, from accidental complexity, which comes from tools and design choices. Tesler's law only applies to the first; the second can truly disappear.
 
-**All-inclusive insurance**: a simple, readable policy often conceals actuarial and legal machinery of extreme complexity. Visible simplicity is work absorbed by the provider.
+## Countermeasures
 
-**Counter-measures**: identify where complexity is absorbed before simplifying, don't confuse "simple to use" with "simple to build," and explicitly document hidden complexity for future maintainers.
+**Separate the essential from the accidental**: before simplifying, distinguish what the problem imposes from what the design has added. The second part can be removed, the first only shifted.
 
-> Simplifying the interface means complicating the engine. The total doesn't change.
+**Let the system carry the complexity**: defaults, automatic detection, input correction; every choice the software can make on the user's behalf is one less for the user to make.
+
+**Document the absorbed complexity**: what the interface hides must remain readable for the people who maintain the system.
