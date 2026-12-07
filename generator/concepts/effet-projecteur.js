@@ -1,7 +1,7 @@
 module.exports = {
   id:          'effet-projecteur',
   title:       'Effet de projecteur',
-  category:    'Psychologie & Comportement',
+  category:    'Biais & Heuristiques',
   tagline:     "On se croit bien plus observé qu'on ne l'est.",
   description: "Biais égocentrique : nous surestimons à quel point les autres remarquent notre apparence, nos erreurs et nos comportements.",
 

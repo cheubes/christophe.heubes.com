@@ -1,7 +1,7 @@
 module.exports = {
   id:          'paradoxe-jevons',
   title:       "Paradoxe de Jevons",
-  category:    'Économie & Incitations',
+  category:    'Économie & Société',
   tagline:     "Plus une ressource est utilisée efficacement, plus on peut finir par en consommer.",
   description: "Observé par William Stanley Jevons en 1865 : un gain d'efficacité peut augmenter la consommation totale d'une ressource, parce qu'il en fait baisser le coût et en multiplie les usages.",
 

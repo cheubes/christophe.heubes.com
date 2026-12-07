@@ -3,7 +3,7 @@
 module.exports = {
   id:          'fenetre-overton',
   title:       "Fenêtre d'Overton",
-  category:    'Économie & Incitations',
+  category:    'Économie & Société',
   tagline:     "Le champ des idées acceptables n'est pas fixe : il se déplace.",
   description: "Modèle de Joseph Overton : à un moment donné, seule une partie des politiques envisageables est jugée acceptable par l'opinion. Les élus suivent cette fenêtre plus qu'ils ne la déplacent.",
 

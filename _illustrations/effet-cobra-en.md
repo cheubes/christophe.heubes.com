@@ -2,7 +2,7 @@
 layout: illustration
 title: "Cobra Effect"
 slug: effet-cobra
-category: "Economics & Incentives"
+category: "Economics & Society"
 tagline: "An incentive designed to solve a problem ends up making it worse."
 description: "Phenomenon whereby an incentive produces the opposite of the intended effect, named after an anecdote from colonial India."
 lang: en

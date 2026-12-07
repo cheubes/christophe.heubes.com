@@ -2,7 +2,7 @@
 layout: illustration
 title: "Loi de Goodhart"
 slug: loi-goodhart
-category: "Économie & Incitations"
+category: "Économie & Société"
 tagline: "Quand une mesure devient un objectif, elle cesse d'être une bonne mesure."
 description: "Formulée par l'économiste Charles Goodhart en 1975 : dès qu'un indicateur devient une cible, on agit sur l'indicateur plutôt que sur ce qu'il mesure, et il cesse de renseigner."
 lang: fr

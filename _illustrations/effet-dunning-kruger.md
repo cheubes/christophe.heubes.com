@@ -2,7 +2,7 @@
 layout: illustration
 title: "Effet Dunning-Kruger"
 slug: effet-dunning-kruger
-category: "Psychologie & Comportement"
+category: "Biais & Heuristiques"
 tagline: "Pour mesurer son incompétence, il faut de la compétence."
 description: "Biais cognitif décrit par Kruger et Dunning en 1999 : les personnes les moins compétentes surestiment nettement leur niveau, faute des compétences nécessaires pour mesurer leurs erreurs."
 lang: fr

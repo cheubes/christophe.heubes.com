@@ -39,7 +39,7 @@ The `slug` is the key linking these three files: renaming a concept means renami
 
 Existing categories (French / English):
 - Biais & Heuristiques / Biases & Heuristics
-- Économie & Incitations / Economics & Incentives
+- Économie & Société / Economics & Society
 - Ingénierie & Technologie / Engineering & Technology
 - Épistémologie / Epistemology
 - Management & Organisations / Management & Organizations

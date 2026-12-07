@@ -8,7 +8,7 @@
     <dc:creator>Christophe Heubès</dc:creator>
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Joseph Overton's model: at any given time, only part of the possible policies is considered acceptable by public opinion. Elected officials follow this window more than they move it.</dc:description>
-    <dc:subject>Economics &amp; Incentives, concept, illustration, christophe.heubes.com</dc:subject>
+    <dc:subject>Economics &amp; Society, concept, illustration, christophe.heubes.com</dc:subject>
     <dc:date>2026-12-07</dc:date>
   </metadata>
 
@@ -78,7 +78,7 @@
 
   <text x="1140" y="1088" text-anchor="end"
         font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="26"
-        fill="#8A9BB0" letter-spacing="2">ECONOMICS &amp; INCENTIVES</text>
+        fill="#8A9BB0" letter-spacing="2">ECONOMICS &amp; SOCIETY</text>
 
   <line x1="60" y1="1110" x2="1140" y2="1110"
         stroke="#8A9BB0" stroke-width="1.5" opacity="0.45"/>

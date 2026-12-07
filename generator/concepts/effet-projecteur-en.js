@@ -1,7 +1,7 @@
 module.exports = {
   id:          'effet-projecteur-en',
   title:       'Spotlight Effect',
-  category:    'Psychology & Behavior',
+  category:    'Biases & Heuristics',
   tagline:     "We overestimate the attention others pay to us.",
   description: "An egocentric bias: we overestimate how much others notice our appearance, our mistakes and our behavior.",
 

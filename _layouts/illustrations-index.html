@@ -19,8 +19,16 @@
           {% assign illustrations_lang = site.illustrations | where: "lang", page.lang %}
           <div class="ill-filters" role="group" aria-label="{% if page.lang == 'en' %}Filter by category{% else %}Filtrer par catégorie{% endif %}">
             <button class="ill-filter-btn active" data-filter="all">{% if page.lang == 'en' %}All{% else %}Tous{% endif %}</button>
-            {% assign categories = illustrations_lang | map: 'category' | uniq | sort %}
+            {% comment %}Liquid sorts by bytes, which puts accented initials ("Économie") after "Z": sort on an accent-free key instead.{% endcomment %}
+            {% assign category_keys = "" %}
+            {% assign categories = illustrations_lang | map: 'category' | uniq %}
             {% for cat in categories %}
+              {% assign category_key = cat | slugify: 'latin' %}
+              {% assign category_keys = category_keys | append: category_key | append: '::' | append: cat | append: '||' %}
+            {% endfor %}
+            {% assign sorted_categories = category_keys | split: '||' | sort %}
+            {% for entry in sorted_categories %}
+            {% assign cat = entry | split: '::' | last %}
             <button class="ill-filter-btn" data-filter="{{ cat | slugify: 'latin' }}">{{ cat }}</button>
             {% endfor %}
           </div>

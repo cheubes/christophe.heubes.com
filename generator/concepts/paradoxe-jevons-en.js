@@ -1,7 +1,7 @@
 module.exports = {
   id:          'paradoxe-jevons-en',
   title:       "Jevons Paradox",
-  category:    'Economics & Incentives',
+  category:    'Economics & Society',
   tagline:     "Using a resource more efficiently can end up increasing its consumption.",
   description: "Observed by William Stanley Jevons in 1865: an efficiency gain can increase the total consumption of a resource, because it lowers its cost and multiplies its uses.",
 

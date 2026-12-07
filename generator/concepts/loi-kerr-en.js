@@ -3,7 +3,7 @@
 module.exports = {
   id:          'loi-kerr-en',
   title:       "Kerr's Law",
-  category:    'Economics & Incentives',
+  category:    'Economics & Society',
   tagline:     "We reward A, we hope for B, and we get A.",
   description: "Principle drawn from Steven Kerr's 1975 article: when the reward system pushes toward one behavior, it is futile to hope for another.",
 

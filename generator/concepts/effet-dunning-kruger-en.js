@@ -1,7 +1,7 @@
 module.exports = {
   id:          'effet-dunning-kruger-en',
   title:       'Dunning-Kruger Effect',
-  category:    'Psychology & Behavior',
+  category:    'Biases & Heuristics',
   tagline:     "It takes competence to recognize incompetence.",
   description: "Cognitive bias described by Kruger and Dunning in 1999: the least skilled people markedly overestimate their level, as they lack the very skills needed to spot their mistakes.",
 

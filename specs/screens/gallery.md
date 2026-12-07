@@ -8,7 +8,7 @@ Let visitors browse all the available illustrations and reach the one they are i
 
 - Sidebar: identical to `screens/home.md` (see `style-guide.md`).
 - Section title and introduction (translated per language).
-- Filter bar: an "All" button ("Tous" in French, active by default) and one button per category present in the current language (see "Category taxonomy" in `data-model.md`), derived dynamically from the existing illustrations rather than from a fixed list.
+- Filter bar: an "All" button ("Tous" in French, active by default) and one button per category present in the current language (see "Category taxonomy" in `data-model.md`), derived dynamically from the existing illustrations rather than from a fixed list, and sorted alphabetically ignoring accents (so that "Économie" sorts with the E's).
 - Grid of tiles (`illustration-card`), one per illustration available in the current language: cover image (SVG), title, tagline, category (see `style-guide.md`).
 - Footer: identical to `screens/home.md`.
 

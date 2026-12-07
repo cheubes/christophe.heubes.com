@@ -2,7 +2,7 @@
 layout: illustration
 title: "Overton Window"
 slug: fenetre-overton
-category: "Economics & Incentives"
+category: "Economics & Society"
 tagline: "The range of acceptable ideas is not fixed: it shifts."
 description: "Joseph Overton's model: at any given time, only part of the possible policies is considered acceptable by public opinion. Elected officials follow this window more than they move it."
 lang: en

@@ -1,7 +1,7 @@
 module.exports = {
   id:          'loi-pareto-en',
   title:       "Pareto's Law",
-  category:    'Economics & Incentives',
+  category:    'Economics & Society',
   tagline:     "20% of causes produce 80% of effects.",
   description: "Principle named by Joseph Juran after economist Vilfredo Pareto: a minority of causes often produces the majority of effects.",
 

@@ -2,7 +2,7 @@
 layout: illustration
 title: "Pareto's Law"
 slug: loi-pareto
-category: "Economics & Incentives"
+category: "Economics & Society"
 tagline: "20% of causes produce 80% of effects."
 description: "Principle named by Joseph Juran after economist Vilfredo Pareto: a minority of causes often produces the majority of effects."
 lang: en

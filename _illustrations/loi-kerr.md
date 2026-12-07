@@ -2,7 +2,7 @@
 layout: illustration
 title: "Loi de Kerr"
 slug: loi-kerr
-category: "Économie & Incitations"
+category: "Économie & Société"
 tagline: "On récompense A, on espère B, et on obtient A."
 description: "Principe tiré de l'article de Steven Kerr (1975) : quand le système de récompense pousse vers un comportement, il est vain d'en espérer un autre."
 lang: fr

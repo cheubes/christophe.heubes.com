@@ -2,7 +2,7 @@
 layout: illustration
 title: "Effet cobra"
 slug: effet-cobra
-category: "Économie & Incitations"
+category: "Économie & Société"
 tagline: "Une incitation conçue pour résoudre un problème finit par l'aggraver."
 description: "Phénomène par lequel une incitation produit l'effet inverse de celui recherché, nommé d'après une anecdote de l'Inde coloniale."
 lang: fr

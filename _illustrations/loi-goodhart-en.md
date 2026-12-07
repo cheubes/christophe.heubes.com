@@ -2,7 +2,7 @@
 layout: illustration
 title: "Goodhart's Law"
 slug: loi-goodhart
-category: "Economics & Incentives"
+category: "Economics & Society"
 tagline: "When a measure becomes a target, it ceases to be a good measure."
 description: "Stated by economist Charles Goodhart in 1975: once an indicator becomes a target, people act on the indicator rather than on what it measures, and it stops being informative."
 lang: en

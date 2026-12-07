@@ -8,7 +8,7 @@
     <dc:creator>Christophe Heubès</dc:creator>
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>An egocentric bias: we overestimate how much others notice our appearance, our mistakes and our behavior.</dc:description>
-    <dc:subject>Psychology &amp; Behavior, concept, illustration, christophe.heubes.com</dc:subject>
+    <dc:subject>Biases &amp; Heuristics, concept, illustration, christophe.heubes.com</dc:subject>
     <dc:date>2026-12-07</dc:date>
   </metadata>
 
@@ -99,7 +99,7 @@
 
   <text x="1140" y="1088" text-anchor="end"
         font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="26"
-        fill="#8A9BB0" letter-spacing="2">PSYCHOLOGY &amp; BEHAVIOR</text>
+        fill="#8A9BB0" letter-spacing="2">BIASES &amp; HEURISTICS</text>
 
   <line x1="60" y1="1110" x2="1140" y2="1110"
         stroke="#8A9BB0" stroke-width="1.5" opacity="0.45"/>

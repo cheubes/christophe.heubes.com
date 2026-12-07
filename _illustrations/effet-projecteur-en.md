@@ -2,7 +2,7 @@
 layout: illustration
 title: "Spotlight Effect"
 slug: effet-projecteur
-category: "Psychology & Behavior"
+category: "Biases & Heuristics"
 tagline: "We overestimate the attention others pay to us."
 description: "An egocentric bias: we overestimate how much others notice our appearance, our mistakes and our behavior."
 lang: en
