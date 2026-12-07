@@ -41,7 +41,7 @@
 
   <text x="60" y="158"
         font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="29"
-        fill="#F0EDE4">Plus quelque chose a duré, plus ça durera longtemps.</text>
+        fill="#F0EDE4">Plus une chose a duré, plus elle a de chances de durer encore.</text>
 
   <line x1="60" y1="195" x2="1140" y2="195"
         stroke="#8A9BB0" stroke-width="1.5" opacity="0.45"/>

@@ -2,7 +2,7 @@ module.exports = {
   id:          'effet-lindy',
   title:       'Effet Lindy',
   category:    'Épistémologie',
-  tagline:     "Plus quelque chose a duré, plus ça durera longtemps.",
+  tagline:     "Plus une chose a duré, plus elle a de chances de durer encore.",
   description: "Heuristique popularisée par Nassim Taleb : pour les choses non périssables (idées, livres, technologies), l'espérance de vie restante augmente avec l'âge.",
 
   render(ctx) {

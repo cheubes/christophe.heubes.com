@@ -4,7 +4,7 @@ module.exports = {
   id:          'carte-territoire',
   title:       'La carte n\'est pas le territoire',
   category:    'Épistémologie',
-  tagline:     "Nos modèles du monde ne sont pas le monde.",
+  tagline:     "Un modèle du monde n'est pas le monde.",
   description: "Aphorisme d'Alfred Korzybski : toute représentation (carte, modèle, concept) est une simplification de la réalité. La confondre avec la réalité mène à l'erreur.",
 
   render(ctx) {

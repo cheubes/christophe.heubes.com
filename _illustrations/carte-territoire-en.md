@@ -3,7 +3,7 @@ layout: illustration
 title: "The Map Is Not the Territory"
 slug: carte-territoire
 category: "Epistemology"
-tagline: "Our models of the world are not the world."
+tagline: "A model of the world is not the world."
 description: "Aphorism by Alfred Korzybski: any representation (map, model, concept) is a simplification of reality. Mistaking it for reality leads to error."
 lang: en
 ref: illustration-carte-territoire
