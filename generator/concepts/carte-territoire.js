@@ -48,16 +48,16 @@ module.exports = {
     <path d="${toPath(mapPoints)}" fill="none"
           stroke="${p.gold}" stroke-width="3" stroke-linejoin="round"/>` + vertices + `
     <text x="160" y="300"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.gold}">LA CARTE</text>
     <text x="160" y="328"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.gold}" opacity="0.8">dix traits droits</text>
     <text x="1040" y="300" text-anchor="end"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.muted}">LE TERRITOIRE</text>
     <text x="1040" y="328" text-anchor="end"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.muted}" opacity="0.8">chaque crique, chaque rocher</text>`;
   },
 };

@@ -26,8 +26,8 @@ module.exports = {
     ${work(200, 560, 200)}
     ${work(560, 320, 440)}
     <line x1="160" y1="760" x2="1040" y2="760" stroke="${p.muted}" stroke-width="2"/>
-    ${label(300, 810, 'ONE DAY', p.text, 16, 500)}
-    ${label(780, 810, 'ONE WEEK', p.text, 16, 500)}
-    ${label(600, 900, 'the same work fills all the space it is given', p.muted, 16, 400)}`;
+    ${label(300, 810, 'ONE DAY', p.text, 22, 500)}
+    ${label(780, 810, 'ONE WEEK', p.text, 22, 500)}
+    ${label(600, 900, 'the same work fills all the space it is given', p.muted, 20, 400)}`;
   },
 };

@@ -47,30 +47,30 @@
         stroke="#8A9BB0" stroke-width="1.5" opacity="0.45"/>
 
   <g transform="translate(0,0)">
-    <text x="320" y="406" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="#8A9BB0">CE QUE CHACUN VEUT</text><text x="320" y="576" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="#E8D5A3">CE QUE CHACUN CROIT</text><text x="320" y="598" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="#E8D5A3">QUE LES AUTRES VEULENT</text><text x="320" y="756" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="#C9A84C">CE QUE LE GROUPE</text><text x="320" y="778" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="#C9A84C">DÉCIDE</text>
-        <circle cx="430" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
-        <text x="430" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
-        <circle cx="590" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
-        <text x="590" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
-        <circle cx="750" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
-        <text x="750" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
-        <circle cx="910" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
-        <text x="910" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
-        <circle cx="430" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
-        <text x="430" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
-        <circle cx="590" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
-        <text x="590" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
-        <circle cx="750" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
-        <text x="750" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
-        <circle cx="910" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
-        <text x="910" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
-      <line x1="430" y1="452" x2="430" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
-      <line x1="590" y1="452" x2="590" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
-      <line x1="750" y1="452" x2="750" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
-      <line x1="910" y1="452" x2="910" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
-      <line x1="670" y1="632" x2="670" y2="706" stroke="#C9A84C" stroke-width="2"/>
-      <rect x="382" y="712" width="576" height="96" rx="48" fill="#C9A84C"/>
-      <text x="670" y="770" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="1.5" fill="#0D1B2A">OUI, À L'UNANIMITÉ</text>
+    <text x="410" y="406" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">CE QUE CHACUN VEUT</text><text x="410" y="574" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">CE QUE CHACUN CROIT</text><text x="410" y="602" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">QUE LES AUTRES VEULENT</text><text x="410" y="754" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#C9A84C">CE QUE LE GROUPE</text><text x="410" y="782" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#C9A84C">DÉCIDE</text>
+        <circle cx="490" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
+        <text x="490" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
+        <circle cx="650" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
+        <text x="650" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
+        <circle cx="810" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
+        <text x="810" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
+        <circle cx="970" cy="400" r="48" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
+        <text x="970" y="408" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">NON</text>
+        <circle cx="490" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
+        <text x="490" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
+        <circle cx="650" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
+        <text x="650" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
+        <circle cx="810" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
+        <text x="810" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
+        <circle cx="970" cy="580" r="48" fill="none" stroke="#E8D5A3" stroke-width="2.5"/>
+        <text x="970" y="588" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#E8D5A3">OUI</text>
+      <line x1="490" y1="452" x2="490" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <line x1="650" y1="452" x2="650" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <line x1="810" y1="452" x2="810" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <line x1="970" y1="452" x2="970" y2="526" stroke="#8A9BB0" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <line x1="730" y1="632" x2="730" y2="706" stroke="#C9A84C" stroke-width="2"/>
+      <rect x="442" y="712" width="576" height="96" rx="48" fill="#C9A84C"/>
+      <text x="730" y="770" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="1.5" fill="#0D1B2A">OUI, À L'UNANIMITÉ</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

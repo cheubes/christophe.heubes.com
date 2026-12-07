@@ -24,7 +24,7 @@ module.exports = {
 
     const STEPS = ['EMPLOYÉ', 'CHEF D\'ÉQUIPE', 'RESPONSABLE', 'DIRECTEUR', 'PRÉSIDENT'];
     const STOP = 3;
-    const X0 = 170, Y0 = 900, W = 180, H = 110;
+    const X0 = 100, Y0 = 900, W = 200, H = 110;
 
     let svg = `
       <line x1="${X0}" y1="${Y0}" x2="${X0 + STEPS.length * W}" y2="${Y0}" stroke="${p.muted}" stroke-width="2"/>
@@ -35,7 +35,7 @@ module.exports = {
       const reached = i <= STOP;
       const col = reached ? p.text : p.muted;
       svg += `<path d="M${x},${y + H} L${x},${y} L${x + W},${y}" fill="none" stroke="${col}" stroke-width="3" ${reached ? '' : 'stroke-dasharray="8 8"'}/>`;
-      svg += label(x + W / 2, y + 36, name, col, 13, 700);
+      svg += label(x + W / 2, y + 36, name, col, 22, 700);
       // Competent on every step below the stop, incompetent on the stop
       if (i < STOP) svg += check(x + W / 2, y + 70, p.gold);
       if (i === STOP) svg += cross(x + W / 2, y + 70, p.muted);
@@ -43,7 +43,7 @@ module.exports = {
 
     const xStop = X0 + STOP * W + W / 2, yStop = Y0 - (STOP + 1) * H;
     svg += person(xStop, yStop - 30, p.gold);
-    svg += label(xStop, yStop - 100, 'IL RESTE ICI', p.gold, 14, 700);
+    svg += label(xStop, yStop - 100, 'IL RESTE ICI', p.gold, 22, 700);
     return svg;
   },
 };

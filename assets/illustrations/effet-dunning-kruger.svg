@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Biais cognitif décrit par Kruger et Dunning en 1999 : les personnes les moins compétentes surestiment nettement leur niveau, faute des compétences nécessaires pour mesurer leurs erreurs.</dc:description>
     <dc:subject>Psychologie &amp; Comportement, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-29</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -60,16 +60,16 @@
     <circle cx="950" cy="502.25" r="65.6" fill="#C9A84C" fill-opacity="0.15" stroke="#C9A84C" stroke-width="3" stroke-dasharray="8 6"/>
     <path d="M847.5,820 v-112.75000000000001 a102.5,102.5 0 0 1 205,0 v112.75000000000001 z" fill="#C9A84C" fill-opacity="0.15" stroke="#C9A84C" stroke-width="3" stroke-dasharray="8 6"/>
     <text x="320" y="880" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#F0EDE4">LE NOVICE</text>
     <text x="320" y="908" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#F0EDE4" opacity="0.8">se voit bien plus grand</text>
     <text x="830" y="880" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#F0EDE4">L'EXPERT</text>
     <text x="830" y="908" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#F0EDE4" opacity="0.8">se voit un peu plus petit</text>
   </g>
 

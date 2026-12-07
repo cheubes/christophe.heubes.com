@@ -36,7 +36,7 @@ module.exports = {
     };
 
     const label = (x, y, text, color) =>
-      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="500" font-size="18" letter-spacing="2" fill="${color}">${text}</text>`;
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="500" font-size="20" letter-spacing="2" fill="${color}">${text}</text>`;
 
     return `${drops(370, 9, p.gold)}
     ${drops(830, 2, p.muted)}

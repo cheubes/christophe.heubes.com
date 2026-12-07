@@ -34,7 +34,7 @@ module.exports = {
     ${tree(-1, p.muted, person)}
     <line x1="160" y1="${mirror}" x2="1040" y2="${mirror}" stroke="${p.text}" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.6"/>
     ${tree(1, p.gold, component)}
-    ${label(160, mirror - 24, 'L\'ORGANISATION', p.muted, 16, 500)}
-    ${label(160, mirror + 40, 'LE SYSTÈME', p.gold, 16, 500)}`;
+    ${label(160, mirror - 24, 'L\'ORGANISATION', p.muted, 22, 500)}
+    ${label(160, mirror + 40, 'LE SYSTÈME', p.gold, 22, 500)}`;
   },
 };

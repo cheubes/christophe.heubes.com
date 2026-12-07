@@ -37,10 +37,10 @@ module.exports = {
     <path d="${valuePath}" fill="none" stroke="${p.gold}" stroke-width="5"/>
     <circle cx="${xAt(critical).toFixed(1)}" cy="${yAt(cost(critical)).toFixed(1)}" r="10" fill="${p.text}"/>
     <line x1="${xAt(critical).toFixed(1)}" y1="${(yAt(cost(critical)) + 14).toFixed(1)}" x2="${xAt(critical).toFixed(1)}" y2="${y0}" stroke="${p.text}" stroke-width="1.5" stroke-dasharray="4 6"/>
-    ${label(xAt(critical).toFixed(1), y0 + 40, 'MASSE CRITIQUE', p.text, 15, 500)}
-    ${label(xAt(1) + 10, yAt(cost(1)) + 6, 'COÛT', p.muted, 15, 500, 'start')}
-    ${label(xAt(0.9) - 20, yAt(value(0.9)) - 10, 'VALEUR', p.gold, 15, 500, 'end')}
-    ${label(x0, y0 - height - 40, 'COÛT ET VALEUR', p.muted, 14, 500, 'start')}
-    ${label(x0 + width, y0 + 40, 'UTILISATEURS', p.muted, 14, 500, 'end')}`;
+    ${label(xAt(critical).toFixed(1), y0 + 40, 'MASSE CRITIQUE', p.text, 22, 500)}
+    ${label(xAt(1) + 10, yAt(cost(1)) + 6, 'COÛT', p.muted, 22, 500, 'start')}
+    ${label(xAt(0.9) - 20, yAt(value(0.9)) - 10, 'VALEUR', p.gold, 22, 500, 'end')}
+    ${label(x0, y0 - height - 40, 'COÛT ET VALEUR', p.muted, 22, 500, 'start')}
+    ${label(x0 + width, y0 - 16, 'UTILISATEURS', p.muted, 22, 500, 'end')}`;
   },
 };

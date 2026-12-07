@@ -37,13 +37,13 @@ module.exports = {
     return `
     <line x1="${now}" y1="300" x2="${now}" y2="900" stroke="${p.text}" stroke-width="2" opacity="0.6"/>
     <text x="${now}" y="285" text-anchor="middle"
-          font-family="${font}" font-weight="700" font-size="17"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.text}">AUJOURD'HUI</text>` + lines + `
     <text x="${start0}" y="940"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.muted}">la plupart disparaissent vite</text>
     <text x="1040" y="940" text-anchor="end"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.gold}">les plus anciens iront le plus loin</text>`;
   },
 };

@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Aphorisme d'Alfred Korzybski : toute représentation (carte, modèle, concept) est une simplification de la réalité. La confondre avec la réalité mène à l'erreur.</dc:description>
     <dc:subject>Épistémologie, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -63,16 +63,16 @@
     <circle cx="702.1" cy="356.7" r="6" fill="#C9A84C"/>
     <circle cx="848.7" cy="472.9" r="6" fill="#C9A84C"/>
     <text x="160" y="300"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#C9A84C">LA CARTE</text>
     <text x="160" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C" opacity="0.8">dix traits droits</text>
     <text x="1040" y="300" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#8A9BB0">LE TERRITOIRE</text>
     <text x="1040" y="328" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0" opacity="0.8">chaque crique, chaque rocher</text>
   </g>
 

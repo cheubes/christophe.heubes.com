@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Improvement in a health condition produced not by an active substance, but by belief in the treatment's effectiveness and the context of care.</dc:description>
     <dc:subject>Psychology &amp; Behavior, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-30</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -69,10 +69,10 @@
     <text x="830" y="760" text-anchor="middle"
           font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="72" fill="#C9A84C">85%</text>
     <text x="600" y="830" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0">report less pain</text>
     <text x="600" y="300" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="18"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20"
           letter-spacing="2" fill="#8A9BB0">THE SAME PLACEBO, TWO PRICES</text>
   </g>
 

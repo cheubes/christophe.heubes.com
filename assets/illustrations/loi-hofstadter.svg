@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Loi formulée par Douglas Hofstadter en 1979 : les durées sont sous-estimées, même quand on corrige l'estimation pour en tenir compte.</dc:description>
     <dc:subject>Management &amp; Organisations, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-12-03</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -47,7 +47,7 @@
         stroke="#8A9BB0" stroke-width="1.5" opacity="0.45"/>
 
   <g transform="translate(0,0)">
-    <rect x="180" y="330" width="330" height="56" rx="4" fill="#8A9BB0" opacity="0.5"/><text x="180" y="314" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#F0EDE4">ESTIMATION</text><rect x="180" y="470" width="495" height="56" rx="4" fill="#8A9BB0" opacity="0.7"/><text x="180" y="454" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#F0EDE4">+ MARGE</text><rect x="180" y="610" width="660" height="56" rx="4" fill="#8A9BB0" opacity="0.9"/><text x="180" y="594" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#F0EDE4">+ LOI DE HOFSTADTER</text><rect x="180" y="750" width="836" height="56" rx="4" fill="#C9A84C" opacity="1"/><text x="180" y="734" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#C9A84C">RÉALITÉ</text><line x1="840" y1="300" x2="840" y2="826" stroke="#F0EDE4" stroke-width="1.5" stroke-dasharray="5 7"/>
+    <rect x="180" y="330" width="330" height="56" rx="4" fill="#8A9BB0" opacity="0.5"/><text x="180" y="314" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#F0EDE4">ESTIMATION</text><rect x="180" y="470" width="495" height="56" rx="4" fill="#8A9BB0" opacity="0.7"/><text x="180" y="454" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#F0EDE4">+ MARGE</text><rect x="180" y="610" width="660" height="56" rx="4" fill="#8A9BB0" opacity="0.9"/><text x="180" y="594" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#F0EDE4">+ LOI DE HOFSTADTER</text><rect x="180" y="750" width="836" height="56" rx="4" fill="#C9A84C" opacity="1"/><text x="180" y="734" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#C9A84C">RÉALITÉ</text><line x1="840" y1="300" x2="840" y2="826" stroke="#F0EDE4" stroke-width="1.5" stroke-dasharray="5 7"/>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

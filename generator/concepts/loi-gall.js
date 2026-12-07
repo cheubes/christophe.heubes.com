@@ -27,7 +27,7 @@ module.exports = {
       const r = 12 + i * 5;
       grown += `<circle cx="${x}" cy="${grownY}" r="${r}" fill="${p.gold}"/>`;
       grown += check(x, grownY - r - 26);
-      grown += label(x, grownY + r + 34, `v${i + 1}`, p.text, 15, 400);
+      grown += label(x, grownY + r + 34, `v${i + 1}`, p.text, 20, 400);
     });
 
     // Big bang: nothing until a single full-size version that does not work
@@ -35,12 +35,12 @@ module.exports = {
     <line x1="180" y1="${bigBangY}" x2="963" y2="${bigBangY}" stroke="${p.muted}" stroke-width="3" stroke-dasharray="6 8"/>
     <circle cx="1000" cy="${bigBangY}" r="37" fill="none" stroke="${p.muted}" stroke-width="3"/>
     ${cross(1000, bigBangY - 70)}
-    ${label(1000, bigBangY + 72, 'v1', p.text, 15, 400)}`;
+    ${label(1000, bigBangY + 72, 'v1', p.text, 20, 400)}`;
 
     return `
     ${grown}
     ${bigBang}
-    ${label(180, grownY - 110, 'CHAQUE VERSION MARCHE', p.gold, 16, 500, 'start')}
-    ${label(180, bigBangY - 110, 'TOUT EN UNE VERSION', p.muted, 16, 500, 'start')}`;
+    ${label(180, grownY - 110, 'CHAQUE VERSION MARCHE', p.gold, 22, 500, 'start')}
+    ${label(180, bigBangY - 110, 'TOUT EN UNE VERSION', p.muted, 22, 500, 'start')}`;
   },
 };

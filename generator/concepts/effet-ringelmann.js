@@ -41,6 +41,6 @@ module.exports = {
     <defs>${defs}
     </defs>${figures}
     <line x1="140" y1="${foot + 2}" x2="1060" y2="${foot + 2}" stroke="${p.muted}" stroke-width="2" opacity="0.4"/>
-    <text x="600" y="480" text-anchor="middle" font-family="${font}" font-weight="500" font-size="18" letter-spacing="2" fill="${p.muted}">L'EFFORT DE CHACUN</text>`;
+    <text x="600" y="480" text-anchor="middle" font-family="${font}" font-weight="500" font-size="20" letter-spacing="2" fill="${p.muted}">L'EFFORT DE CHACUN</text>`;
   },
 };

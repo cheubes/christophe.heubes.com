@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>The expectations we hold about someone change how we treat them, which in turn changes how they perform: a self-fulfilling prophecy.</dc:description>
     <dc:subject>Psychology &amp; Behavior, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-12-01</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -78,9 +78,9 @@
     
     <path d="M760,780 L900,780 L882,880 L778,880 Z" fill="#8A9BB0" opacity="0.6"/>
     <rect x="750" y="766" width="160" height="22" rx="4" fill="#8A9BB0" opacity="0.75"/>
-    <text x="370" y="320" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="2" fill="#C9A84C">"THIS ONE WILL GO FAR"</text>
-    <text x="830" y="320" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="2" fill="#8A9BB0">"THIS ONE WON'T MAKE IT"</text>
-    <text x="600" y="935" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="2" fill="#8A9BB0">THE SAME SEED</text>
+    <text x="370" y="320" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#C9A84C">"THIS ONE WILL GO FAR"</text>
+    <text x="830" y="320" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#8A9BB0">"THIS ONE WON'T MAKE IT"</text>
+    <text x="600" y="935" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20" letter-spacing="2" fill="#8A9BB0">THE SAME SEED</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

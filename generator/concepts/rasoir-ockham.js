@@ -37,9 +37,9 @@ module.exports = {
       <path d="${curve}" fill="none" stroke="${p.muted}" stroke-width="2.5" stroke-dasharray="7 7"/>
       <line x1="${X(0)}" y1="${Y(0.17)}" x2="${X(1)}" y2="${Y(0.87)}" stroke="${p.gold}" stroke-width="4"/>
       ${pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="${p.text}"/>`).join('')}
-      ${label(X(1), Y(0.87) - 30, 'UNE DROITE', p.gold, 15, 700, 'end')}
-      ${label(X(0.3), Y(0.75), 'UNE COURBE QUI PASSE', p.muted, 14, 700)}
-      ${label(X(0.3), Y(0.75) + 22, 'PAR CHAQUE POINT', p.muted, 14, 700)}
-      ${label(600, Y0 + 50, 'LES DEUX COLLENT AUX DONNÉES, LE RASOIR GARDE LA DROITE', p.text, 13, 700)}`;
+      ${label(X(1), Y(0.87) - 30, 'UNE DROITE', p.gold, 22, 700, 'end')}
+      ${label(X(0.3), Y(0.75), 'UNE COURBE QUI PASSE', p.muted, 22, 700)}
+      ${label(X(0.3), Y(0.75) + 28, 'PAR CHAQUE POINT', p.muted, 22, 700)}
+      ${label(600, Y0 + 50, 'LES DEUX COLLENT AUX DONNÉES, LE RASOIR GARDE LA DROITE', p.text, 22, 700)}`;
   },
 };

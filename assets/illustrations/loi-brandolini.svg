@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Principe d'asymétrie formulé par Alberto Brandolini en 2013 : réfuter une affirmation fausse demande un ordre de grandeur d'énergie de plus que la produire.</dc:description>
     <dc:subject>Épistémologie, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-12-01</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -76,10 +76,10 @@
     <line x1="715" y1="646" x2="935" y2="646" stroke="#C9A84C" stroke-width="1" opacity="0.5"/>
     <rect x="715" y="658" width="120" height="5" rx="2" fill="#C9A84C" opacity="0.5"/>
     <rect x="715" y="670" width="160" height="5" rx="2" fill="#C9A84C" opacity="0.5"/>
-    <text x="350" y="830" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="2" fill="#8A9BB0">AFFIRMER</text>
-    <text x="350" y="860" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="17" letter-spacing="2" fill="#F0EDE4">une phrase</text>
-    <text x="860" y="830" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="2" fill="#C9A84C">RÉFUTER</text>
-    <text x="860" y="860" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="17" letter-spacing="2" fill="#F0EDE4">des sources, du contexte, des explications</text>
+    <text x="350" y="830" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="#8A9BB0">AFFIRMER</text>
+    <text x="350" y="860" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="20" letter-spacing="2" fill="#F0EDE4">une phrase</text>
+    <text x="860" y="830" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="#C9A84C">RÉFUTER</text>
+    <text x="860" y="860" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="20" letter-spacing="2" fill="#F0EDE4">des sources, du contexte, des explications</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

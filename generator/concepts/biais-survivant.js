@@ -55,16 +55,16 @@ module.exports = {
 
     return plane + hitDots + criticalZones + `
     <text x="160" y="300"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.muted}">IMPACTS RELEVÉS</text>
     <text x="160" y="328"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.muted}" opacity="0.8">sur les avions rentrés</text>
     <text x="1040" y="300" text-anchor="end"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.gold}">LÀ OÙ IL FAUT BLINDER</text>
     <text x="1040" y="328" text-anchor="end"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.gold}" opacity="0.8">touchés ici, ils ne rentraient pas</text>`;
   },
 };

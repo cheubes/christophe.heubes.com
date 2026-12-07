@@ -48,7 +48,7 @@
 
   <g transform="translate(0,0)">
     
-      <text x="470" y="630" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="16" letter-spacing="1.5" fill="#8A9BB0">becomes</text>
+      <text x="470" y="630" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="20" letter-spacing="1.5" fill="#8A9BB0">becomes</text>
       <line x1="140" y1="690" x2="1080" y2="690" stroke="#8A9BB0" stroke-width="2"/>
       
       <g transform="translate(250 540) scale(1)">
@@ -63,7 +63,7 @@
       </g>
       <polygon points="156,670 164,662 178,664 185,674 180,688 162,689" fill="#8A9BB0"/><polygon points="188,670 196,662 210,664 217,674 212,688 194,689" fill="#8A9BB0"/><polygon points="220,670 228,662 242,664 249,674 244,688 226,689" fill="#8A9BB0"/><polygon points="252,670 260,662 274,664 281,674 276,688 258,689" fill="#8A9BB0"/><polygon points="284,670 292,662 306,664 313,674 308,688 290,689" fill="#8A9BB0"/><polygon points="316,670 324,662 338,664 345,674 340,688 322,689" fill="#8A9BB0"/><polygon points="178,644 186,636 200,638 207,648 202,662 184,663" fill="#8A9BB0"/><polygon points="210,644 218,636 232,638 239,648 234,662 216,663" fill="#8A9BB0"/><polygon points="242,644 250,636 264,638 271,648 266,662 248,663" fill="#8A9BB0"/><polygon points="274,644 282,636 296,638 303,648 298,662 280,663" fill="#8A9BB0"/>
       <text x="250" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="36" letter-spacing="1.5" fill="#8A9BB0">10</text>
-      <text x="250" y="820" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="1.5" fill="#8A9BB0">ONE ENGINE</text>
+      <text x="250" y="820" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="1.5" fill="#8A9BB0">ONE ENGINE</text>
       
       <g transform="translate(650 540) scale(0.8)">
         <rect x="-60" y="-24" width="84" height="44" rx="22" fill="none" stroke="#F0EDE4" stroke-width="4"/>
@@ -100,7 +100,7 @@
         <line x1="-70" y1="24" x2="80" y2="24" stroke="#F0EDE4" stroke-width="3"/>
       </g>
       <polygon points="896,670 904,662 918,664 925,674 920,688 902,689" fill="#C9A84C"/><polygon points="928,670 936,662 950,664 957,674 952,688 934,689" fill="#C9A84C"/><polygon points="960,670 968,662 982,664 989,674 984,688 966,689" fill="#C9A84C"/><polygon points="992,670 1000,662 1014,664 1021,674 1016,688 998,689" fill="#C9A84C"/><polygon points="1024,670 1032,662 1046,664 1053,674 1048,688 1030,689" fill="#C9A84C"/>
-      <text x="990" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="1.5" fill="#C9A84C">5</text><text x="735" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="1.5" fill="#8A9BB0">+</text><text x="905" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="1.5" fill="#8A9BB0">+</text><text x="820" y="820" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="1.5" fill="#C9A84C">THREE ENGINES, TWICE AS FRUGAL</text><text x="820" y="855" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="1.5" fill="#C9A84C">= 15 UNITS OF COAL</text>
+      <text x="990" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="1.5" fill="#C9A84C">5</text><text x="735" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="1.5" fill="#8A9BB0">+</text><text x="905" y="740" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="26" letter-spacing="1.5" fill="#8A9BB0">+</text><text x="820" y="820" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="1.5" fill="#C9A84C">THREE ENGINES, TWICE AS FRUGAL</text><text x="820" y="855" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="1.5" fill="#C9A84C">= 15 UNITS OF COAL</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

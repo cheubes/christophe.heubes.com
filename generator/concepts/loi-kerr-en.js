@@ -52,8 +52,8 @@ module.exports = {
     ${needle}
     ${magnet}
     ${label(930, 470, 'A', p.gold, 30, 700)}
-    ${label(cx, 890, 'NORTH: WHAT WE HOPE FOR', p.text, 15, 500)}
-    ${label(930, 760, 'THE MAGNET: WHAT', p.gold, 15, 500)}
-    ${label(930, 785, 'WE REWARD', p.gold, 15, 500)}`;
+    ${label(cx, 890, 'NORTH: WHAT WE HOPE FOR', p.text, 22, 500)}
+    ${label(930, 760, 'THE MAGNET: WHAT', p.gold, 22, 500)}
+    ${label(930, 790, 'WE REWARD', p.gold, 22, 500)}`;
   },
 };

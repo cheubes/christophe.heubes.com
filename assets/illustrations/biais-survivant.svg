@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Erreur cognitive qui consiste à se concentrer sur les cas ayant réussi en ignorant ceux qui ont échoué, invisibles par définition.</dc:description>
     <dc:subject>Biais &amp; Heuristiques, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -111,16 +111,16 @@
     <circle cx="870" cy="528.6233766233767" r="58" fill="none"
             stroke="#C9A84C" stroke-width="2.5" stroke-dasharray="8 6"/>
     <text x="160" y="300"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#8A9BB0">IMPACTS RELEVÉS</text>
     <text x="160" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0" opacity="0.8">sur les avions rentrés</text>
     <text x="1040" y="300" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#C9A84C">LÀ OÙ IL FAUT BLINDER</text>
     <text x="1040" y="328" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C" opacity="0.8">touchés ici, ils ne rentraient pas</text>
   </g>
 

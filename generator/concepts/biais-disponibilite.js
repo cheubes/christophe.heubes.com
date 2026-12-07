@@ -47,13 +47,13 @@ module.exports = {
       + fish(600, 480, 170, p.gold, 1)
       + school + `
     <text x="760" y="470"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.gold}">CE QUI REMONTE</text>
     <text x="760" y="498"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.gold}" opacity="0.8">rare, frappant</text>
     <text x="200" y="600"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.muted}">CE QUI EST FRÉQUENT</text>`;
   },
 };

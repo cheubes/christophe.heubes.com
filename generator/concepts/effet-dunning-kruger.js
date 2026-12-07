@@ -24,16 +24,16 @@ module.exports = {
       + person(230, 90, self) + mirror(320) + person(415, 165, reflection)
       + person(700, 230, self) + mirror(830) + person(950, 205, reflection) + `
     <text x="320" y="880" text-anchor="middle"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.text}">LE NOVICE</text>
     <text x="320" y="908" text-anchor="middle"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.text}" opacity="0.8">se voit bien plus grand</text>
     <text x="830" y="880" text-anchor="middle"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.text}">L'EXPERT</text>
     <text x="830" y="908" text-anchor="middle"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.text}" opacity="0.8">se voit un peu plus petit</text>`;
   },
 };

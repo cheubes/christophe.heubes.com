@@ -40,8 +40,8 @@ module.exports = {
     return `
     ${separate}
     ${chunks}
-    ${label(x0, 370, 'TEN DIGITS', p.muted, 15, 500)}
-    ${label(x0, 610, 'THREE CHUNKS', p.gold, 15, 500)}
-    ${label(600, 830, 'you don\'t remember more digits, you remember fewer chunks', p.text, 16, 400, 'middle')}`;
+    ${label(x0, 370, 'TEN DIGITS', p.muted, 22, 500)}
+    ${label(x0, 610, 'THREE CHUNKS', p.gold, 22, 500)}
+    ${label(600, 830, 'you don\'t remember more digits, you remember fewer chunks', p.text, 20, 400, 'middle')}`;
   },
 };

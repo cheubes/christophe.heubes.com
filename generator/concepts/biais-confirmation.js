@@ -36,7 +36,7 @@ module.exports = {
     <path d="${line}" fill="none" stroke="${p.gold}" stroke-width="2.5"
           opacity="0.8" stroke-linejoin="round"/>` + goldStars + `
     <text x="600" y="960" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="19"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.muted}" opacity="0.9">ON NE RELIE QUE LES ÉTOILES QUI CONFIRMENT</text>`;
   },
 };

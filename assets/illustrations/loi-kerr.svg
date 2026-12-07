@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Principe tiré de l'article de Steven Kerr (1975) : quand le système de récompense pousse vers un comportement, il est vain d'en espérer un autre.</dc:description>
     <dc:subject>Économie &amp; Incitations, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-12-04</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -58,9 +58,9 @@
     <rect x="839" y="494.5" width="33" height="37" fill="#F0EDE4"/>
     <rect x="839" y="648.5" width="33" height="37" fill="#F0EDE4"/>
     <text x="930" y="470" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="30" letter-spacing="2" fill="#C9A84C">A</text>
-    <text x="480" y="890" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#F0EDE4">LE NORD : CE QU'ON ESPÈRE</text>
-    <text x="930" y="760" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#C9A84C">L'AIMANT : CE QU'ON</text>
-    <text x="930" y="785" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#C9A84C">RÉCOMPENSE</text>
+    <text x="480" y="890" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="#F0EDE4">LE NORD : CE QU'ON ESPÈRE</text>
+    <text x="930" y="760" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="#C9A84C">L'AIMANT : CE QU'ON</text>
+    <text x="930" y="790" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="#C9A84C">RÉCOMPENSE</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

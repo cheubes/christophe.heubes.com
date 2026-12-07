@@ -42,13 +42,13 @@ module.exports = {
           font-family="${font}" font-weight="700" font-size="20"
           letter-spacing="2" fill="${p.muted}">AVANT</text>
     <text x="190" y="328"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.muted}" opacity="0.8">plusieurs issues possibles</text>
     <text x="660" y="300"
           font-family="${font}" font-weight="700" font-size="20"
           letter-spacing="2" fill="${p.gold}">APRÈS</text>
     <text x="660" y="328"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.gold}" opacity="0.8">une seule semblait évidente</text>
     <line x1="600" y1="280" x2="600" y2="880"
           stroke="${p.muted}" stroke-width="1.5" opacity="0.3"/>`

@@ -39,9 +39,9 @@ module.exports = {
     ${strip(causesY, 20)}
     ${strip(effectsY, 80)}
     <path d="M${causesMiddle.toFixed(1)},${(causesY + stripHeight + 55).toFixed(1)} C${causesMiddle.toFixed(1)},600 ${effectsMiddle.toFixed(1)},560 ${effectsMiddle.toFixed(1)},${effectsY - 14}" fill="none" stroke="${p.gold}" stroke-width="2" stroke-dasharray="5 6"/>
-    ${label(x0, causesY - 30, 'CAUSES', p.muted, 15, 500)}
-    ${label(x0, effectsY - 30, 'EFFETS', p.muted, 15, 500)}
-    ${label(causesMiddle.toFixed(1), causesY + stripHeight + 40, '20 %', p.gold, 18, 700, 'middle')}
-    ${label(effectsMiddle.toFixed(1), effectsY + stripHeight + 40, '80 %', p.gold, 18, 700, 'middle')}`;
+    ${label(x0, causesY - 30, 'CAUSES', p.muted, 22, 500)}
+    ${label(x0, effectsY - 30, 'EFFETS', p.muted, 22, 500)}
+    ${label(causesMiddle.toFixed(1), causesY + stripHeight + 40, '20 %', p.gold, 22, 700, 'middle')}
+    ${label(effectsMiddle.toFixed(1), effectsY + stripHeight + 40, '80 %', p.gold, 22, 700, 'middle')}`;
   },
 };

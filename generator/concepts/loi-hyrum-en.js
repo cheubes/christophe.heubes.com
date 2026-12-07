@@ -42,7 +42,7 @@ module.exports = {
     ${door}
     ${lamp}
     ${chair}
-    ${label(236, 300, 'THE COAT HOOK', p.gold, 15, 500)}
-    ${label(600, 960, 'anything that can hold a coat holds one', p.muted, 16, 400)}`;
+    ${label(236, 300, 'THE COAT HOOK', p.gold, 22, 500)}
+    ${label(600, 960, 'anything that can hold a coat holds one', p.muted, 20, 400)}`;
   },
 };

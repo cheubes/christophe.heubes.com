@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Bias documented by Baruch Fischhoff (1975): after learning the outcome of an event, people overestimate the probability they would have assigned to it beforehand, as memory rewrites itself.</dc:description>
     <dc:subject>Biases &amp; Heuristics, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -52,13 +52,13 @@
           font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20"
           letter-spacing="2" fill="#8A9BB0">BEFORE</text>
     <text x="190" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0" opacity="0.8">several possible outcomes</text>
     <text x="660" y="300"
           font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20"
           letter-spacing="2" fill="#C9A84C">AFTER</text>
     <text x="660" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C" opacity="0.8">only one seemed obvious</text>
     <line x1="600" y1="280" x2="600" y2="880"
           stroke="#8A9BB0" stroke-width="1.5" opacity="0.3"/>

@@ -52,7 +52,7 @@ module.exports = {
     ${target}
     ${radiator}
     ${snowflake}
-    ${label(480, targetY + 6, 'OBJECTIF ATTEINT', p.text, 16, 500, 'start')}
-    ${label(865, 840, 'LE RADIATEUR : ÉTEINT', p.muted, 16, 500)}`;
+    ${label(480, targetY + 6, 'OBJECTIF ATTEINT', p.text, 22, 500, 'start')}
+    ${label(865, 840, 'LE RADIATEUR : ÉTEINT', p.muted, 22, 500)}`;
   },
 };

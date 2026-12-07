@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Biais documenté par Baruch Fischhoff (1975) : après avoir connu l'issue d'un événement, on surestime la probabilité qu'on lui aurait attribuée à l'avance, car la mémoire se réécrit.</dc:description>
     <dc:subject>Biais &amp; Heuristiques, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -52,13 +52,13 @@
           font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20"
           letter-spacing="2" fill="#8A9BB0">AVANT</text>
     <text x="190" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0" opacity="0.8">plusieurs issues possibles</text>
     <text x="660" y="300"
           font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20"
           letter-spacing="2" fill="#C9A84C">APRÈS</text>
     <text x="660" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C" opacity="0.8">une seule semblait évidente</text>
     <line x1="600" y1="280" x2="600" y2="880"
           stroke="#8A9BB0" stroke-width="1.5" opacity="0.3"/>

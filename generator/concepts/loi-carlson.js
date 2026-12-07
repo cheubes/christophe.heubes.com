@@ -49,9 +49,9 @@ module.exports = {
     ${interrupted}
     ${continuous}
     ${lost}
-    ${label(x0, interruptedY - 40, 'INTERROMPU', p.muted, 18, 500, 'start')}
-    ${label(x0, continuousY - 40, 'D\'UNE TRAITE', p.gold, 18, 500, 'start')}
-    ${label((interruptedEnd + continuousEnd) / 2, continuousY + height + 46, 'temps perdu', p.text, 16, 400)}
-    ${label(x0, 900, 'pointillé : le temps de se remettre dans le sujet', p.muted, 16, 400, 'start')}`;
+    ${label(x0, interruptedY - 40, 'INTERROMPU', p.muted, 22, 500, 'start')}
+    ${label(x0, continuousY - 40, 'D\'UNE TRAITE', p.gold, 22, 500, 'start')}
+    ${label((interruptedEnd + continuousEnd) / 2, continuousY + height + 46, 'temps perdu', p.text, 20, 400)}
+    ${label(x0, 900, 'pointillé : le temps de se remettre dans le sujet', p.muted, 20, 400, 'start')}`;
   },
 };

@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Heuristic described by Tversky and Kahneman (1973): people assess the probability of an event by how easily examples come to mind, not by actual statistics.</dc:description>
     <dc:subject>Biases &amp; Heuristics, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -383,13 +383,13 @@
       <circle cx="937.2" cy="772.93" r="2" fill="#8A9BB0"/>
     </g>
     <text x="760" y="470"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#C9A84C">WHAT SURFACES</text>
     <text x="760" y="498"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C" opacity="0.8">rare, striking</text>
     <text x="200" y="600"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#8A9BB0">WHAT IS FREQUENT</text>
   </g>
 

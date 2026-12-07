@@ -20,7 +20,7 @@ module.exports = {
     ];
 
     const STEP = 19;
-    const GAP = 92;
+    const GAP = 130;
     const BASE = 720;
     const widths = layers.map(l => (l.cols - 1) * STEP);
     const totalW = widths.reduce((a, b) => a + b, 0) + GAP * (layers.length - 1);
@@ -35,13 +35,13 @@ module.exports = {
       }
       const mid = x + widths[k] / 2;
       svg += label(mid, BASE + 70, String(l.n), l.color, 40, 700);
-      svg += label(mid, BASE + 102, l.name, l.color, 13, 600);
+      svg += label(mid, BASE + 102, l.name, l.color, 22, 600);
       if (k < layers.length - 1) svg += label(x + widths[k] + GAP / 2, BASE - 12, '×3', p.muted, 22, 500);
       x += widths[k] + GAP;
     });
 
     return `
-      ${label(600, 430, 'CHAQUE COUCHE EST ENVIRON TROIS FOIS PLUS GRANDE QUE LA PRÉCÉDENTE', p.muted, 15, 500)}
+      ${label(600, 430, 'CHAQUE COUCHE EST ENVIRON TROIS FOIS PLUS GRANDE QUE LA PRÉCÉDENTE', p.muted, 22, 500)}
       <line x1="${600 - totalW / 2 - 20}" y1="${BASE + 24}" x2="${600 + totalW / 2 + 20}" y2="${BASE + 24}"
             stroke="${p.muted}" stroke-width="1" opacity="0.4"/>
       ${svg}`;

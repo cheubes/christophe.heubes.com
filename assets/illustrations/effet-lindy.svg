@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Heuristique popularisée par Nassim Taleb : pour les choses non périssables (idées, livres, technologies), l'espérance de vie restante augmente avec l'âge.</dc:description>
     <dc:subject>Épistémologie, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-29</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -50,7 +50,7 @@
     
     <line x1="640" y1="300" x2="640" y2="900" stroke="#F0EDE4" stroke-width="2" opacity="0.6"/>
     <text x="640" y="285" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="17"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#F0EDE4">AUJOURD'HUI</text>
     <line x1="170" y1="330" x2="219" y2="330" stroke="#8A9BB0" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
     <circle cx="219" cy="330" r="4" fill="#8A9BB0" opacity="0.7"/>
@@ -109,10 +109,10 @@
     <line x1="464" y1="880" x2="620" y2="880" stroke="#8A9BB0" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
     <circle cx="620" cy="880" r="4" fill="#8A9BB0" opacity="0.7"/>
     <text x="170" y="940"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0">la plupart disparaissent vite</text>
     <text x="1040" y="940" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C">les plus anciens iront le plus loin</text>
   </g>
 

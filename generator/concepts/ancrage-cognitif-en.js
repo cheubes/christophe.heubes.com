@@ -40,24 +40,24 @@ module.exports = {
 
       return `
     <text x="${titleX}" y="${y - 140}" text-anchor="${titleAnchor}"
-          font-family="${font}" font-weight="500" font-size="19"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${color}" opacity="${opacity}">${title}</text>
     <line x1="165" y1="${y}" x2="1035" y2="${y}"
           stroke="${p.muted}" stroke-width="1.5" opacity="0.35"/>
     <rect x="${xAnchor - 9}" y="${y - 9}" width="18" height="18"
           fill="${color}" opacity="${opacity}" transform="rotate(45 ${xAnchor} ${y})"/>
     <text x="${xAnchor}" y="${y + 40}" text-anchor="middle"
-          font-family="${font}" font-weight="700" font-size="18"
+          font-family="${font}" font-weight="700" font-size="22"
           fill="${color}" opacity="${opacity}">ANCHOR: ${anchorValue}</text>${hops}
     <circle cx="${xEnd}" cy="${y}" r="13"
             fill="${color}" fill-opacity="0.6" stroke="${color}" stroke-width="2" opacity="${opacity}"/>
     <text x="${xEnd}" y="${y + 40}" text-anchor="middle"
-          font-family="${font}" font-weight="700" font-size="18"
+          font-family="${font}" font-weight="700" font-size="22"
           fill="${color}" opacity="${opacity}">${value}</text>
     <path d="M${gap0},${y + 54} V${y + 70} M${gap0},${y + 62} H${gap1} M${gap1},${y + 54} V${y + 70}"
           fill="none" stroke="${p.text}" stroke-width="1.5" opacity="0.6"/>
     <text x="${(gap0 + gap1) / 2}" y="${y + 94}" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="17"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.text}" opacity="0.75">GAP</text>`;
     };
 
@@ -65,7 +65,7 @@ module.exports = {
     <line x1="${xTrue}" y1="300" x2="${xTrue}" y2="930"
           stroke="${p.text}" stroke-width="1.5" opacity="0.45" stroke-dasharray="3 5"/>
     <text x="${xTrue}" y="960" text-anchor="middle"
-          font-family="${font}" font-size="17" letter-spacing="1.5"
+          font-family="${font}" font-size="20" letter-spacing="1.5"
           fill="${p.text}" opacity="0.7">ACTUAL VALUE</text>`
       + row(450, 80, 1, p.muted, 0.9, 'LOW ANCHOR', 'start')
       + row(780, 920, -1, p.gold, 0.95, 'HIGH ANCHOR', 'end');

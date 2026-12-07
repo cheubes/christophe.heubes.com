@@ -30,6 +30,7 @@ These values are defined in `assets/css/hbs.less` (chrome) and `generator/config
 
 - Single typeface: Ubuntu (Google Fonts, weights 400 and 700), with a `sans-serif` fallback.
 - The SVG illustrations embed their own copy of the font (base64, via `generator/font-loader.js`) to stay self-contained, independently of the site CSS.
+- Minimum text size in the drawing area of an illustration (1200 px canvas, displayed at up to 640 px on the detail page): 22 for labels (uppercase, bold), 20 for captions (lowercase, regular). A label that no longer fits at that size is wrapped onto two lines or the drawing is rearranged, never shrunk.
 
 ## Spacing and grid
 

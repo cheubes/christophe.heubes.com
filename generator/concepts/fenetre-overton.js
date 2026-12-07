@@ -24,7 +24,7 @@ module.exports = {
       const color = inside ? (text === policy ? p.gold : p.text) : p.muted;
       rows += `
     <rect x="${x}" y="${y}" width="${width}" height="${rowH - 4}" rx="3" fill="${inside ? p.gold : p.muted}" fill-opacity="${inside ? 0.12 : 0.06}"/>
-    <text x="600" y="${y + rowH / 2 + 4}" text-anchor="middle" font-family="${font}" font-weight="${text === policy ? 700 : 500}" font-size="15" letter-spacing="2" fill="${color}">${text}</text>`;
+    <text x="600" y="${y + rowH / 2 + 4}" text-anchor="middle" font-family="${font}" font-weight="${text === policy ? 700 : 500}" font-size="20" letter-spacing="2" fill="${color}">${text}</text>`;
     });
 
     const frame = ([first, last], color, width_, dashed) => `

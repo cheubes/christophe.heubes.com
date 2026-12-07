@@ -34,7 +34,7 @@ module.exports = {
 
     return `
     <text x="600" y="300" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="19"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.muted}" opacity="0.85">IL FAUT DEUX GAINS POUR COMPENSER UNE PERTE</text>
     <polygon points="600,${beamY + 6} 548,900 652,900"
              fill="${p.muted}" fill-opacity="0.15" stroke="${p.muted}" stroke-width="2" opacity="0.8"/>
@@ -51,10 +51,10 @@ module.exports = {
       + coin(rightX + 50, '+100 €', p.gold)
       + `
     <text x="${leftX}" y="${panY + 100}" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="18"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.muted}" opacity="0.9">UNE PERTE</text>
     <text x="${rightX}" y="${panY + 100}" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="18"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.gold}" opacity="0.9">DEUX GAINS</text>`;
   },
 };

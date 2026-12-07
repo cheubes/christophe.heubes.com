@@ -33,10 +33,10 @@ module.exports = {
     return `
     ${graph(320, 560, 130, 4, p.muted, 0.7)}
     ${graph(860, 560, 200, 8, p.gold, 0.55)}
-    ${label(320, 830, '4 PEOPLE', p.muted, 18, 500)}
-    ${label(320, 860, '6 links', p.text, 17, 400)}
-    ${label(860, 830, '8 PEOPLE', p.gold, 18, 500)}
-    ${label(860, 860, '28 links', p.text, 17, 400)}
-    ${label(600, 960, 'twice the people, nearly five times the links', p.muted, 17, 400)}`;
+    ${label(320, 830, '4 PEOPLE', p.muted, 22, 500)}
+    ${label(320, 860, '6 links', p.text, 20, 400)}
+    ${label(860, 830, '8 PEOPLE', p.gold, 22, 500)}
+    ${label(860, 860, '28 links', p.text, 20, 400)}
+    ${label(600, 960, 'twice the people, nearly five times the links', p.muted, 20, 400)}`;
   },
 };

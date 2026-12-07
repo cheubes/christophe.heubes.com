@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Biais cognitif par lequel la première information reçue (l'ancre) influence de façon disproportionnée les estimations et jugements ultérieurs.</dc:description>
     <dc:subject>Biais &amp; Heuristiques, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -51,17 +51,17 @@
     <line x1="600" y1="300" x2="600" y2="930"
           stroke="#F0EDE4" stroke-width="1.5" opacity="0.45" stroke-dasharray="3 5"/>
     <text x="600" y="960" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="1.5"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="1.5"
           fill="#F0EDE4" opacity="0.7">VALEUR RÉELLE</text>
     <text x="165" y="310" text-anchor="start"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20"
           letter-spacing="2" fill="#8A9BB0" opacity="0.9">ANCRE BASSE</text>
     <line x1="165" y1="450" x2="1035" y2="450"
           stroke="#8A9BB0" stroke-width="1.5" opacity="0.35"/>
     <rect x="225.6" y="441" width="18" height="18"
           fill="#8A9BB0" opacity="0.9" transform="rotate(45 234.6 450)"/>
     <text x="234.6" y="490" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           fill="#8A9BB0" opacity="0.9">ANCRE : 80</text>
     <path d="M234.6,434 Q295.5,274 348.3791869539428,422.69367157523465"
           fill="none" stroke="#8A9BB0" stroke-width="2" opacity="0.675"/>
@@ -78,22 +78,22 @@
     <circle cx="447.75" cy="450" r="13"
             fill="#8A9BB0" fill-opacity="0.6" stroke="#8A9BB0" stroke-width="2" opacity="0.9"/>
     <text x="447.75" y="490" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           fill="#8A9BB0" opacity="0.9">325</text>
     <path d="M465.75,504 V520 M465.75,512 H596 M596,504 V520"
           fill="none" stroke="#F0EDE4" stroke-width="1.5" opacity="0.6"/>
     <text x="530.875" y="544" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="17"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20"
           letter-spacing="2" fill="#F0EDE4" opacity="0.75">ÉCART</text>
     <text x="1035" y="640" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20"
           letter-spacing="2" fill="#C9A84C" opacity="0.95">ANCRE HAUTE</text>
     <line x1="165" y1="780" x2="1035" y2="780"
           stroke="#8A9BB0" stroke-width="1.5" opacity="0.35"/>
     <rect x="956.4" y="771" width="18" height="18"
           fill="#C9A84C" opacity="0.95" transform="rotate(45 965.4 780)"/>
     <text x="965.4" y="820" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           fill="#C9A84C" opacity="0.95">ANCRE : 920</text>
     <path d="M965.4,764 Q904.5,604 851.6208130460572,752.6936715752347"
           fill="none" stroke="#C9A84C" stroke-width="2" opacity="0.7124999999999999"/>
@@ -110,12 +110,12 @@
     <circle cx="752.25" cy="780" r="13"
             fill="#C9A84C" fill-opacity="0.6" stroke="#C9A84C" stroke-width="2" opacity="0.95"/>
     <text x="752.25" y="820" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           fill="#C9A84C" opacity="0.95">675</text>
     <path d="M604,834 V850 M604,842 H734.25 M734.25,834 V850"
           fill="none" stroke="#F0EDE4" stroke-width="1.5" opacity="0.6"/>
     <text x="669.125" y="874" text-anchor="middle"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="17"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="20"
           letter-spacing="2" fill="#F0EDE4" opacity="0.75">ÉCART</text>
   </g>
 

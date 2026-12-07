@@ -36,9 +36,9 @@ module.exports = {
     <rect x="715" y="670" width="160" height="5" rx="2" fill="${p.gold}" opacity="0.5"/>`;
 
     return `${claim}${refutation}
-    ${label(350, 830, 'CLAIMING', p.muted, 18, 500)}
-    ${label(350, 860, 'one sentence', p.text, 17, 400)}
-    ${label(860, 830, 'REFUTING', p.gold, 18, 500)}
-    ${label(860, 860, 'sources, context, explanations', p.text, 17, 400)}`;
+    ${label(350, 830, 'CLAIMING', p.muted, 22, 500)}
+    ${label(350, 860, 'one sentence', p.text, 20, 400)}
+    ${label(860, 830, 'REFUTING', p.gold, 22, 500)}
+    ${label(860, 860, 'sources, context, explanations', p.text, 20, 400)}`;
   },
 };

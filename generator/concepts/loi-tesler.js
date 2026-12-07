@@ -41,13 +41,13 @@ module.exports = {
     };
 
     return `
-    ${device(180, 24, 1)}
-    ${device(700, 1, 6)}
-    ${label(160, 400, 'CE QUE VOIT', p.text, 14, 500, 'end')}
-    ${label(160, 422, 'L\'UTILISATEUR', p.text, 14, 500, 'end')}
-    ${label(160, 650, 'CE QUE FAIT', p.gold, 14, 500, 'end')}
-    ${label(160, 672, 'LE SYSTÈME', p.gold, 14, 500, 'end')}
-    ${label(340, 870, 'INTERFACE COMPLIQUÉE', p.muted, 15, 500)}
-    ${label(860, 870, 'INTERFACE SIMPLE', p.muted, 15, 500)}`;
+    ${device(120, 24, 1)}
+    ${device(760, 1, 6)}
+    ${label(600, 400, 'CE QUE VOIT', p.text, 22, 500)}
+    ${label(600, 428, 'L\'UTILISATEUR', p.text, 22, 500)}
+    ${label(600, 650, 'CE QUE FAIT', p.gold, 22, 500)}
+    ${label(600, 678, 'LE SYSTÈME', p.gold, 22, 500)}
+    ${label(280, 870, 'INTERFACE COMPLIQUÉE', p.muted, 22, 500)}
+    ${label(920, 870, 'INTERFACE SIMPLE', p.muted, 22, 500)}`;
   },
 };

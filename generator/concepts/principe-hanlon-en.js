@@ -39,7 +39,7 @@ module.exports = {
         branches += `
           <polyline points="${poly(P, 0, 1)}" fill="none" stroke="${p.gold}" stroke-width="3"/>
           <circle cx="${x}" cy="${LEAF_Y}" r="34" fill="none" stroke="${p.gold}" stroke-width="3"/>
-          ${label(x, LEAF_Y + 80, NAMES[i], p.gold, 16, 700)}`;
+          ${label(x, LEAF_Y + 80, NAMES[i], p.gold, 22, 700)}`;
         return;
       }
 
@@ -48,8 +48,8 @@ module.exports = {
         <polyline points="${poly(P, 0, 0.54)}" fill="none" stroke="${p.muted}" stroke-width="3"/>
         <polyline points="${poly(P, 0.64, 1)}" fill="none" stroke="${p.muted}" stroke-width="3" stroke-dasharray="8 8" opacity="0.6"/>
         <circle cx="${x}" cy="${LEAF_Y}" r="34" fill="none" stroke="${p.muted}" stroke-width="3" stroke-dasharray="8 8" opacity="0.6"/>
-        ${label(x, LEAF_Y + 80, NAMES[i], p.muted, 16, 700)}
-        ${label(x, LEAF_Y + 104, 'UNLESS PROVEN', p.muted, 13, 500)}`;
+        ${label(x, LEAF_Y + 80, NAMES[i], p.muted, 22, 700)}
+        ${label(x, LEAF_Y + 104, 'UNLESS PROVEN', p.muted, 22, 500)}`;
       [0.555, 0.625].forEach(t => {
         const [a, b] = cubic(P, t - 0.01), [c, d] = cubic(P, t + 0.01), [mx, my] = cubic(P, t);
         const angle = Math.atan2(d - b, c - a) + Math.PI / 2 + 0.35;
@@ -59,8 +59,8 @@ module.exports = {
     });
 
     return `
-      <rect x="${ROOT[0] - 170}" y="${ROOT[1] - 80}" width="340" height="80" rx="40" fill="none" stroke="${p.text}" stroke-width="3"/>
-      ${label(ROOT[0], ROOT[1] - 32, 'SOMETHING WENT WRONG', p.text, 16, 700)}
+      <rect x="${ROOT[0] - 230}" y="${ROOT[1] - 80}" width="460" height="80" rx="40" fill="none" stroke="${p.text}" stroke-width="3"/>
+      ${label(ROOT[0], ROOT[1] - 32, 'SOMETHING WENT WRONG', p.text, 22, 700)}
       ${branches}`;
   },
 };

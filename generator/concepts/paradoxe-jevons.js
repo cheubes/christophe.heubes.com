@@ -53,7 +53,7 @@ module.exports = {
       ${engine(BEFORE_X, GROUND - 150, 1)}
       ${pile(BEFORE_X, GROUND, 10, p.muted)}
       ${label(BEFORE_X, GROUND + 50, '10', p.muted, 36, 700)}
-      ${label(BEFORE_X, GROUND + 130, 'UNE MACHINE', p.muted, 14, 600)}`;
+      ${label(BEFORE_X, GROUND + 130, 'UNE MACHINE', p.muted, 22, 600)}`;
 
     // After: three engines twice as frugal, 5 units each
     const after = AFTER_XS.map(x => `
@@ -62,11 +62,11 @@ module.exports = {
       ${label(x, GROUND + 50, '5', p.gold, 28, 700)}`).join('')
       + label(735, GROUND + 50, '+', p.muted, 26, 400)
       + label(905, GROUND + 50, '+', p.muted, 26, 400)
-      + label(820, GROUND + 130, 'TROIS MACHINES DEUX FOIS PLUS SOBRES', p.gold, 14, 600)
+      + label(820, GROUND + 130, 'TROIS MACHINES DEUX FOIS PLUS SOBRES', p.gold, 22, 600)
       + label(820, GROUND + 165, '= 15 UNITÉS DE CHARBON', p.gold, 20, 700);
 
     return `
-      ${label(470, GROUND - 60, 'devient', p.muted, 16, 400)}
+      ${label(470, GROUND - 60, 'devient', p.muted, 20, 400)}
       <line x1="140" y1="${GROUND}" x2="1080" y2="${GROUND}" stroke="${p.muted}" stroke-width="2"/>
       ${before}
       ${after}`;

@@ -22,7 +22,7 @@ module.exports = {
       s += `
     <line x1="${(cx + cos * 80).toFixed(1)}" y1="${(cy + sin * 80).toFixed(1)}" x2="${(x - cos * 22).toFixed(1)}" y2="${(y - sin * 22).toFixed(1)}" stroke="${p.gold}" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="${p.gold}"/>
-    <text x="${labelX.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="${anchor}" font-family="${font}" font-size="17" letter-spacing="2" fill="${p.text}">${text}</text>`;
+    <text x="${labelX.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="${anchor}" font-family="${font}" font-size="20" letter-spacing="2" fill="${p.text}">${text}</text>`;
     });
 
     return `${s}

@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>A Japanese word for what makes life worth living: a loved one, a passion, a job or a simple daily pleasure. The four-circle diagram often associated with it is a Western invention.</dc:description>
     <dc:subject>Psychology &amp; Behavior, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-12-01</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -50,25 +50,25 @@
     
     <line x1="600.0" y1="520.0" x2="600.0" y2="372.0" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="600.0" cy="350.0" r="14" fill="#C9A84C"/>
-    <text x="600.0" y="322.0" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">morning coffee</text>
+    <text x="600.0" y="322.0" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">morning coffee</text>
     <line x1="662.5" y1="550.1" x2="778.3" y2="457.8" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="795.5" cy="444.1" r="14" fill="#C9A84C"/>
-    <text x="823.5" y="450.1" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">a grandchild</text>
+    <text x="823.5" y="450.1" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">a grandchild</text>
     <line x1="678.0" y1="617.8" x2="822.3" y2="650.7" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="843.7" cy="655.6" r="14" fill="#C9A84C"/>
-    <text x="871.7" y="661.6" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">the garden</text>
+    <text x="871.7" y="661.6" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">the garden</text>
     <line x1="634.7" y1="672.1" x2="698.9" y2="805.4" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="708.5" cy="825.2" r="14" fill="#C9A84C"/>
-    <text x="736.5" y="831.2" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">a friend</text>
+    <text x="736.5" y="831.2" text-anchor="start" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">a friend</text>
     <line x1="565.3" y1="672.1" x2="501.1" y2="805.4" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="491.5" cy="825.2" r="14" fill="#C9A84C"/>
-    <text x="463.5" y="831.2" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">work well done</text>
+    <text x="463.5" y="831.2" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">work well done</text>
     <line x1="522.0" y1="617.8" x2="377.7" y2="650.7" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="356.3" cy="655.6" r="14" fill="#C9A84C"/>
-    <text x="328.3" y="661.6" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">music</text>
+    <text x="328.3" y="661.6" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">music</text>
     <line x1="537.5" y1="550.1" x2="421.7" y2="457.8" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <circle cx="404.5" cy="444.1" r="14" fill="#C9A84C"/>
-    <text x="376.5" y="450.1" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2" fill="#F0EDE4">a walk</text>
+    <text x="376.5" y="450.1" text-anchor="end" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="2" fill="#F0EDE4">a walk</text>
     <circle cx="600" cy="570" r="26" fill="#F0EDE4" opacity="0.9"/>
     <rect x="577" y="604" width="46" height="82" rx="9" fill="#F0EDE4" opacity="0.9"/>
   </g>

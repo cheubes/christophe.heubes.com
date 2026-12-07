@@ -72,12 +72,12 @@ module.exports = {
     const fates = ['driven',  'bent',  'crushed',  'shattered'];
     const legend = XS.map((x, i) => {
       const col = i === 0 ? p.gold : p.muted;
-      return label(x, 830, names[i], col, 18, 700) + label(x, 870, fates[i], col, 15, 400);
+      return label(x, 830, names[i], col, 22, 700) + label(x, 870, fates[i], col, 20, 400);
     }).join('');
 
     return `
-      ${label(150, TOP + 8, 'BEFORE', p.muted, 15, 700, 'start')}
-      ${label(150, BENCH - 30, 'AFTER', p.muted, 15, 700, 'start')}
+      ${label(150, TOP + 8, 'BEFORE', p.muted, 22, 700, 'start')}
+      ${label(150, BENCH - 30, 'AFTER', p.muted, 22, 700, 'start')}
       ${before}
       <line x1="250" y1="${TOP + 70}" x2="1040" y2="${TOP + 70}" stroke="${p.muted}" stroke-width="1" opacity="0.4"/>
       ${strikes}

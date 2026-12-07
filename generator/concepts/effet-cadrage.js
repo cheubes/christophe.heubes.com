@@ -38,7 +38,7 @@ module.exports = {
           font-family="${font}" font-weight="700" font-size="20"
           letter-spacing="2" fill="${p.muted}">VIDE</text>
     <text x="600" y="300" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="18"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.muted}">LE MÊME VERRE</text>`;
   },
 };

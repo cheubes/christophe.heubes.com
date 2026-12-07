@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Observation de l'ingénieur Hyrum Wright, chez Google : quoi que promette la documentation d'une interface, ses utilisateurs finissent par dépendre de tout ce qu'elle laisse observer.</dc:description>
     <dc:subject>Ingénierie &amp; Technologie, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-12-03</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -64,8 +64,8 @@
     
     <path d="M940,880 L940,720 L1020,720 L1020,880 M940,720 L940,600" fill="none" stroke="#8A9BB0" stroke-width="4"/>
     <path d="M940,600 l-36,26 l-10,120 l92,0 l-10,-120 Z" fill="#F0EDE4"/><circle cx="940" cy="600" r="5" fill="#F0EDE4"/>
-    <text x="236" y="300" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="15" letter-spacing="2" fill="#C9A84C">LA PATÈRE</text>
-    <text x="600" y="960" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="16" letter-spacing="2" fill="#8A9BB0">tout ce qui peut porter un manteau en porte un</text>
+    <text x="236" y="300" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" letter-spacing="2" fill="#C9A84C">LA PATÈRE</text>
+    <text x="600" y="960" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="20" letter-spacing="2" fill="#8A9BB0">tout ce qui peut porter un manteau en porte un</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

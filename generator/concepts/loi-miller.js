@@ -40,8 +40,8 @@ module.exports = {
     return `
     ${separate}
     ${chunks}
-    ${label(x0, 370, 'DIX CHIFFRES', p.muted, 15, 500)}
-    ${label(x0, 610, 'CINQ BLOCS', p.gold, 15, 500)}
-    ${label(600, 830, 'on ne retient pas plus de chiffres, on retient moins de blocs', p.text, 16, 400, 'middle')}`;
+    ${label(x0, 370, 'DIX CHIFFRES', p.muted, 22, 500)}
+    ${label(x0, 610, 'CINQ BLOCS', p.gold, 22, 500)}
+    ${label(600, 830, 'on ne retient pas plus de chiffres, on retient moins de blocs', p.text, 20, 400, 'middle')}`;
   },
 };

@@ -23,7 +23,7 @@ module.exports = {
     <path d="M${x + side * 24},${ground + 150} C${x + side * 50},${ground + 170} ${x + side * 60},${ground + 190} ${x + side * 70},${ground + 215}"
           fill="none" stroke="${p.gold}" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
     <text x="${x}" y="${ground + 280}" text-anchor="middle"
-          font-family="${font}" font-size="18" letter-spacing="1.5" fill="${p.gold}">${reasons[i]}</text>`;
+          font-family="${font}" font-size="20" letter-spacing="1.5" fill="${p.gold}">${reasons[i]}</text>`;
     });
 
     let fence = '';
@@ -41,16 +41,16 @@ module.exports = {
       + roots + fence + `
     <line x1="160" y1="${ground}" x2="1040" y2="${ground}" stroke="${p.text}" stroke-width="2" opacity="0.7"/>
     <text x="160" y="300"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.text}">WHAT WE SEE</text>
     <text x="160" y="328"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.text}" opacity="0.8">a fence with no apparent reason</text>
     <text x="160" y="${ground + 360}"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.gold}">WHAT GAVE RISE TO IT</text>
     <text x="160" y="${ground + 388}"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.gold}" opacity="0.8">buried, forgotten</text>`;
   },
 };

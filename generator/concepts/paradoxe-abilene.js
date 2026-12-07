@@ -13,7 +13,7 @@ module.exports = {
     const label = (x, y, t, color, size, weight, anchor = 'middle') =>
       `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="1.5" fill="${color}">${t}</text>`;
 
-    const XS = [430, 590, 750, 910];
+    const XS = [490, 650, 810, 970];
     const MID = (XS[0] + XS[3]) / 2;
     const ROWS = [400, 580, 760];
 
@@ -23,7 +23,7 @@ module.exports = {
       [['CE QUE CHACUN CROIT', 'QUE LES AUTRES VEULENT'], p.goldLight],
       [['CE QUE LE GROUPE', 'DÉCIDE'], p.gold],
     ].map(([lines, col], k) => lines.map((line, i) =>
-      label(320, ROWS[k] + (lines.length === 1 ? 6 : -4 + i * 22), line, col, 14, 700, 'end')).join('')).join('');
+      label(410, ROWS[k] + (lines.length === 1 ? 6 : -6 + i * 28), line, col, 22, 700, 'end')).join('')).join('');
 
     // What each one wants, then what each one believes the others want
     const circles = [[ROWS[0], 'NON', p.muted], [ROWS[1], 'OUI', p.goldLight]].map(([y, t, col]) =>

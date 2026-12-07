@@ -9,7 +9,7 @@
     <dc:rights>CC0 1.0 Universal — christophe.heubes.com</dc:rights>
     <dc:description>Aphorism by Alfred Korzybski: any representation (map, model, concept) is a simplification of reality. Mistaking it for reality leads to error.</dc:description>
     <dc:subject>Epistemology, concept, illustration, christophe.heubes.com</dc:subject>
-    <dc:date>2026-11-27</dc:date>
+    <dc:date>2026-12-07</dc:date>
   </metadata>
 
   <style>
@@ -63,16 +63,16 @@
     <circle cx="702.1" cy="356.7" r="6" fill="#C9A84C"/>
     <circle cx="848.7" cy="472.9" r="6" fill="#C9A84C"/>
     <text x="160" y="300"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#C9A84C">THE MAP</text>
     <text x="160" y="328"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#C9A84C" opacity="0.8">ten straight lines</text>
     <text x="1040" y="300" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22"
           letter-spacing="2" fill="#8A9BB0">THE TERRITORY</text>
     <text x="1040" y="328" text-anchor="end"
-          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="16"
+          font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="20"
           letter-spacing="1.5" fill="#8A9BB0" opacity="0.8">every cove, every rock</text>
   </g>
 

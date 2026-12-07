@@ -25,7 +25,7 @@ module.exports = {
     rows.forEach(([name, length, color, opacity], i) => {
       const y = 330 + i * 140;
       out += `<rect x="${x0}" y="${y}" width="${length * unit}" height="${height}" rx="4" fill="${color}" opacity="${opacity}"/>`;
-      out += label(x0, y - 16, name, color === p.gold ? p.gold : p.text, 15, 500);
+      out += label(x0, y - 16, name, color === p.gold ? p.gold : p.text, 20, 500);
     });
     const lastCorrection = x0 + 6 * unit;
     out += `<line x1="${lastCorrection}" y1="300" x2="${lastCorrection}" y2="${330 + 3 * 140 + height + 20}" stroke="${p.text}" stroke-width="1.5" stroke-dasharray="5 7"/>`;

@@ -28,10 +28,10 @@ module.exports = {
     <text x="830" y="760" text-anchor="middle"
           font-family="${font}" font-weight="700" font-size="72" fill="${p.gold}">85 %</text>
     <text x="600" y="830" text-anchor="middle"
-          font-family="${font}" font-size="17"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.muted}">ressentent moins la douleur</text>
     <text x="600" y="300" text-anchor="middle"
-          font-family="${font}" font-weight="500" font-size="18"
+          font-family="${font}" font-weight="500" font-size="20"
           letter-spacing="2" fill="${p.muted}">LE MÊME PLACEBO, DEUX PRIX</text>`;
   },
 };

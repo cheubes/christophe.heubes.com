@@ -48,18 +48,18 @@
 
   <g transform="translate(0,0)">
     
-      <line x1="170" y1="900" x2="1070" y2="900" stroke="#8A9BB0" stroke-width="2"/>
-      <line x1="1070" y1="900" x2="1070" y2="350" stroke="#8A9BB0" stroke-width="2" stroke-dasharray="8 8"/><path d="M170,900 L170,790 L350,790" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="260" y="826" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#F0EDE4">EMPLOYEE</text>
-      <circle cx="260" cy="860" r="16" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
-      <path d="M253,860 L258,866 L268,854" fill="none" stroke="#C9A84C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M350,790 L350,680 L530,680" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="440" y="716" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#F0EDE4">TEAM LEAD</text>
-      <circle cx="440" cy="750" r="16" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
-      <path d="M433,750 L438,756 L448,744" fill="none" stroke="#C9A84C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M530,680 L530,570 L710,570" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="620" y="606" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#F0EDE4">MANAGER</text>
-      <circle cx="620" cy="640" r="16" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
-      <path d="M613,640 L618,646 L628,634" fill="none" stroke="#C9A84C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M710,570 L710,460 L890,460" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="800" y="496" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#F0EDE4">DIRECTOR</text>
+      <line x1="100" y1="900" x2="1100" y2="900" stroke="#8A9BB0" stroke-width="2"/>
+      <line x1="1100" y1="900" x2="1100" y2="350" stroke="#8A9BB0" stroke-width="2" stroke-dasharray="8 8"/><path d="M100,900 L100,790 L300,790" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="200" y="826" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#F0EDE4">EMPLOYEE</text>
+      <circle cx="200" cy="860" r="16" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
+      <path d="M193,860 L198,866 L208,854" fill="none" stroke="#C9A84C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M300,790 L300,680 L500,680" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="400" y="716" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#F0EDE4">TEAM LEAD</text>
+      <circle cx="400" cy="750" r="16" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
+      <path d="M393,750 L398,756 L408,744" fill="none" stroke="#C9A84C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M500,680 L500,570 L700,570" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="600" y="606" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#F0EDE4">MANAGER</text>
+      <circle cx="600" cy="640" r="16" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
+      <path d="M593,640 L598,646 L608,634" fill="none" stroke="#C9A84C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M700,570 L700,460 L900,460" fill="none" stroke="#F0EDE4" stroke-width="3" /><text x="800" y="496" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#F0EDE4">DIRECTOR</text>
       <circle cx="800" cy="530" r="16" fill="none" stroke="#8A9BB0" stroke-width="2.5"/>
-      <path d="M794,524 L806,536 M806,524 L794,536" stroke="#8A9BB0" stroke-width="3" stroke-linecap="round"/><path d="M890,460 L890,350 L1070,350" fill="none" stroke="#8A9BB0" stroke-width="3" stroke-dasharray="8 8"/><text x="980" y="386" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#8A9BB0">PRESIDENT</text><g transform="translate(800 430)">
+      <path d="M794,524 L806,536 M806,524 L794,536" stroke="#8A9BB0" stroke-width="3" stroke-linecap="round"/><path d="M900,460 L900,350 L1100,350" fill="none" stroke="#8A9BB0" stroke-width="3" stroke-dasharray="8 8"/><text x="1000" y="386" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#8A9BB0">PRESIDENT</text><g transform="translate(800 430)">
       <circle cx="0" cy="-34" r="20" fill="#C9A84C"/>
-      <path d="M-34,30 Q-34,-6 0,-6 Q34,-6 34,30 Z" fill="#C9A84C"/></g><text x="800" y="360" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="#C9A84C">STUCK HERE</text>
+      <path d="M-34,30 Q-34,-6 0,-6 Q34,-6 34,30 Z" fill="#C9A84C"/></g><text x="800" y="360" text-anchor="middle" font-family="'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#C9A84C">STUCK HERE</text>
   </g>
 
   <text x="1140" y="1088" text-anchor="end"

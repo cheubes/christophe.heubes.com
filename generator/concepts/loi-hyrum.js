@@ -42,7 +42,7 @@ module.exports = {
     ${door}
     ${lamp}
     ${chair}
-    ${label(236, 300, 'LA PATÈRE', p.gold, 15, 500)}
-    ${label(600, 960, 'tout ce qui peut porter un manteau en porte un', p.muted, 16, 400)}`;
+    ${label(236, 300, 'LA PATÈRE', p.gold, 22, 500)}
+    ${label(600, 960, 'tout ce qui peut porter un manteau en porte un', p.muted, 20, 400)}`;
   },
 };

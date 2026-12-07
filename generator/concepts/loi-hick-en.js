@@ -24,12 +24,12 @@ module.exports = {
       }
       out += label(cx, cy + 8, `${count}`, p.text, 22, 700);
       out += `<rect x="${cx - 110}" y="660" width="${60 + i * 70}" height="34" rx="4" fill="${p.gold}" opacity="${0.6 + i * 0.2}"/>`;
-      out += label(cx, 760, `${count} LAMPS`, p.muted, 15, 500);
+      out += label(cx, 760, `${count} LAMPS`, p.muted, 20, 500);
     });
 
     return `
     ${out}
-    ${label(150, 645, 'reaction time', p.muted, 14, 400, 'start')}
-    ${label(600, 880, 'each doubling adds the same time', p.text, 17, 400)}`;
+    ${label(150, 645, 'reaction time', p.muted, 20, 400, 'start')}
+    ${label(600, 880, 'each doubling adds the same time', p.text, 20, 400)}`;
   },
 };

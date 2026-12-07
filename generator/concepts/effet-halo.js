@@ -33,10 +33,10 @@ module.exports = {
       + pill(290, 430, 'compétent ?') + pill(910, 430, 'honnête ?') + pill(270, 650, 'intelligent ?') + pill(930, 650, 'fiable ?') + `
     <line x1="160" y1="${ground}" x2="1040" y2="${ground}" stroke="${p.muted}" stroke-width="1.5" opacity="0.5"/>
     <text x="600" y="${ground + 60}" text-anchor="middle"
-          font-family="${font}" font-weight="700" font-size="19"
+          font-family="${font}" font-weight="700" font-size="22"
           letter-spacing="2" fill="${p.text}">UN SEUL TRAIT OBSERVÉ</text>
     <text x="600" y="${ground + 88}" text-anchor="middle"
-          font-family="${font}" font-size="16"
+          font-family="${font}" font-size="20"
           letter-spacing="1.5" fill="${p.text}" opacity="0.8">l'aisance suffit à tout éclairer</text>`;
   },
 };
