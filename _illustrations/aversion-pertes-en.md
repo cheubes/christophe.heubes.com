@@ -3,7 +3,7 @@ layout: illustration
 title: "Loss Aversion"
 slug: aversion-pertes
 category: "Biases & Heuristics"
-tagline: "Losing £100 hurts more than gaining £100 feels good."
+tagline: "Losing $100 hurts more than gaining $100 feels good."
 description: "Principle from prospect theory (Kahneman & Tversky): losses have roughly twice the psychological impact of equivalent gains."
 lang: en
 ref: illustration-aversion-pertes
@@ -15,32 +15,32 @@ permalink: /en/illustrations/aversion-pertes/
 
 **Loss aversion** is a central principle of prospect theory, formulated by Daniel Kahneman and Amos Tversky in 1979. It states that the psychological suffering caused by a loss is approximately **twice as intense** as the pleasure produced by an equivalent gain.
 
-This is not a matter of objective value. It is a fundamental asymmetry of human psychology: losing £100 weighs psychologically as much as gaining £200.
+This is not a matter of objective value, but a fundamental asymmetry of human psychology. It partly explains the [framing effect](/en/illustrations/effet-cadrage/): presenting the same choice as losses rather than gains changes the decision.
 
-> "Losses loom larger than gains of the same size." — Kahneman & Tversky, 1979
+> We don't play to win. We play not to lose.
 
 ## Why it matters
 
-Loss aversion explains a multitude of irrational behaviours:
+**In investing**: investors hold losing positions for too long, hoping to "get even", and sell winning positions too early. This is the disposition effect, described by Hersh Shefrin and Meir Statman (1985). In 1998, Terrance Odean confirmed it on the accounts of 10,000 clients of an American brokerage: they realized their gains far more readily than their losses.
 
-**In investing**: investors hold losing positions for too long (hoping to "recover") and sell winning positions too early (afraid to "lose again"). This is the disposition effect, described by Shefrin and Statman.
+## Examples
 
-**In management**: fear of losing existing benefits (salary, status, perks) is a far more powerful driver of resistance to change than the promise of future gain.
+**The coin toss bet**: in *Thinking, Fast and Slow* (2011), Kahneman describes a simple bet. Heads, you lose $100; tails, you win $150. Although the bet is favorable on average, most people turn it down. They typically need to be promised around $200, twice the loss, before they accept.
 
-**In negotiation**: framing an offer as "avoiding a loss" rather than an "opportunity for gain" makes it statistically more persuasive.
+**The endowment effect**: we value an object we own more than the same object we don't have. In the experiment by Kahneman, Knetsch and Thaler (1990), participants who had been given a mug asked for about twice as much to part with it as the others were willing to pay to acquire it.
 
-**In public policy**: reforms that remove existing benefits (even inefficient ones) face far stronger resistance than those that simply fail to create new ones.
+**Status quo bias**: in 1988, William Samuelson and Richard Zeckhauser showed that an option is chosen more often when it is presented as the current situation. Among Harvard faculty, new health plans attracted newcomers far more than those who had already chosen theirs.
 
-## Concrete examples
+## Limits
 
-**The endowment effect**: we value an object we already own more than the same object we don't yet have. Thaler showed that people refuse to sell their coffee mug for less than twice what they would have agreed to pay for it.
+**Less general than often claimed**: David Gal and Derek Rucker (2018) argue that loss aversion was turned into a law too quickly. For small amounts in particular, studies do not always find it.
 
-**Over-insurance**: we overbuy warranties and insurance to avoid unlikely losses, even when the premium exceeds the expected value of the coverage.
+**An order of magnitude that holds**: the meta-analysis by Alexander Brown, Taisuke Imai, Ferdinand Vieider and Colin Camerer (2024), which pools 607 estimates from 150 articles, finds an average coefficient of 1.96. A loss therefore weighs on average about twice as much as an equivalent gain.
 
-**Status quo bias**: we prefer to change nothing even when changing would be objectively advantageous, because any change involves potential losses.
+## Countermeasures
 
-**Marketing "losses"**: "don't miss this offer" or "only 3 left in stock" directly exploit loss aversion to accelerate purchasing decisions.
+**Choose actively**: don't let the status quo pass for the absence of a decision. Changing nothing is a choice too, with its own costs: spelling them out lets you compare it with the alternatives on equal terms.
 
-**Counter-measures**: reframe status quo decisions as active choices ("choosing not to change = accepting X"), evaluate missed opportunities with the same rigour as actual losses, and create pre-established rules for investment or divestment decisions.
+**Count missed gains**: evaluate missed opportunities with the same rigor as actual losses.
 
-> We don't play to win. We play not to lose.
+**Decide in advance**: create pre-established rules for investment or divestment decisions.

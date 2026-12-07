@@ -2,9 +2,9 @@
 layout: illustration
 title: "Effet Dunning-Kruger"
 slug: effet-dunning-kruger
-category: "Psychologie & Comportement"
-tagline: "Plus on en sait peu, plus on croit tout savoir."
-description: "Biais cognitif décrit par Dunning et Kruger en 1999 : les personnes peu compétentes surestiment leurs capacités, tandis que les experts tendent à les sous-estimer."
+category: "Biais & Heuristiques"
+tagline: "Pour mesurer son incompétence, il faut de la compétence."
+description: "Biais cognitif décrit par Kruger et Dunning en 1999 : les personnes les moins compétentes surestiment nettement leur niveau, faute des compétences nécessaires pour mesurer leurs erreurs."
 lang: fr
 ref: illustration-effet-dunning-kruger
 flag: 🇫🇷
@@ -13,39 +13,32 @@ permalink: /illustrations/effet-dunning-kruger/
 
 ## Définition
 
-L'**effet Dunning-Kruger** est un biais cognitif mis en évidence par les psychologues David Dunning et Justin Kruger dans une étude publiée en 1999 dans le *Journal of Personality and Social Psychology*. Leur conclusion centrale :
+L'**effet Dunning-Kruger** est un biais cognitif mis en évidence par les psychologues Justin Kruger et David Dunning dans un article publié en 1999 dans le *Journal of Personality and Social Psychology*, intitulé *Unskilled and Unaware of It*. Les moins compétents y surestiment nettement leur niveau.
 
-> Les individus incompétents dans un domaine manquent précisément des capacités métacognitives nécessaires pour reconnaître leur propre incompétence.
+L'explication avancée : **savoir ce qu'on ne sait pas requiert déjà un niveau de compétence que les novices n'ont pas encore acquis**. Les compétences nécessaires pour bien faire sont aussi celles qui permettent de juger si l'on fait bien. Par nature, notre propre ignorance nous est invisible.
 
-En d'autres termes : **savoir ce qu'on ne sait pas requiert déjà un niveau de compétence que les novices n'ont pas encore acquis**. L'ignorance est, par nature, invisible à celui qui l'éprouve.
-
-La courbe caractéristique suit quatre phases :
-
-1. **Mont de la Stupidité** : le débutant découvre un domaine et gagne en confiance très vite, sans mesurer l'étendue de ce qu'il ne sait pas.
-2. **Vallée du Désespoir** : l'exposition progressive à la complexité effondre la confiance ; on réalise soudain l'immensité de ce qu'il reste à apprendre.
-3. **Pente de l'Illumination** : la compétence réelle croît ; la confiance remonte, cette fois fondée sur une maîtrise effective.
-4. **Plateau de la Durabilité** : l'expert possède une confiance stable, souvent plus modeste que celle du novice.
+> Nos lacunes nous cachent nos lacunes.
 
 ## Pourquoi c'est important
 
-Ce biais s'observe dans presque tous les contextes professionnels et sociaux :
+**Dans l'apprentissage** : sans retour extérieur, un débutant n'a aucun moyen fiable de mesurer ses lacunes, puisque ses critères de jugement sont aussi incomplets que ses connaissances. Les évaluations externes et les corrections détaillées sont donc indispensables pour progresser.
 
-**En management** : un dirigeant peu expérimenté peut prendre des décisions rapides et tranchées là où un expert hésite, non parce qu'il voit mieux, mais parce qu'il ne mesure pas encore les risques. Sa confiance apparente peut être perçue comme du leadership alors qu'elle reflète une ignorance non consciente.
+**Hors du laboratoire** : en 2008, Joyce Ehrlinger, David Dunning, Justin Kruger et leurs collègues retrouvent l'effet dans cinq études, y compris lors de véritables examens universitaires et quand une récompense est promise à ceux qui s'évaluent avec justesse.
 
-**Dans les débats publics** : les personnes les moins informées sur un sujet (épidémiologie, économie, droit) sont souvent les plus affirmatives dans leurs positions. La complexité leur est invisible.
+## Exemples
 
-**En recrutement** : les candidats qui surestiment leurs compétences passent parfois de meilleures entretiens que des experts plus nuancés dans leur auto-évaluation.
+**L'étude fondatrice** : sur des tests d'humour, de grammaire et de raisonnement logique, les participants de Kruger et Dunning (1999) situés dans le quart le moins performant se classaient en moyenne au 12e percentile, mais s'estimaient au 62e. Les plus performants, eux, sous-estimaient légèrement leur rang.
 
-**Dans l'apprentissage** : la vallée du désespoir est la phase où la plupart des gens abandonnent, juste avant que la compétence réelle commence à se construire.
+## Limites
 
-## Exemples concrets
+**Une part d'artefact statistique** : des travaux ultérieurs montrent qu'une partie de l'effet relève de la régression vers la moyenne et de la tendance générale à se juger meilleur que la moyenne (Nuhfer et al., 2016 ; Gignac et Zajenkowski, 2020).
 
-**Les autodidactes en investissement** : quelques mois après avoir commencé à trader, beaucoup se croient capables de battre le marché. La correction arrive généralement lors du premier vrai retournement.
+**Un effet plus modeste qu'on ne le dit** : l'effet est observé dans de nombreux domaines, mais il est plus faible et plus discuté que ne le laisse croire sa popularité.
 
-**La conduite automobile** : les jeunes conducteurs (< 2 ans de permis) sont statistiquement les plus accidentogènes et les plus confiants dans leurs capacités de conduite.
+## Contre-mesures
 
-**Les outils IA** : l'enthousiasme initial pour ChatGPT ou d'autres LLMs conduit souvent à une phase de surestimation de leurs capacités, avant que l'usage réel révèle les limites et hallucinations.
+**Chercher le retour correctif** : solliciter délibérément des critiques précises de personnes compétentes, plutôt que des encouragements.
 
-**Contre-mesures** : chercher délibérément le feedback correctif, s'exposer tôt à des experts du domaine, pratiquer la pensée adversariale sur ses propres conclusions.
+**Se comparer à des experts** : s'exposer tôt au travail de praticiens confirmés, qui révèle l'étendue de ce qu'on ne sait pas encore.
 
-> La confiance sans compétence est dangereuse. La compétence sans confiance est gaspillée.
+**Se tester avant de s'évaluer** : mesurer sa performance réelle (exercice, test, cas pratique) avant de juger son niveau.

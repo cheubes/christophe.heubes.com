@@ -2,9 +2,9 @@
 layout: illustration
 title: "Dunbar's Number"
 slug: nombre-dunbar
-category: "Management & Organisations"
-tagline: "We can only maintain ~150 stable relationships."
-description: "Robin Dunbar identified a cognitive limit to the number of stable social relationships an individual can maintain, organized in concentric circles of 5, 15, 50 and 150 people."
+category: "Management & Organizations"
+tagline: "Stable relationships top out at around 150."
+description: "Robin Dunbar proposed a cognitive limit to the number of stable social relationships an individual can maintain, organized in layers of 5, 15, 50 and 150 people."
 lang: en
 ref: illustration-nombre-dunbar
 permalink: /en/illustrations/nombre-dunbar/
@@ -13,29 +13,36 @@ flag: 🇬🇧
 
 ## Definition
 
-Anthropologist Robin Dunbar established in the 1990s that the size of the neocortex, the part of the brain involved in social cognition, limits the number of stable social relationships an individual can maintain simultaneously.
+In 1992, the British anthropologist Robin Dunbar showed that among primates, group size increases with the relative size of the neocortex. He drew a hypothesis from it: social life has a cognitive cost, because one must remember each individual and how they relate to the others. By extending the curve to humans, he arrived in 1993 at an order of magnitude of about 150. This is **Dunbar's number**: the number of people with whom one can maintain a stable relationship, knowing who they are and how they relate to one another.
 
-This gravitational number is **150 people**, organized in nested circles:
+These 150 relationships are not equal. Later work by Dunbar and his colleagues describes them as nested layers of about 5, 15, 50 and 150 people, each roughly three times larger than the previous one (Zhou, Sornette, Hill and Dunbar, 2005). The closer the layer, the more frequent the contact and the more intense the relationship.
 
-| Circle | Size | Characteristic |
-|---|---|---|
-| Intimate | **5** | Deep emotional support, near-daily contact |
-| Close friends | **15** | Strong trust, regular interactions |
-| Friends | **50** | Meaningful relationships, frequent contact |
-| Acquaintances | **150** | Active social network, tribal cohesion |
+> Beyond 150 people, trust is no longer enough: rules are needed.
 
 ## Why it matters
 
-This cognitive limit is universal: it appears in the size of military companies, Neolithic villages, and functional units in companies (Amazon's "two-pizza rule" is an approximation of it).
+**The threshold of direct trust**: below 150 people, a group can run on mutual acquaintance, with everyone knowing who does what and whom to trust. Beyond that, it needs hierarchies, written rules and controls to hold together. Dunbar finds groups of this size in Neolithic villages, military companies and Hutterite communities, which split when they grow too large.
 
-Beyond 150, organizations need formal hierarchies, written procedures, and explicit controls to function. Below that, direct trust and reciprocity suffice.
+**A twofold limit**: cognitive, because each person must be remembered, and temporal, because a relationship that isn't maintained fades. Adding contacts therefore doesn't create new stable relationships. It tends instead to dilute the existing ones.
 
-## Concrete examples
+## Examples
 
-**Gore-Tex** has a policy of never exceeding 150 employees per production site. When a site reaches this threshold, they open a new one. Cohesion and productivity remain high without heavy formal management.
+**W. L. Gore & Associates**: the company that makes Gore-Tex capped its plants at about 150 people. Malcolm Gladwell reports in *The Tipping Point* (2000) that it gave them 150 parking spaces. When cars started spilling onto the grass, it was time to build a new plant.
 
-**Social networks**: despite having hundreds or thousands of "followers," studies show that people regularly interact with a core of 100–200 people maximum.
+**Christmas cards**: in 2003, Russell Hill and Robin Dunbar asked volunteers to list the households they sent Christmas cards to, the one time of year people reach out to their whole network. Counting every member of those households, the networks averaged 153.5 people.
 
-**Startups vs. corporations**: a 30-person startup runs on conversation and trust. A 500-person company must formalize its processes, not out of bureaucracy, but cognitive necessity.
+**Twitter**: in 2011, Bruno Gonçalves, Nicola Perra and Alessandro Vespignani analyzed six months of conversations among 1.7 million users. Once occasional interactions were set aside, each user maintained at most 100 to 200 stable relationships.
 
-> Knowing Dunbar's limit means knowing when to stop growing a group and when to start splitting it.
+## Limits
+
+**A contested figure**: in 2021, Patrik Lindenfors and his colleagues redid Dunbar's analysis with more recent primate brain data and current statistical methods. Their estimates for humans were so scattered, from far below to far above 150, that no figure can be set with any precision. Dunbar disputes their method.
+
+**Large individual differences**: network size varies widely from one person to another. The average of 150 covers people with far larger or far smaller circles.
+
+## Countermeasures
+
+**Split into human-sized units**: beyond 150 people, create subgroups in which everyone can know everyone, rather than expanding a group that no longer holds together through trust.
+
+**Formalize at the right time**: introduce rules and procedures as the group nears the threshold. Too early, they weigh down a small group for nothing. Too late, the informal ties have already given way.
+
+**Don't treat it as an exact threshold**: 150 is an order of magnitude, not a limit counted to the unit.

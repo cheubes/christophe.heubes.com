@@ -1,86 +1,48 @@
 module.exports = {
   id:          'effet-projecteur-en',
   title:       'Spotlight Effect',
-  category:    'Psychology & Behaviour',
-  tagline:     'We overestimate the attention others pay to us.',
-  description: 'We think we are constantly in the spotlight, while others are absorbed in their own inner world.',
+  category:    'Biases & Heuristics',
+  tagline:     "We overestimate the attention others pay to us.",
+  description: "An egocentric bias: we overestimate how much others notice our appearance, our mistakes and our behavior.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // ── Layout ──────────────────────────────────────────────────────────────
-    const lx = 300;   // left panel centre x  (perception)
-    const rx = 900;   // right panel centre x (reality)
+    // Top view: a head with a nose pointing where it looks
+    const head = (x, y, angle, color, gazeLength) => {
+      const dx = Math.cos(angle), dy = Math.sin(angle);
+      const px = -dy * 9, py = dx * 9;
+      const gaze = gazeLength
+        ? `<line x1="${(x + dx * 30).toFixed(1)}" y1="${(y + dy * 30).toFixed(1)}" x2="${(x + dx * gazeLength).toFixed(1)}" y2="${(y + dy * gazeLength).toFixed(1)}" stroke="${p.gold}" stroke-width="2.5" stroke-dasharray="5 6"/>`
+        : '';
+      return `${gaze}
+    <polygon points="${(x + px + dx * 14).toFixed(1)},${(y + py + dy * 14).toFixed(1)} ${(x + dx * 26).toFixed(1)},${(y + dy * 26).toFixed(1)} ${(x - px + dx * 14).toFixed(1)},${(y - py + dy * 14).toFixed(1)}" fill="${color}"/>
+    <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="18" fill="${color}"/>`;
+    };
 
-    const headR  = 44;
-    const bodyW  = 52;
-    const bodyH  = 130;
+    // In reality, only the heads with a zero offset look at the center
+    const offsets = [2.4, -1.9, 0, 2.8, -2.2, 1.6, -2.6, 0, 2.0, -1.4];
+    const ring = (cx, cy, actual) => {
+      const radius = 165;
+      let s = `
+    <circle cx="${cx}" cy="${cy}" r="26" fill="${p.gold}"/>`;
+      offsets.forEach((offset, i) => {
+        const angle = (i / offsets.length) * 2 * Math.PI - Math.PI / 2;
+        const x = cx + Math.cos(angle) * radius, y = cy + Math.sin(angle) * radius;
+        const looks = !actual || offset === 0;
+        s += head(x, y, angle + Math.PI + (looks ? 0 : offset), looks ? p.text : p.muted, looks ? radius - 36 : 0);
+      });
+      return s;
+    };
 
-    const figHeadY = 700;
-    const bodyTop  = figHeadY + headR + 5;   // 749
-    const bodyBot  = bodyTop + bodyH;         // 879
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    const apexY = 155;
-    const halfW = 230;
-
-    // ── Defs ────────────────────────────────────────────────────────────────
-    const defs = `
-    <defs>
-      <linearGradient id="coneGrad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%"   stop-color="${p.goldLight}" stop-opacity="0.55"/>
-        <stop offset="100%" stop-color="${p.gold}"      stop-opacity="0.18"/>
-      </linearGradient>
-      <radialGradient id="projGlow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%"   stop-color="${p.goldLight}" stop-opacity="0.9"/>
-        <stop offset="100%" stop-color="${p.goldLight}" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="tinySpot" cx="50%" cy="50%" r="50%">
-        <stop offset="0%"   stop-color="${p.goldLight}" stop-opacity="0.20"/>
-        <stop offset="100%" stop-color="${p.goldLight}" stop-opacity="0"/>
-      </radialGradient>
-    </defs>`;
-
-    // ── Separator ───────────────────────────────────────────────────────────
-    const sep = `
-    <line x1="600" y1="115" x2="600" y2="915"
-          stroke="${p.muted}" stroke-width="1" opacity="0.20"/>`;
-
-    // ── Panel labels ─────────────────────────────────────────────────────────
-    const panelLabels = `
-    <text x="${lx}" y="138" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="21"
-          letter-spacing="2" fill="${p.muted}">YOUR PERCEPTION</text>
-    <text x="${rx}" y="138" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="21"
-          letter-spacing="2" fill="${p.muted}">THE REALITY</text>`;
-
-    // ── Left panel: big spotlight ────────────────────────────────────────────
-    const leftPanel = `
-    <!-- Light cone -->
-    <path d="M ${lx},${apexY} L ${lx - halfW},${bodyBot} L ${lx + halfW},${bodyBot} Z"
-          fill="url(#coneGrad)"/>
-    <!-- Floor pool of light -->
-    <ellipse cx="${lx}" cy="${bodyBot}" rx="${halfW}" ry="20"
-             fill="${p.gold}" opacity="0.12"/>
-    <!-- Spotlight source -->
-    <circle cx="${lx}" cy="${apexY}" r="26" fill="url(#projGlow)"/>
-    <circle cx="${lx}" cy="${apexY}" r="8"  fill="${p.goldLight}"/>
-    <!-- Bright silhouette -->
-    <circle cx="${lx}" cy="${figHeadY}" r="${headR}"
-            fill="${p.goldLight}" opacity="0.95"/>
-    <rect x="${lx - bodyW / 2}" y="${bodyTop}" width="${bodyW}" height="${bodyH}" rx="10"
-          fill="${p.goldLight}" opacity="0.95"/>`;
-
-    // ── Right panel: near-darkness (reality) ─────────────────────────────────
-    const rightPanel = `
-    <!-- Tiny glow around head -->
-    <circle cx="${rx}" cy="${figHeadY}" r="58" fill="url(#tinySpot)"/>
-    <!-- Dim silhouette -->
-    <circle cx="${rx}" cy="${figHeadY}" r="${headR}"
-            fill="${p.muted}" opacity="0.32"/>
-    <rect x="${rx - bodyW / 2}" y="${bodyTop}" width="${bodyW}" height="${bodyH}" rx="10"
-          fill="${p.muted}" opacity="0.32"/>`;
-
-    return defs + sep + leftPanel + rightPanel + panelLabels;
+    return `${ring(370, 610, false)}
+    ${ring(830, 610, true)}
+    ${label(370, 330, 'WHAT YOU IMAGINE', p.muted, 22, 500)}
+    ${label(830, 330, 'WHAT ACTUALLY HAPPENS', p.muted, 22, 500)}
+    ${label(370, 880, 'all eyes on you', p.text, 20, 400)}
+    ${label(830, 880, 'most look elsewhere', p.text, 20, 400)}`;
   },
 };

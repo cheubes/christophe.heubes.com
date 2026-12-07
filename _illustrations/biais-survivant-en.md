@@ -13,30 +13,32 @@ permalink: /en/illustrations/biais-survivant/
 
 ## Definition
 
-**Survivorship bias** is a cognitive error in which conclusions are drawn only from cases that survived a selection process, while forgetting that eliminated cases are invisible, and yet statistically the majority.
+**Survivorship bias** is a cognitive error in which conclusions are drawn only from cases that survived a selection process, while forgetting that eliminated cases are invisible and yet statistically the majority.
 
-The expression comes from the analysis of Second World War aircraft: engineers wanted to reinforce the most-hit areas on planes that returned to base. Abraham Wald pointed out that those were precisely the areas that did **not** need extra armour, aircraft hit there survived. The truly critical spots were the ones with no damage… because planes hit there never came back.
+Its most famous illustration comes from the statistician Abraham Wald's work on aircraft armor during World War II.
+
+> What we don't see matters as much as what we do.
 
 ## Why it matters
 
-This bias profoundly distorts our perception of reality:
+**In entrepreneurship**: we read the biographies of Steve Jobs, Elon Musk and Jeff Bezos. We don't read the memoirs of the thousands of entrepreneurs with similar profiles who failed. As a result, we overestimate the role of charisma, vision and risk-taking, while ignoring luck and context.
 
-**In entrepreneurship**: we read the biographies of Steve Jobs, Elon Musk, Jeff Bezos. We don't read the memoirs of the thousands of entrepreneurs with similar profiles who failed. As a result, we overestimate the role of charisma, vision, and risk-taking: while ignoring luck and context.
+**In finance**: investment funds that have disappeared no longer appear in performance databases. Edwin Elton, Martin Gruber and Christopher Blake (1996) showed that comparisons limited to surviving funds inflate the average performance of American funds.
 
-**In finance**: investment funds that have disappeared no longer appear in performance databases. Performance comparisons are made only among survivors, which inflates averages.
+## Examples
 
-**In medicine**: some treatments appear effective because patients who dropped out (or died) are no longer counted in the success statistics.
+**Wald's planes**: during World War II, the statistician Abraham Wald, a member of the Statistical Research Group at Columbia University, studied the hits recorded on planes returning from missions, which the military wanted to reinforce where they were hit most. Wald pointed out that those were precisely the areas that did **not** need extra armor, because planes hit there survived. The truly critical spots were the ones with no damage: planes hit there never came back.
 
-**In history**: we study empires that endured, winning military strategies, innovations that broke through. The graveyard of disappeared ideas, civilisations, and inventions remains largely invisible.
+**In Search of Excellence**: in 1982, Tom Peters and Robert Waterman held up 43 companies as models. Two years later, Business Week found that at least 14 of them were in serious trouble. The practices shared by the winners of the moment say nothing about what sets them apart from the companies that did the same and failed.
 
-## Concrete examples
+**Studies on centenarians**: analyzing the habits of people aged 100 to identify longevity factors suffers from the same bias, since those who have died cannot be interviewed.
 
-**Advice from self-made millionaires**: when a successful entrepreneur attributes their success to a precise routine, mindset, or method, they ignore the thousands of people who followed the same path without result. The advice becomes selection bias dressed up as a lesson.
+**"They don't make them like they used to"**: the old furniture, tools and buildings still around seem sturdier than modern ones. Yet they are the survivors: the poorly made pieces disappeared long ago.
 
-**Studies on centenarians**: analysing the habits of people aged 100 to identify longevity factors suffers from the same bias, you can't interview those who have died.
+## Countermeasures
 
-**Leadership best-sellers**: "excellent companies do X, Y, Z": but ordinary companies do too. You're only comparing survivors.
+**Ask what is missing**: before drawing a conclusion, systematically ask which data is not in front of you and why.
 
-**Counter-measures**: systematically ask "what data is missing?", seek out failure cases with the same profile, investigate exits and drop-outs, and build complete reference baselines before drawing conclusions.
+**Study comparable failures**: look for cases with the same profile that failed, to check that the supposed recipe is not found there too.
 
-> What we don't see matters as much as what we do.
+**Start from the full population**: build the reference baseline from everyone who entered the process, including dropouts, exits and those who disappeared.

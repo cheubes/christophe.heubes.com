@@ -3,79 +3,44 @@
 module.exports = {
   id:          'effet-cobra-en',
   title:       'Cobra Effect',
-  category:    'Economics & Incentives',
+  category:    'Economics & Society',
   tagline:     "An incentive designed to solve a problem ends up making it worse.",
-  description: "Named after a colonial India anecdote: the British offered a bounty for dead cobras to reduce their numbers. Locals started breeding cobras for profit. When the program was cancelled, captive cobras were released — and the population surged.",
+  description: "Phenomenon whereby an incentive produces the opposite of the intended effect, named after an anecdote from colonial India.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // Central circle
-    const cx = 600, cy = 390, cr = 68;
-    const center = `
-    <circle cx="${cx}" cy="${cy}" r="${cr}"
-            fill="${p.gold}" fill-opacity="0.10"
-            stroke="${p.gold}" stroke-width="2" opacity="0.65"/>
-    <text x="${cx}" y="${cy - 10}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="14"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.75">INCENTIVE</text>
-    <text x="${cx}" y="${cy + 10}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          fill="${p.gold}" opacity="0.55">/</text>
-    <text x="${cx}" y="${cy + 28}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="13"
-          letter-spacing="1" fill="${p.gold}" opacity="0.65">MEASURE</text>`;
+    // The incentive starts as an arrow toward the goal, turns around and becomes a cobra
+    const body = 'M200,700 L700,700 C860,700 930,600 880,500 C840,420 720,420 640,470 C560,520 500,500 450,470';
 
-    // Left branch: intended effect (dashed, muted)
-    const lx = 290, ly = 650;
-    const leftLine = `
-    <line x1="${cx - cr - 4}" y1="${cy + 20}" x2="${lx + 80}" y2="${ly - 40}"
-          stroke="${p.muted}" stroke-width="1.5" opacity="0.28" stroke-dasharray="5 3"/>
-    <rect x="${lx - 95}" y="${ly - 30}" width="250" height="110" rx="10"
-          fill="${p.muted}" fill-opacity="0.04" stroke="${p.muted}" stroke-width="1.5"
-          opacity="0.28" stroke-dasharray="5 3"/>
-    <text x="${lx}" y="${ly + 10}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="15"
-          letter-spacing="1" fill="${p.muted}" opacity="0.40">INTENDED EFFECT</text>
-    <text x="${lx}" y="${ly + 34}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          fill="${p.muted}" opacity="0.30">↓ problem reduced</text>
-    <text x="${lx}" y="${ly + 55}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          fill="${p.muted}" opacity="0.22">(hoped for)</text>`;
-
-    // Right branch: real effect (solid, gold)
-    const rx2 = 870, ry2 = 650;
-    const rightLine = `
-    <line x1="${cx + cr + 4}" y1="${cy + 20}" x2="${rx2 - 80}" y2="${ry2 - 40}"
-          stroke="${p.gold}" stroke-width="2" opacity="0.60"/>
-    <polygon points="${rx2 - 84},${ry2 - 32} ${rx2 - 74},${ry2 - 48} ${rx2 - 68},${ry2 - 34}"
-             fill="${p.gold}" opacity="0.60"/>
-    <rect x="${rx2 - 120}" y="${ry2 - 30}" width="250" height="110" rx="10"
-          fill="${p.gold}" fill-opacity="0.08" stroke="${p.gold}" stroke-width="2" opacity="0.60"/>
-    <text x="${rx2}" y="${ry2 + 10}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="15"
-          letter-spacing="1" fill="${p.gold}" opacity="0.80">ACTUAL EFFECT</text>
-    <text x="${rx2}" y="${ry2 + 34}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="13"
-          fill="${p.gold}" opacity="0.65">↑ problem amplified</text>
-    <text x="${rx2}" y="${ry2 + 55}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          fill="${p.gold}" opacity="0.45">(perverse incentive)</text>`;
-
-    // Feedback arc from right branch back to center
-    const feedback = `
-    <path d="M ${rx2} ${ry2 + 82} C ${rx2 + 80} ${ry2 + 150} ${cx + 150} ${cy + 200} ${cx + cr - 10} ${cy + 55}"
-          fill="none" stroke="${p.gold}" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 4"/>
-    <polygon points="${cx + cr - 16},${cy + 48} ${cx + cr + 2},${cy + 62} ${cx + cr + 8},${cy + 44}"
-             fill="${p.gold}" opacity="0.35"/>`;
-
-    // Example note
-    const note = `
-    <text x="600" y="848" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1" fill="${p.muted}" opacity="0.30">Ex: bounty for cobras → locals breed cobras → population explodes.</text>`;
-
-    return center + leftLine + rightLine + feedback + note;
+    return `
+    <circle cx="1000" cy="700" r="50" fill="none" stroke="${p.muted}" stroke-width="2" opacity="0.7"/>
+    <circle cx="1000" cy="700" r="28" fill="none" stroke="${p.muted}" stroke-width="2" opacity="0.7"/>
+    <circle cx="1000" cy="700" r="7" fill="${p.muted}" opacity="0.7"/>
+    <text x="1040" y="800" text-anchor="end"
+          font-family="${font}" font-weight="700" font-size="22"
+          letter-spacing="2" fill="${p.muted}">THE GOAL</text>
+    <text x="1040" y="828" text-anchor="end"
+          font-family="${font}" font-size="20"
+          letter-spacing="1.5" fill="${p.muted}" opacity="0.8">fewer cobras</text>
+    <path d="${body}" fill="none" stroke="${p.gold}" stroke-width="16"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="440" cy="462" rx="30" ry="50" fill="${p.gold}"/>
+    <ellipse cx="380" cy="455" rx="48" ry="24" fill="${p.gold}"/>
+    <circle cx="360" cy="446" r="5" fill="${p.bg}"/>
+    <path d="M334,458 l-30,-8 m30,8 l-30,6" fill="none"
+          stroke="${p.gold}" stroke-width="3" stroke-linecap="round"/>
+    <text x="200" y="760"
+          font-family="${font}" font-weight="700" font-size="22"
+          letter-spacing="2" fill="${p.text}">THE BOUNTY</text>
+    <text x="200" y="788"
+          font-family="${font}" font-size="20"
+          letter-spacing="1.5" fill="${p.text}" opacity="0.8">a dead cobra, a reward</text>
+    <text x="200" y="330"
+          font-family="${font}" font-weight="700" font-size="22"
+          letter-spacing="2" fill="${p.gold}">THE RESULT</text>
+    <text x="200" y="358"
+          font-family="${font}" font-size="20"
+          letter-spacing="1.5" fill="${p.gold}" opacity="0.8">more cobras than before</text>`;
   },
 };

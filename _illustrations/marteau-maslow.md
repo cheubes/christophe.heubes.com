@@ -3,8 +3,8 @@ layout: illustration
 title: "Marteau de Maslow"
 slug: marteau-maslow
 category: "Biais & Heuristiques"
-tagline: "Si ton seul outil est un marteau, tout ressemble à un clou."
-description: "Biais formulé par Abraham Maslow en 1966 : posséder un outil unique pousse à percevoir chaque problème comme adapté à cet outil, même quand ce n'est pas le cas."
+tagline: "Quand on n'a qu'un marteau, tout ressemble à un clou."
+description: "Idée formulée par Abraham Kaplan (1964) puis par Abraham Maslow (1966) : quand on maîtrise un outil, on tend à voir chaque problème comme fait pour lui, même quand il ne l'est pas."
 lang: fr
 ref: illustration-marteau-maslow
 flag: 🇫🇷
@@ -13,32 +13,34 @@ permalink: /illustrations/marteau-maslow/
 
 ## Définition
 
-Le **marteau de Maslow**, aussi appelé *loi de l'instrument* ou *golden hammer*, tire son nom d'une formulation attribuée au psychologue Abraham Maslow dans son ouvrage *The Psychology of Science* (1966) :
+Le **marteau de Maslow**, ou **loi de l'instrument**, désigne la tendance à aborder chaque problème avec l'outil que l'on maîtrise, au point de ne plus voir les problèmes que comme des occasions de s'en servir.
 
-> « I suppose it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail. »
+Le philosophe Abraham Kaplan lui donne son nom dans *The Conduct of Inquiry* (1964) : "Donnez un marteau à un petit garçon, et il découvrira que tout ce qu'il rencontre a besoin d'être martelé." Kaplan visait les chercheurs, qui formulent volontiers les problèmes de façon à ce qu'ils appellent les techniques qu'ils maîtrisent. Deux ans plus tard, le psychologue Abraham Maslow en donne la version restée célèbre dans *The Psychology of Science* (1966), un livre qui critique l'orthodoxie scientifique de la psychologie de son époque : "Il est sans doute tentant, quand le seul outil dont on dispose est un marteau, de tout traiter comme si c'était un clou."
 
-Ce n'est pas une critique de la compétence, mais une description d'un biais cognitif inévitable : **la familiarité avec un outil déforme inconsciemment la façon dont on perçoit les problèmes**. Plus on maîtrise un outil, plus on a tendance à voir des occasions de l'utiliser : même là où il n'est pas adapté.
+> Choisir l'outil d'après le problème, pas le problème d'après l'outil.
 
 ## Pourquoi c'est important
 
-Le marteau de Maslow s'observe à tous les niveaux :
+**Le biais touche d'abord les compétents** : plus on maîtrise un outil, plus la solution familière arrive vite et plus elle empêche d'en chercher une autre. Ce n'est pas l'ignorance qui conduit à tout marteler, c'est l'expertise d'un seul instrument.
 
-**L'expert technique** applique sa technologie préférée à tous les projets : le développeur Python écrit un script là où un tableur suffirait, l'architecte cloud propose une solution distribuée pour une charge que gère un seul serveur.
+**Il passe inaperçu** : le marteau finit souvent par "marcher" et la vis tient, à peu près. Un résultat médiocre ne se distingue pas d'un bon tant qu'on ne l'a pas comparé à ce qu'aurait donné le bon outil.
 
-**L'équipe de direction** utilise toujours le même levier : réduction des coûts, réorganisation, communication interne : selon celui qu'elle maîtrise le mieux, pas nécessairement le plus adapté.
+## Exemples
 
-**Le consultant** décline le même framework sur tous ses clients, parce que c'est ce qu'il a vendu et optimisé depuis des années.
+**Les joueurs d'échecs** : en 2008, Merim Bilalić, Peter McLeod et Fernand Gobet soumettent à des joueurs experts des positions où une combinaison classique mène au mat, alors qu'il en existe une plus courte. Une fois la solution familière trouvée, les joueurs disent chercher mieux, mais l'enregistrement de leurs mouvements oculaires montre que leur regard revient sans cesse sur les cases liées à leur première idée. C'est l'effet Einstellung : la bonne idée bloque la meilleure.
 
-Le danger n'est pas dans l'outil lui-même, un marteau est excellent pour un clou, mais dans l'**absence de recul sur l'adéquation outil-problème**.
+**Le marteau doré** : le livre *AntiPatterns* (Brown et al., 1998) range le *golden hammer* parmi les anti-patrons du développement logiciel. Il désigne l'équipe qui, ayant investi dans une technologie, l'applique à tous les problèmes, qu'ils s'y prêtent ou non, au prix de performances médiocres et d'une architecture qui supporte mal la montée en charge.
 
-## Exemples concrets
+**Le modèle de langage pour tout** : face à l'engouement pour les LLM, certaines équipes confient à un modèle de langage des tâches qu'une requête SQL ou une règle de gestion réglerait plus sûrement et pour moins cher.
 
-**Tech** : une entreprise formée exclusivement sur une technologie propriétaire (SAP, Salesforce, Excel…) tends à reconfigurer tous ses processus pour qu'ils rentrent dans cet outil, plutôt que de choisir l'outil adapté au processus.
+## Limites
 
-**Management** : un dirigeant dont le seul levier est l'autorité traitera les problèmes culturels comme des problèmes d'obéissance, et aggravera la situation.
+**L'effet a des bornes** : en reprenant l'expérience des échecs en 2013, Heather Sheridan et Eyal Reingold constatent que, lorsque le coup familier est une erreur grossière, tous les experts et la plupart des novices l'écartent. Le marteau s'impose quand la solution habituelle est assez bonne, pas quand elle est manifestement mauvaise. C'est justement là qu'il est le plus difficile à repérer.
 
-**IA** : face à l'engouement pour les LLMs, certaines équipes cherchent à résoudre avec un modèle de langage des problèmes qui relèvent d'une simple requête SQL ou d'une règle de gestion.
+## Contre-mesures
 
-**Contre-mesures** : cartographier régulièrement son "arsenal" d'outils, solliciter des regards extérieurs, et commencer par formuler le problème avant de penser à la solution.
+**Formuler le problème avant de choisir l'outil** : décrire ce qu'il faut obtenir, sans nommer de solution, oblige à regarder le problème plutôt que l'outil.
 
-> La maîtrise d'un outil est une force. La croire universelle est un biais.
+**Chercher une deuxième solution** : une fois la première trouvée, en chercher délibérément une autre, par une autre approche. C'est précisément le réflexe que l'effet Einstellung court-circuite.
+
+**Consulter quelqu'un qui n'a pas le même marteau** : une personne formée à d'autres méthodes envisage d'autres solutions au même problème.

@@ -28,6 +28,10 @@ Static site, no user accounts, no application backend, bilingual French / Englis
 - Each piece of content (profile page, illustration) is a separate file per language, linked by a common `ref` (see `data-model.md`).
 - Content not translated into a language does not appear in that language (no automatic fallback to the other language).
 - The language switcher (sidebar / mobile footer) only offers the languages in which the current content actually exists (see `style-guide.md`).
+- English content uses American spelling without the serial comma, and amounts are expressed in US dollars (euros in French content), except figures quoted from a source, which keep their original currency.
+- French content follows French typography: a non-breaking space before `:`, `;`, `?`, `!` and the ellipsis, and before units such as `%` or `€`.
+- In French, no comma before "et" when it joins two clauses or two predicates, except to close an incise.
+- In English, no comma before "and" when it joins two predicates sharing the same subject, except to close an incise; a comma is kept before "and" joining two independent clauses, each with its own subject, as standard English punctuation requires.
 
 ### Navigation
 

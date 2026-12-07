@@ -1,116 +1,89 @@
 module.exports = {
   id:          'marteau-maslow',
-  title:       'Marteau de Maslow',
+  title:       "Marteau de Maslow",
   category:    'Biais & Heuristiques',
-  tagline:     "Si ton seul outil est un marteau, tout ressemble à un clou.",
-  description: "Biais formulé par Abraham Maslow en 1966 : posséder un outil unique pousse à percevoir chaque problème comme adapté à cet outil, même quand ce n'est pas le cas.",
+  tagline:     "Quand on n'a qu'un marteau, tout ressemble à un clou.",
+  description: "Idée formulée par Abraham Kaplan (1964) puis par Abraham Maslow (1966) : quand on maîtrise un outil, on tend à voir chaque problème comme fait pour lui, même quand il ne l'est pas.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // ── Object vertical positions (cy = top edge of each icon) ────────────
-    const CY = [375, 530, 685];   // 3 objects, 155 px apart
-    const lx = 300, rx = 900;
+    const label = (x, y, t, color, size, weight, anchor = 'middle') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${t}</text>`;
+    const place = (x, y, s, body, rot = 0) =>
+      `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${body}</g>`;
 
-    // ── Vertical separator ────────────────────────────────────────────────
-    const sep = `
-    <line x1="600" y1="115" x2="600" y2="876"
-          stroke="${p.muted}" stroke-width="1" opacity="0.18"/>`;
-
-    // ── Panel headers ─────────────────────────────────────────────────────
-    const headers = `
-    <text x="${lx}" y="170" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="18"
-          letter-spacing="2.5" fill="${p.muted}">LA RÉALITÉ</text>
-    <text x="${rx}" y="158" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="16"
-          letter-spacing="2" fill="${p.muted}">PERÇU COMME</text>
-    <text x="${rx}" y="185" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="22"
-          letter-spacing="2.5" fill="${p.gold}">DES CLOUS</text>`;
-
-    // ── NAIL (used for left object 1 and throughout the right panel) ─────────
-    //   cy = top edge. Total height ≈ 83 px.
-    const drawNail = (cx, cy, col, op = 0.85) => `
-    <rect x="${cx - 11}" y="${cy}" width="22" height="7" rx="1.5"
-          fill="${col}" opacity="${op}"/>
-    <rect x="${cx - 3}" y="${cy + 7}" width="6" height="62"
-          fill="${col}" opacity="${op}"/>
-    <polygon points="${cx - 3},${cy + 69} ${cx + 3},${cy + 69} ${cx},${cy + 83}"
-             fill="${col}" opacity="${op}"/>`;
-
-    // ── SCREW: circle head + shaft + thread marks ────────────────────────
-    //   cy = top edge. Total height ≈ 82 px.
-    const drawScrew = (cx, cy) => {
-      const threads = [28, 38, 48, 58, 68].map(d => `
-    <line x1="${cx - 8}" y1="${cy + d}" x2="${cx + 8}" y2="${cy + d}"
-          stroke="${p.muted}" stroke-width="1" opacity="0.28"/>`).join('');
-      return `
-    <circle cx="${cx}" cy="${cy + 11}" r="11"
-            fill="${p.muted}" fill-opacity="0.10"
-            stroke="${p.muted}" stroke-width="1.5" stroke-opacity="0.65"/>
-    <line x1="${cx - 8}" y1="${cy + 11}" x2="${cx + 8}" y2="${cy + 11}"
-          stroke="${p.bg}" stroke-width="2.5" opacity="0.70"/>
-    <rect x="${cx - 3.5}" y="${cy + 22}" width="7" height="60"
-          fill="${p.muted}" opacity="0.65"/>${threads}`;
+    const hammer = (col) => `
+      <rect x="-8" y="-20" width="16" height="190" rx="5" fill="${col}"/>
+      <path d="M-62,-58 L46,-58 L62,-48 L62,-12 L46,-2 L-62,-2 Z" fill="${col}"/>`;
+    const nail = (col) => `
+      <rect x="-16" y="-60" width="32" height="10" rx="2" fill="${col}"/>
+      <rect x="-4" y="-50" width="8" height="88" fill="${col}"/>
+      <path d="M-4,38 L4,38 L0,58 Z" fill="${col}"/>`;
+    const screw = (col) => `
+      <circle cx="0" cy="-46" r="16" fill="${col}"/>
+      <line x1="-11" y1="-46" x2="11" y2="-46" stroke="${p.bg}" stroke-width="4"/>
+      <rect x="-5" y="-30" width="10" height="74" fill="${col}"/>
+      ${[-22, -10, 2, 14, 26, 38].map(d => `<line x1="-11" y1="${d}" x2="11" y2="${d + 6}" stroke="${col}" stroke-width="3"/>`).join('')}
+      <path d="M-5,44 L5,44 L0,58 Z" fill="${col}"/>`;
+    const nut = (col) => {
+      const pts = [...Array(6)].map((_, i) => {
+        const a = Math.PI / 6 + i * Math.PI / 3;
+        return `${(44 * Math.cos(a)).toFixed(1)},${(44 * Math.sin(a)).toFixed(1)}`;
+      }).join(' ');
+      return `<polygon points="${pts}" fill="${col}"/><circle cx="0" cy="0" r="18" fill="${p.bg}"/>`;
     };
+    const bulb = (col) => `
+      <circle cx="0" cy="-20" r="38" fill="none" stroke="${col}" stroke-width="5"/>
+      <path d="M-10,-24 L0,-6 L10,-24" fill="none" stroke="${col}" stroke-width="3"/>
+      <rect x="-18" y="18" width="36" height="16" rx="3" fill="${col}"/>
+      <rect x="-13" y="36" width="26" height="10" rx="3" fill="${col}"/>`;
 
-    // ── LIGHTBULB: globe + filament + base ────────────────────────────────
-    //   cy = top edge. Total height ≈ 76 px.
-    const drawBulb = (cx, cy) => `
-    <circle cx="${cx}" cy="${cy + 27}" r="26"
-            fill="${p.muted}" fill-opacity="0.10"
-            stroke="${p.muted}" stroke-width="1.5" stroke-opacity="0.65"/>
-    <polyline points="${cx - 8},${cy + 18} ${cx},${cy + 32} ${cx + 8},${cy + 18}"
-              fill="none" stroke="${p.muted}" stroke-width="1.5" opacity="0.40"/>
-    <rect x="${cx - 13}" y="${cy + 53}" width="26" height="15" rx="3"
-          fill="${p.muted}" opacity="0.55"/>
-    <rect x="${cx - 9}" y="${cy + 67}" width="18" height="8" rx="2"
-          fill="${p.muted}" opacity="0.45"/>`;
+    const XS = [330, 540, 750, 960];
+    const TOP = 400;
+    const BENCH = 760;
 
-    // ── Left panel: 3 distinct objects ────────────────────────────────────
-    const leftObjects =
-      drawNail(lx, CY[0], p.gold)        // ① NAIL  → correct tool
-    + drawScrew(lx, CY[1])               // ② SCREW → wrong tool
-    + drawBulb(lx, CY[2]);               // ③ IDEA  → very wrong tool
+    // Before: four distinct objects
+    const before = [nail(p.gold), screw(p.text), nut(p.text), bulb(p.text)]
+      .map((o, i) => place(XS[i], TOP, 1, o)).join('');
 
-    const leftLabels = `
-    <text x="${lx}" y="${CY[0] + 98}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.gold}">CLOU</text>
-    <text x="${lx}" y="${CY[1] + 98}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.muted}">VIS</text>
-    <text x="${lx}" y="${CY[2] + 98}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.muted}">IDÉE</text>`;
+    // The same operation applied to each of them
+    const strikes = XS.map(x => `
+      <line x1="${x}" y1="${TOP + 100}" x2="${x}" y2="${BENCH - 150}" stroke="${p.gold}" stroke-width="2"/>
+      <path d="M${x - 8},${BENCH - 160} L${x},${BENCH - 145} L${x + 8},${BENCH - 160}" fill="none" stroke="${p.gold}" stroke-width="2"/>`).join('');
 
-    // ── Right panel: 3 identical nails (bias) ────────────────────────────
-    const rightObjects =
-      drawNail(rx, CY[0], p.gold)
-    + drawNail(rx, CY[1], p.gold, 0.70)  // slightly paler, same shape
-    + drawNail(rx, CY[2], p.gold, 0.55); // paler still, the absurdity grows
+    // After: only the nail comes out right
+    const after = `
+      <rect x="${XS[0] - 22}" y="${BENCH - 12}" width="44" height="12" rx="2" fill="${p.gold}"/>
+      <g transform="translate(${XS[1]} ${BENCH - 58})">
+        <circle cx="0" cy="0" r="16" fill="${p.muted}"/>
+        <line x1="-11" y1="0" x2="11" y2="0" stroke="${p.bg}" stroke-width="4"/>
+        <path d="M0,16 L0,34 Q4,52 30,58" fill="none" stroke="${p.muted}" stroke-width="10"/>
+      </g>
+      <g transform="translate(${XS[2]} ${BENCH - 22}) scale(1.25 0.5)">${nut(p.muted)}</g>
+      <g transform="translate(${XS[3]} ${BENCH})">
+        <rect x="-18" y="-36" width="36" height="16" rx="3" fill="${p.muted}"/>
+        <rect x="-13" y="-20" width="26" height="10" rx="3" fill="${p.muted}"/>
+        <path d="M-20,-36 L-28,-60 L-14,-52 L-6,-76 M20,-36 L30,-58 L14,-50 L10,-70" fill="none" stroke="${p.muted}" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M-60,-6 L-48,-14 L-40,-4 M48,-8 L58,-16 L66,-6" fill="none" stroke="${p.muted}" stroke-width="3"/>
+      </g>`;
 
-    const rightLabels = `
-    <text x="${rx}" y="${CY[0] + 98}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.gold}">CLOU</text>
-    <text x="${rx}" y="${CY[1] + 98}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.70">CLOU</text>
-    <text x="${rx}" y="${CY[2] + 98}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.55">CLOU</text>`;
+    const names = ['CLOU',  'VIS',  'ÉCROU',  'AMPOULE'];
+    const fates = ['enfoncé',  'tordue',  'écrasé',  'brisée'];
+    const legend = XS.map((x, i) => {
+      const col = i === 0 ? p.gold : p.muted;
+      return label(x, 830, names[i], col, 22, 700) + label(x, 870, fates[i], col, 20, 400);
+    }).join('');
 
-    // ── Summary labels at bottom ──────────────────────────────────────────
-    const summary = `
-    <text x="${lx}" y="852" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1" fill="${p.muted}" opacity="0.45">3 problèmes distincts</text>
-    <text x="${rx}" y="852" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1" fill="${p.muted}" opacity="0.45">1 réponse × 3</text>`;
-
-    return sep + headers + leftObjects + leftLabels + rightObjects + rightLabels + summary;
+    return `
+      ${label(150, TOP + 8, 'AVANT', p.muted, 22, 700, 'start')}
+      ${label(150, BENCH - 30, 'APRÈS', p.muted, 22, 700, 'start')}
+      ${before}
+      <line x1="250" y1="${TOP + 70}" x2="1040" y2="${TOP + 70}" stroke="${p.muted}" stroke-width="1" opacity="0.4"/>
+      ${strikes}
+      ${place(170, TOP + 165, 0.6, hammer(p.gold), 90)}
+      <line x1="250" y1="${BENCH}" x2="1040" y2="${BENCH}" stroke="${p.muted}" stroke-width="3"/>
+      ${after}
+      ${legend}`;
   },
 };

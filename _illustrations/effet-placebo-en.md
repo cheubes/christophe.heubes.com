@@ -2,9 +2,9 @@
 layout: illustration
 title: "Placebo Effect"
 slug: effet-placebo
-category: "Psychology & Behaviour"
-tagline: "Belief heals as much as the remedy."
-description: "Two identical treatments produce different results depending on the patient's belief. The mind directly influences physiology, a mechanism that extends far beyond medicine."
+category: "Psychology & Behavior"
+tagline: "Believing you are being treated is sometimes enough to feel better."
+description: "Improvement in a health condition produced not by an active substance, but by belief in the treatment's effectiveness and the context of care."
 lang: en
 ref: illustration-effet-placebo
 permalink: /en/illustrations/effet-placebo/
@@ -13,27 +13,40 @@ flag: 🇬🇧
 
 ## Definition
 
-The **placebo effect** refers to the improvement of a health condition (or performance) produced not by an active substance, but by **belief** in the effectiveness of the treatment.
+The **placebo effect** refers to an improvement in a health condition produced not by an active substance, but by **belief** in the treatment's effectiveness and by the context of care: expectation, ritual, the relationship with the caregiver.
 
-The term comes from the Latin *placebo*, "I will please", and originally referred to remedies with no active substance given to satisfy the patient. Since the 1950s, it has been central to all randomized double-blind clinical trials.
+The term comes from the Latin *placebo*, "I will please". It first referred to remedies with no active substance, given to satisfy the patient. Since the 1950s, clinical trials have systematically compared treatments with a placebo, double-blind, to isolate the specific effect of the drug.
+
+The reverse also exists: the **nocebo effect**, where expecting side effects is enough to cause them.
+
+> Care is more than the molecule.
 
 ## Why it matters
 
-The placebo effect reveals that biological reality is partly constructed by our mental representations. It is not an illusion, it is real physiology:
+**Brain activity**: in imaging studies, a placebo reduces activity in the brain regions associated with pain (Wager et al., 2004).
 
-- Placebos trigger the release of measurable endorphins
-- They alter brain activity visible on MRI scans
-- Their effectiveness is proportional to the quality of the doctor-patient relationship
-- "Open-label" placebos (where the patient knows they're taking a placebo) still work
+**The care relationship**: in patients with irritable bowel syndrome, the same placebo brings more relief when given with attention and warmth (Kaptchuk et al., 2008).
 
-## Concrete examples
+**Open-label placebos**: even knowing they are taking a placebo, some patients see their symptoms improve (Kaptchuk et al., 2010).
 
-**Medicine**: in some trials, placebos achieve 30 to 40% effectiveness for chronic pain, insomnia, and even Parkinson's symptoms.
+## Examples
 
-**Sport**: athletes told they received a performance-enhancing substance (without receiving one) show measurable performance improvements.
+**The price of the remedy**: in a study by Rebecca Waber, Baba Shiv, Ziv Carmon and Dan Ariely (2008), participants received the same placebo, presented as a new painkiller, before mild electric shocks. Priced at $2.50 per pill, it relieved 85% of them. Discounted to $0.10, it relieved only 61%.
 
-**Management**: positive feedback from a respected manager objectively improves subsequent performance, even if the feedback concerned an unrelated task.
+**Endorphins**: in 1978, Jon Levine, Newton Gordon and Howard Fields studied patients who had just had a wisdom tooth removed. For them, a placebo relieved pain. The relief vanished when naloxone, which blocks the brain's natural opioids, was injected. The effect therefore works through endorphins, the painkillers the body makes itself.
 
-**Decaf coffee**: subjects told they're drinking caffeinated coffee show increased alertness even with decaf.
+**Parkinson's disease**: this disease stems from a lack of dopamine in the brain. In 2001, Raúl de la Fuente-Fernández and his colleagues gave patients a placebo presented as an anti-Parkinson drug. Imaging then showed a genuine release of dopamine. Here, expectation produces the very substance the treatment was supposed to supply.
 
-> What we believe is possible partly determines what is possible. Belief is a biological mechanism, not a metaphor.
+**Sport**: cyclists led to believe they had taken caffeine rode harder, all the more so when they thought they had taken a high dose (Beedie et al., 2006).
+
+## Limits
+
+**Un effet plus modeste qu'on ne le croyait**: in 1955, the anesthesiologist Henry Beecher reported that a third of patients responded to placebo. But those figures confused the placebo effect with the natural course of illness. A meta-analysis by Hróbjartsson and Gøtzsche (2001) finds it mostly on subjective symptoms, such as pain or nausea.
+
+## Countermeasures
+
+**Demand a control group**: an improvement after a treatment proves nothing until it has been compared with that of a group given a placebo.
+
+**Be wary of testimonials**: "it worked for me" does not separate the effect of the remedy from that of expectation.
+
+**Account for the natural course**: many conditions improve on their own. People often seek care at their worst moment: the improvement that follows would often have happened anyway.

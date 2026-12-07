@@ -3,8 +3,8 @@ layout: illustration
 title: "Clôture de Chesterton"
 slug: cloture-chesterton
 category: "Épistémologie"
-tagline: "Ne supprime pas ce que tu ne comprends pas encore."
-description: "Principe formulé par G. K. Chesterton en 1929 : avant de supprimer une règle ou une structure existante, il faut comprendre pourquoi elle a été mise en place."
+tagline: "Ne pas supprimer ce qu'on ne comprend pas encore."
+description: "Principe formulé par G. K. Chesterton en 1929 : avant de supprimer une règle ou une structure existante, il faut comprendre pourquoi elle a été mise en place."
 lang: fr
 ref: illustration-cloture-chesterton
 flag: 🇫🇷
@@ -13,34 +13,32 @@ permalink: /illustrations/cloture-chesterton/
 
 ## Définition
 
-La **clôture de Chesterton** est un principe de prudence intellectuelle formulé par G. K. Chesterton dans son essai *The Thing* (1929) :
+La **clôture de Chesterton** est un principe de prudence intellectuelle formulé par G. K. Chesterton dans son essai *The Thing* (1929), au chapitre "The Drift from Domesticity".
 
-> « Il y a dans notre temps une pensée superficielle qui se résume ainsi : "Je ne vois pas l'utilité de cette clôture, donc elle doit être supprimée." Le vrai libéral répond : "Si vous ne voyez pas son utilité, je ne vous laisserai pas la supprimer. Allez réfléchir. Puis, quand vous pouvez me dire pourquoi elle a été construite, je vous permettrai peut-être de la détruire." »
+La règle est simple : **ne jamais supprimer une chose avant de comprendre pourquoi elle existe**. Ce qui paraît inutile ou obsolète a peut-être une raison qu'on ne voit pas encore. Chesterton l'illustre par une parabole :
 
-La règle est simple : **ne supprime jamais une chose avant de comprendre pourquoi elle existe**. Ce que tu perçois comme inutile ou obsolète a peut-être une raison que tu ne vois pas encore.
+"En matière de réforme des choses, par opposition à leur déformation, il existe un principe clair et simple, un principe que l'on qualifiera sans doute de paradoxe. Il existe en pareil cas une certaine institution ou une certaine loi ; disons, pour simplifier, une clôture ou une barrière érigée en travers d'une route. Le réformateur de type plus moderne s'en approche gaiement et dit : 'Je n'en vois pas l'utilité ; débarrassons-nous-en.' À quoi le réformateur plus intelligent fera bien de répondre : 'Si vous n'en voyez pas l'utilité, je ne vous laisserai certainement pas la supprimer. Allez-vous-en et réfléchissez. Puis, quand vous pourrez revenir me dire que vous en voyez l'utilité, je vous permettrai peut-être de la détruire.'"
+
+> Avant de démonter une clôture, savoir pourquoi on l'a posée.
 
 ## Pourquoi c'est important
 
-Ce principe s'oppose à la réforme aveugle et à l'"optimisation" sans compréhension :
+**Une raison oubliée n'est pas une raison absente** : une règle, une procédure ou une institution survit souvent à la mémoire de ceux qui l'ont créée. Son utilité devient invisible justement quand elle fonctionne, puisque le problème qu'elle prévient ne se produit plus.
 
-**En ingénierie** : supprimer du code "mort" sans comprendre pourquoi il a été écrit peut éliminer une protection contre un cas edge rare mais critique. La règle de lint ignorée depuis 2 ans protégeait peut-être contre une vulnérabilité réelle.
+**Surtout dans les systèmes anciens** : la clôture de Chesterton s'applique particulièrement aux systèmes complexes, évolutifs ou hérités, où la mémoire organisationnelle est fragmentée et les raisons d'origine oubliées.
 
-**En management** : abolir une réunion hebdomadaire perçue comme inutile peut casser un canal de coordination informel qui ne sera visible qu'après sa disparition.
+## Exemples
 
-**En politique** : démanteler une régulation sans en comprendre l'origine historique peut réactiver exactement le problème qu'elle cherchait à contenir.
+**La rougeole** : la vaccination a rendu la maladie si rare qu'on ne voit plus ce qu'elle empêche. Certains finissent par juger le vaccin inutile. Quand la couverture vaccinale baisse, la maladie revient : la région Europe de l'OMS a recensé plus de 80 000 cas en 2018, trois fois plus qu'en 2017.
 
-**En architecture logicielle** : refactoriser "cette couche absurde d'abstraction" peut révéler, trop tard, qu'elle absorbait des problèmes de performance ou de concurrence non documentés.
+**Les moineaux de Mao** : en 1958, la Chine lance la campagne des "quatre nuisibles" contre les rats, les mouches, les moustiques et les moineaux, accusés de manger les grains. En deux ans, les moineaux disparaissent localement. Or ils mangeaient aussi des insectes, qui prolifèrent ensuite dans les cultures, et les moineaux sont retirés de la liste en 1960. Une étude d'économistes de l'université de Chicago (2025) conclut que la campagne a aggravé la Grande Famine, même si d'autres causes, comme les chiffres de production gonflés et les erreurs de répartition des récoltes, ont pesé lourd.
 
-La clôture de Chesterton s'applique particulièrement aux systèmes complexes, évolutifs, ou hérités, où la mémoire organisationnelle est fragmentée et les raisons originelles oubliées.
+## Contre-mesures
 
-## Exemples concrets
+**Documenter la raison d'être** : consigner pourquoi chaque règle ou décision importante a été prise, par exemple dans des Architecture Decision Records (ADR) en développement logiciel.
 
-**La règle métier incompréhensible** : toute entreprise mature a ses "règles imbéciles", délais absurdes, validations redondantes, formats étranges. Souvent, elles codifient une régulation légale, une fraude passée, ou un incident client grave. Les supprimer sans investigation peut coûter cher.
+**Garder la trace des incidents** : tenir un historique des incidents qui ont motivé chaque contrainte, pour que la raison survive au départ de ceux qui l'ont vécue.
 
-**Le test unitaire "bizarre"** : ce test qui vérifie quelque chose d'apparemment évident a probablement été écrit après un bug en production. Le supprimer parce qu'il "teste du code trivial" est dangereux.
+**Demander pourquoi avant de simplifier** : poser systématiquement la question "pourquoi ?" avant tout "on pourrait simplifier ça" et la répéter tant que la réponse reste superficielle, à la manière des 5 pourquoi de Toyota.
 
-**La réglementation bancaire** : les règles de séparation des activités, les réserves obligatoires, les limites d'exposition : chacune est née d'une crise financière. Les assouplir sans comprendre leur origine peut recréer exactement la même crise.
-
-**Contre-mesures** : documenter la raison d'être des règles et décisions importantes ("Architecture Decision Records" en dev), tenir un historique des incidents ayant motivé chaque contrainte, et systématiquement demander "pourquoi ?" avant tout "on pourrait simplifier ça".
-
-> La meilleure raison pour garder quelque chose, c'est de comprendre pourquoi on en a eu besoin.
+**Retirer de façon réversible** : quand la raison reste introuvable, désactiver d'abord et observer ce qui se passe avant de supprimer définitivement.

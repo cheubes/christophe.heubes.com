@@ -2,9 +2,9 @@
 layout: illustration
 title: "Parkinson's Law"
 slug: loi-parkinson
-category: "Management & Organisations"
+category: "Management & Organizations"
 tagline: "Work expands to fill the time available for its completion."
-description: "Formulated by C. Northcote Parkinson in 1955: regardless of its real complexity, a task always occupies the entirety of the time allocated to it."
+description: "Stated by historian C. Northcote Parkinson in a satirical 1955 essay: work expands to take up all the time it is given."
 lang: en
 ref: illustration-loi-parkinson
 flag: 🇬🇧
@@ -13,31 +13,34 @@ permalink: /en/illustrations/loi-parkinson/
 
 ## Definition
 
-**Parkinson's Law** was formulated by British civil servant and historian Cyril Northcote Parkinson in a satirical essay published in *The Economist* in November 1955:
+On November 19, 1955, British historian Cyril Northcote Parkinson, a specialist in naval history, published a satirical essay in *The Economist* that opened with this sentence: "Work expands so as to fill the time available for its completion." This is **Parkinson's law**.
 
-> "Work expands so as to fill the time available for its completion."
+The essay mainly targets bureaucracy. According to Parkinson, the number of officials grows regardless of the amount of work to be done, for two reasons: "an official wants to multiply subordinates, not rivals" and "officials make work for each other".
 
-This is not a simple observation about laziness, it is a systemic mechanism. Giving three weeks to a task that requires one leads to an unconscious multiplication of scoping meetings, validation loops, superfluous revisions, and value-free refinements. The task *genuinely becomes* three weeks' worth of work.
+> The time you give a task always ends up belonging to it.
 
 ## Why it matters
 
-Parkinson's Law explains why:
+**Pace adjusts to the deadline**: in an experiment by J. F. Bryan and Edwin Locke (1967), participants given more time than they needed worked more slowly: they adjusted their pace and goals to the time available. A field study by Gary Latham and Edwin Locke (1975) found the same effect: reducing the time allowed increased productivity.
 
-- Projects systematically overrun their initial deadline rather than finishing early
-- Meetings always last exactly the time blocked in the calendar invitation
-- Budgets are almost always fully consumed, regardless of their size
-- Large teams always find enough to keep every member occupied
+**A generous deadline is not a buffer**: the extra time planned to absorb surprises tends to be consumed by the work itself. [Hofstadter's law](/en/illustrations/loi-hofstadter/) describes the opposite tendency, underestimating the time needed. The two combine: we plan too short, and when we plan generously, the work stretches.
 
-It has a counter-intuitive implication: **a tight deadline often improves quality**. Constraint forces prioritisation, eliminates the accessory, and focuses attention on what truly matters. This is the foundation of Agile sprints, hackathons, and the concept of *timeboxing*.
+## Examples
 
-## Concrete examples
+**The British Admiralty**: this is Parkinson's own example. Between 1914 and 1928, the number of capital ships fell from 62 to 20, while the number of Admiralty officials rose from 2,000 to 3,569. Fewer ships, fewer sailors and yet more and more officials to administer them.
 
-**Professional report**: a report due in 48 hours will be more concise and often more impactful than one due in 3 weeks, whose drafting will drag until the last day, swollen with revisions and unnecessary appendices.
+**The postcard**: the essay opens with an elderly lady of leisure who spends a whole day writing and posting a card to her niece, something a busy person would do in a few minutes. Nothing forces her to finish sooner.
 
-**Meeting**: booked for 1 hour, it lasts 1 hour. Booked for 30 minutes, it lasts 30 minutes: and decisions are made just the same.
+## Limits
 
-**Budget**: a department that receives a €100k budget will always find a way to spend it entirely, even if €60k was the genuine requirement.
+**It is satire, not a measured law**: Parkinson wrote to make fun of bureaucracy, and his Admiralty figures serve his argument more than they prove it. The experiments that followed confirm the effect of deadlines on pace, not its generality.
 
-**Counter-measures**: set *artificially short deadlines*, practise strict *timeboxing*, and apply the "done is better than perfect" rule to force delivery before the work dilates.
+**Shortening the deadline has a cost**: a tight deadline makes people work faster, but it does not magically improve quality. Beyond a certain point, time pressure is paid for in stress, errors and shortcuts.
 
-> When you set a deadline, you're not choosing how long you'll work: you're choosing how much work you'll invent.
+## Countermeasures
+
+**Set short but realistic deadlines**: tight enough that the work does not stretch, loose enough that it does not force shortcuts.
+
+**Set intermediate milestones**: a long deadline split into dated steps leaves less room for expansion than a single distant one.
+
+**Define "done" from the start**: knowing in advance what a finished task looks like prevents it from dragging on in endless touch-ups.

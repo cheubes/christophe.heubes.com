@@ -2,9 +2,9 @@
 layout: illustration
 title: "Jevons Paradox"
 slug: paradoxe-jevons
-category: "Economics & Incentives"
-tagline: "Efficiency increases consumption."
-description: "When a resource becomes more efficient to use, its total consumption increases rather than decreases. A counterintuitive lesson on the limits of efficiency."
+category: "Economics & Society"
+tagline: "Using a resource more efficiently can end up increasing its consumption."
+description: "Observed by William Stanley Jevons in 1865: an efficiency gain can increase the total consumption of a resource, because it lowers its cost and multiplies its uses."
 lang: en
 ref: illustration-paradoxe-jevons
 permalink: /en/illustrations/paradoxe-jevons/
@@ -13,26 +13,32 @@ flag: 🇬🇧
 
 ## Definition
 
-In 1865, British economist William Stanley Jevons observed that improvements in the efficiency of steam engines, thanks to James Watt's work, did not reduce coal consumption in England. On the contrary, it caused it to explode.
+In 1865, the British economist William Stanley Jevons published *The Coal Question*, a book concerned with the exhaustion of British coal. Many were then counting on more economical engines to make the reserves last. Jevons argued the opposite: by making steam power cheaper, improvements in engines since James Watt's had multiplied its uses and driven coal consumption up. "It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption. The very contrary is the truth."
 
-The paradox bears his name ever since: **any improvement in the efficiency of a resource's use leads to an increase in total consumption of that resource**, because the effective cost drops, which stimulates demand.
+The **Jevons paradox** refers to this extreme case, where an efficiency gain increases the total consumption of the resource. It is not systematic. Most of the time, the lower cost boosts use without wiping out all the savings, which is called the **rebound effect**. The paradox only appears when this rebound exceeds 100%, that is, when demand responds strongly enough to the lower cost to take back more than the savings achieved.
+
+> A saving per unit only becomes a total saving if use grows more slowly than efficiency.
 
 ## Why it matters
 
-This paradox challenges a deeply held intuition: the idea that "doing more with less" is enough to reduce our impact. In reality, the rebound effect cancels out, and often exceeds, efficiency gains.
+**An intuition proven wrong**: energy efficiency policies assume that a saving per unit translates into a total saving. They overlook that use grows when its cost falls, which shrinks the expected saving or even wipes it out.
 
-We find it everywhere:
+**It all depends on demand**: when a need is already met, making it cheaper barely makes it grow and the saving holds. When the lower cost opens up new uses, as steam did in the 19th century, consumption can take off.
 
-- **Transportation**: more fuel-efficient cars encouraged more trips and larger vehicles.
-- **Digital**: more efficient data centers enabled an explosion in the volume of data processed.
-- **Agriculture**: better yields led to more land being cultivated.
+## Examples
 
-## Concrete examples
+**British coal**: this is the case Jevons studied. Over the 19th century, steam engines used less and less coal for the same work, and steam spread to mines, factories, railways and shipping. The country's coal consumption kept growing.
 
-**LED bulbs**: an LED consumes 10× less than an incandescent. Result? We light more rooms, for longer, with more complex installations. Lighting electricity consumption has increased in several countries after mass adoption of LEDs.
+**Lighting in the United Kingdom**: in 2006, economists Roger Fouquet and Peter Pearson traced the history of the price and consumption of light in the United Kingdom. Between 1800 and 2000, as lighting improved, the price of light fell to less than 0.3% of its starting level and per capita light consumption rose about 6,500-fold. Efficiency gains were not used to light as much for less, but to light far more.
 
-**Streaming**: video compression continuously improves. Result? Higher resolutions, longer viewing sessions, more connected devices.
+## Limits
 
-**Individual productivity**: productivity tools let us work faster, so we accept more tasks. Time saved is immediately reabsorbed.
+**The rebound is usually partial**: for cars, Steve Sorrell's review for the UK Energy Research Centre (2007) puts the direct rebound effect between 10% and 30%. A more fuel-efficient car gets driven a little more, but most of the saving remains. Backfire beyond 100% is still debated and is mostly plausible for very general technologies such as steam.
 
-> Efficiency is a necessary but not sufficient condition. Without a constraint on volume, it amplifies consumption.
+**A counterexample**: in 2020, Eric Masanet and his colleagues showed in *Science* that efficiency gains in data centers kept their energy use roughly flat through the 2010s, despite strong growth in demand.
+
+## Countermeasures
+
+**Measure total consumption**: judge an efficiency gain by its effect on overall consumption of the resource, not on consumption per unit.
+
+**Pair efficiency with a cap or a price**: a quota or a tax on the resource keeps the savings from being reinvested in extra consumption.

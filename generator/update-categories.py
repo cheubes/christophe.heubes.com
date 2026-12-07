@@ -3,9 +3,9 @@
 Updates the categories in the JS (concepts) and MD (_illustrations) files.
 New categories (6 in total):
   FR: Biais & Heuristiques / Psychologie & Comportement / Épistémologie /
-       Économie & Incitations / Management & Organisations / Ingénierie & Technologie
+       Économie & Société / Management & Organisations / Ingénierie & Technologie
   EN: Biases & Heuristics / Psychology & Behaviour / Epistemology /
-       Economics & Incentives / Management & Organisations / Engineering & Technology
+       Economics & Society / Management & Organisations / Engineering & Technology
 """
 import os, re
 
@@ -26,8 +26,8 @@ MAPPING = [
     ('effet-halo',            'Biais & Heuristiques', 'Biases & Heuristics'),
     ('marteau-maslow',        'Biais & Heuristiques', 'Biases & Heuristics'),
     # ── PSYCHOLOGY & BEHAVIOUR ────────────────────────────────────────────
-    ('effet-dunning-kruger',  'Psychologie & Comportement', 'Psychology & Behaviour'),
-    ('effet-projecteur',      'Psychologie & Comportement', 'Psychology & Behaviour'),
+    ('effet-dunning-kruger',  'Biais & Heuristiques', 'Biases & Heuristics'),
+    ('effet-projecteur',      'Biais & Heuristiques', 'Biases & Heuristics'),
     ('effet-placebo',         'Psychologie & Comportement', 'Psychology & Behaviour'),
     ('effet-pygmalion',       'Psychologie & Comportement', 'Psychology & Behaviour'),
     ('effet-ringelmann',      'Psychologie & Comportement', 'Psychology & Behaviour'),
@@ -42,21 +42,19 @@ MAPPING = [
     ('principe-hanlon',       'Épistémologie', 'Epistemology'),
     ('rasoir-ockham',         'Épistémologie', 'Epistemology'),
     # ── ECONOMICS & INCENTIVES ─────────────────────────────────────────────
-    ('effet-cobra',           'Économie & Incitations', 'Economics & Incentives'),
-    ('fenetre-overton',       'Économie & Incitations', 'Economics & Incentives'),
-    ('loi-goodhart',          'Économie & Incitations', 'Economics & Incentives'),
-    ('loi-kerr',              'Économie & Incitations', 'Economics & Incentives'),
-    ('loi-pareto',            'Économie & Incitations', 'Economics & Incentives'),
-    ('paradoxe-jevons',       'Économie & Incitations', 'Economics & Incentives'),
+    ('effet-cobra',           'Économie & Société', 'Economics & Society'),
+    ('fenetre-overton',       'Économie & Société', 'Economics & Society'),
+    ('loi-goodhart',          'Économie & Société', 'Economics & Society'),
+    ('loi-kerr',              'Économie & Société', 'Economics & Society'),
+    ('loi-pareto',            'Économie & Société', 'Economics & Society'),
+    ('paradoxe-jevons',       'Économie & Société', 'Economics & Society'),
     # ── MANAGEMENT & ORGANISATIONS ─────────────────────────────────────────
     ('loi-carlson',           'Management & Organisations', 'Management & Organisations'),
     ('loi-hofstadter',        'Management & Organisations', 'Management & Organisations'),
     ('loi-parkinson',         'Management & Organisations', 'Management & Organisations'),
-    ('lotus-culture-apprenante', 'Management & Organisations', 'Management & Organisations'),
     ('nombre-dunbar',         'Management & Organisations', 'Management & Organisations'),
     ('paradoxe-abilene',      'Management & Organisations', 'Management & Organisations'),
     ('principe-peter',        'Management & Organisations', 'Management & Organisations'),
-    ('principe-shirky',       'Management & Organisations', 'Management & Organisations'),
     # ── ENGINEERING & TECHNOLOGY ───────────────────────────────────────────
     ('loi-brooks',            'Ingénierie & Technologie', 'Engineering & Technology'),
     ('loi-conway',            'Ingénierie & Technologie', 'Engineering & Technology'),
@@ -64,7 +62,6 @@ MAPPING = [
     ('loi-hyrum',             'Ingénierie & Technologie', 'Engineering & Technology'),
     ('loi-metcalfe',          'Ingénierie & Technologie', 'Engineering & Technology'),
     ('loi-tesler',            'Ingénierie & Technologie', 'Engineering & Technology'),
-    ('principe-postel',       'Ingénierie & Technologie', 'Engineering & Technology'),
 ]
 
 CAT_RE = re.compile(r"(category:\s*)['\"]([^'\"]+)['\"]")

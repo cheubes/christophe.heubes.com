@@ -15,23 +15,57 @@
           <h2>{% if page.lang == 'en' %}Thought Figures{% else %}Figures de pensée{% endif %}</h2>
           <p class="ill-intro">{% if page.lang == 'en' %}Minimalist illustrations of intellectual concepts, cognitive laws and biases.{% else %}Illustrations minimalistes de concepts intellectuels, lois cognitives et biais.{% endif %}</p>
 
-          <!-- Category filters -->
           {% assign illustrations_lang = site.illustrations | where: "lang", page.lang %}
+
+          {% comment %}
+            Sort keys are built on accent-free slugs, because Liquid sorts by bytes and would put "Économie" after "Z".
+            The tiles are sorted on a name key that drops the generic head of the title ("Loi de", "Effet", "The"...),
+            like an index: "Loi de Brooks" sorts under B. Prefixes are listed longest first.
+          {% endcomment %}
+          {% if page.lang == 'en' %}
+            {% assign name_prefixes = "the-" | split: "," %}
+          {% else %}
+            {% assign name_prefixes = "loi-de-,loi-d-,effet-de-,effet-du-,effet-,biais-de-,biais-du-,principe-de-,paradoxe-de-,paradoxe-d-,rasoir-d-,nombre-de-,marteau-de-,cloture-de-,fenetre-d-,la-,le-,l-" | split: "," %}
+          {% endif %}
+
+          {% assign category_keys = "" %}
+          {% assign card_keys = "" %}
+          {% for ill in illustrations_lang %}
+            {% assign category_key = ill.category | slugify: 'latin' %}
+            {% unless category_keys contains category_key %}
+              {% assign category_keys = category_keys | append: category_key | append: '::' | append: ill.category | append: '||' %}
+            {% endunless %}
+            {% assign name_key = ill.title | slugify: 'latin' %}
+            {% for prefix in name_prefixes %}
+              {% assign head = name_key | slice: 0, prefix.size %}
+              {% if head == prefix %}
+                {% assign name_key = name_key | remove_first: prefix %}
+                {% break %}
+              {% endif %}
+            {% endfor %}
+            {% assign card_keys = card_keys | append: name_key | append: '::' | append: ill.url | append: '||' %}
+          {% endfor %}
+          {% assign sorted_categories = category_keys | split: '||' | sort %}
+          {% assign sorted_cards = card_keys | split: '||' | sort %}
+
+          <!-- Category filters -->
           <div class="ill-filters" role="group" aria-label="{% if page.lang == 'en' %}Filter by category{% else %}Filtrer par catégorie{% endif %}">
             <button class="ill-filter-btn active" data-filter="all">{% if page.lang == 'en' %}All{% else %}Tous{% endif %}</button>
-            {% assign categories = illustrations_lang | map: 'category' | uniq | sort %}
-            {% for cat in categories %}
+            {% for entry in sorted_categories %}
+            {% assign cat = entry | split: '::' | last %}
             <button class="ill-filter-btn" data-filter="{{ cat | slugify: 'latin' }}">{{ cat }}</button>
             {% endfor %}
           </div>
 
-          <!-- Grid -->
+          <!-- Grid, by name -->
           <div class="illustrations-grid">
-            {% for ill in illustrations_lang %}
+            {% for entry in sorted_cards %}
+            {% assign parts = entry | split: '::' %}
+            {% assign ill = illustrations_lang | where: "url", parts[1] | first %}
             <a href="{{ ill.url }}"
                class="illustration-card"
                data-category="{{ ill.category | slugify: 'latin' }}"
-               aria-label="{{ ill.title }} : {{ ill.tagline }}">
+               aria-label="{{ ill.title | escape }} : {{ ill.tagline | escape }}">
               <div class="ill-card-img-wrap">
                 <img src="/assets/illustrations/{{ ill.slug }}{% if ill.lang == 'en' %}-en{% endif %}.svg"
                      alt="{{ ill.title }}"
@@ -70,6 +104,7 @@
       });
     });
   });
+
 </script>
 
 </body>

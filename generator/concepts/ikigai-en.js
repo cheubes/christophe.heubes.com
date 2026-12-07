@@ -1,106 +1,32 @@
 module.exports = {
   id:          'ikigai-en',
   title:       'Ikigai',
-  category:    'Epistemology',
-  tagline:     'Your reason for being at the intersection of four dimensions.',
-  description: "Ikigai (生き甲斐) is a Japanese concept for what gives life deep meaning. It emerges at the confluence of what you love, what you excel at, what the world needs, and what you can be paid for.",
+  category:    'Psychology & Behavior',
+  tagline:     "What makes life worth living.",
+  description: "A Japanese word for what makes life worth living: a loved one, a passion, a job or a simple daily pleasure. The four-circle diagram often associated with it is a Western invention.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    // ── Circle centres ────────────────────────────────────────────────────
-    //   Arrangement center : (600, 540)
-    //   dx/dy chosen so center point lies inside all 4 circles (dist ≈ 176 < r=185)
-    const dx = 122, dy = 127, r = 185;
-    const TL = { x: 600 - dx, y: 540 - dy };  // (478, 413) — What you love
-    const TR = { x: 600 + dx, y: 540 - dy };  // (722, 413) — What you're good at
-    const BL = { x: 600 - dx, y: 540 + dy };  // (478, 667) — What the world needs
-    const BR = { x: 600 + dx, y: 540 + dy };  // (722, 667) — What you can be paid for
+    const reasons = ['morning coffee', 'a grandchild', 'the garden', 'a friend', 'work well done', 'music', 'a walk'];
+    const cx = 600, cy = 600, radius = 250;
 
-    // ── Circles ───────────────────────────────────────────────────────────
-    const circles = [TL, TR, BL, BR].map(c => `
-    <circle cx="${c.x}" cy="${c.y}" r="${r}"
-            fill="${p.gold}" fill-opacity="0.055"
-            stroke="${p.gold}" stroke-width="1.5" stroke-opacity="0.48"/>`).join('');
+    let s = '';
+    reasons.forEach((text, i) => {
+      const angle = -Math.PI / 2 + i * 2 * Math.PI / reasons.length;
+      const cos = Math.cos(angle), sin = Math.sin(angle);
+      const x = cx + cos * radius, y = cy + sin * radius;
+      const anchor = Math.abs(cos) < 0.3 ? 'middle' : (cos > 0 ? 'start' : 'end');
+      const labelX = x + (anchor === 'start' ? 28 : anchor === 'end' ? -28 : 0);
+      const labelY = y + (anchor === 'middle' ? (sin < 0 ? -28 : 42) : 6);
+      s += `
+    <line x1="${(cx + cos * 80).toFixed(1)}" y1="${(cy + sin * 80).toFixed(1)}" x2="${(x - cos * 22).toFixed(1)}" y2="${(y - sin * 22).toFixed(1)}" stroke="${p.gold}" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
+    <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="${p.gold}"/>
+    <text x="${labelX.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="${anchor}" font-family="${font}" font-size="20" letter-spacing="2" fill="${p.text}">${text}</text>`;
+    });
 
-    // ── Small centre circle (highlights the IKIGAI zone) ──────────────────
-    const centerCircle = `
-    <circle cx="600" cy="540" r="56"
-            fill="${p.gold}" fill-opacity="0.13"
-            stroke="${p.gold}" stroke-width="1" stroke-opacity="0.38"/>`;
-
-    // ── Outer labels (exclusive region of each circle) ────────────────────
-    const outerLabels = `
-    <!-- TL: What you love — top-left quadrant → centre ≈ (408, 298) -->
-    <text x="408" y="285" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.8" fill="${p.muted}">WHAT YOU</text>
-    <text x="408" y="306" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.text}">LOVE</text>
-
-    <!-- TR: What you're good at — top-right quadrant → centre ≈ (792, 298) -->
-    <text x="792" y="280" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.8" fill="${p.muted}">WHAT YOU'RE</text>
-    <text x="792" y="301" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.text}">GOOD AT</text>
-
-    <!-- BL: What the world needs — bottom-left quadrant → centre ≈ (408, 778) -->
-    <text x="408" y="768" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.8" fill="${p.muted}">WHAT THE WORLD</text>
-    <text x="408" y="789" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.text}">NEEDS</text>
-
-    <!-- BR: What you can be paid for — bottom-right quadrant → centre ≈ (792, 762) -->
-    <text x="792" y="752" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.8" fill="${p.muted}">WHAT YOU CAN</text>
-    <text x="792" y="773" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.text}">BE PAID</text>
-    <text x="792" y="793" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="1.5" fill="${p.text}">FOR</text>`;
-
-    // ── Intersection labels ───────────────────────────────────────────────
-    //   Passion    = TL ∩ TR  → midpoint (600, 413)
-    //   Mission    = TL ∩ BL  → midpoint (478, 540)
-    //   Profession = TR ∩ BR  → midpoint (722, 540)
-    //   Vocation   = BL ∩ BR  → midpoint (600, 667)
-    const interLabels = `
-    <!-- PASSION (top, TL∩TR) -->
-    <text x="600" y="408" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="17"
-          letter-spacing="1.5" fill="${p.goldLight}">PASSION</text>
-
-    <!-- MISSION (left, TL∩BL) -->
-    <text x="462" y="546" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="17"
-          letter-spacing="1.5" fill="${p.goldLight}">MISSION</text>
-
-    <!-- PROFESSION (right, TR∩BR) -->
-    <text x="738" y="546" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="17"
-          letter-spacing="1.5" fill="${p.goldLight}">PROFESSION</text>
-
-    <!-- VOCATION (bottom, BL∩BR) -->
-    <text x="600" y="672" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="17"
-          letter-spacing="1.5" fill="${p.goldLight}">VOCATION</text>`;
-
-    // ── IKIGAI at centre ──────────────────────────────────────────────────
-    const center = `
-    <text x="600" y="533" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="30"
-          letter-spacing="4" fill="${p.gold}">IKIGAI</text>
-    <text x="600" y="555" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          fill="${p.muted}" opacity="0.70">生き甲斐</text>`;
-
-    return circles + centerCircle + outerLabels + interLabels + center;
+    return `${s}
+    <circle cx="${cx}" cy="${cy - 30}" r="26" fill="${p.text}" opacity="0.9"/>
+    <rect x="${cx - 23}" y="${cy + 4}" width="46" height="82" rx="9" fill="${p.text}" opacity="0.9"/>`;
   },
 };

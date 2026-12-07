@@ -5,70 +5,38 @@ module.exports = {
   title:       "Brooks's Law",
   category:    'Engineering & Technology',
   tagline:     "Adding developers to a late project makes it later.",
-  description: "Law by Fred Brooks (The Mythical Man-Month, 1975): adding human resources to a late software project delays it further, because of the exponential cost of communication.",
+  description: "Law stated by Fred Brooks in The Mythical Man-Month (1975): adding people to a late software project makes it later, because newcomers must be trained and coordination grows faster than headcount.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const panels = [
-      { n: 3,  cx: 240, cy: 470, r: 75,  col: p.muted, opEdge: 0.28, opNode: 0.55 },
-      { n: 5,  cx: 600, cy: 470, r: 88,  col: p.muted, opEdge: 0.22, opNode: 0.50 },
-      { n: 8,  cx: 960, cy: 470, r: 100, col: p.gold,  opEdge: 0.18, opNode: 0.65 },
-    ];
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    let svgOut = '';
-
-    for (const panel of panels) {
-      const { n, cx, cy, r, col, opEdge, opNode } = panel;
-      const links = n * (n - 1) / 2;
-
+    const graph = (cx, cy, r, n, color, edgeOpacity) => {
+      const rotation = n === 4 ? Math.PI / 4 : 0;
       const nodes = [];
       for (let i = 0; i < n; i++) {
-        const angle = 2 * Math.PI * i / n - Math.PI / 2;
-        nodes.push({
-          x: Math.round(cx + r * Math.cos(angle)),
-          y: Math.round(cy + r * Math.sin(angle)),
-        });
+        const angle = 2 * Math.PI * i / n - Math.PI / 2 + rotation;
+        nodes.push([cx + r * Math.cos(angle), cy + r * Math.sin(angle)]);
       }
-
+      let out = '';
       for (let i = 0; i < n; i++) {
         for (let j = i + 1; j < n; j++) {
-          svgOut += `<line x1="${nodes[i].x}" y1="${nodes[i].y}" x2="${nodes[j].x}" y2="${nodes[j].y}"
-            stroke="${col}" stroke-width="1.5" opacity="${opEdge}"/>`;
+          out += `<line x1="${nodes[i][0].toFixed(1)}" y1="${nodes[i][1].toFixed(1)}" x2="${nodes[j][0].toFixed(1)}" y2="${nodes[j][1].toFixed(1)}" stroke="${color}" stroke-width="2" opacity="${edgeOpacity}"/>`;
         }
       }
+      for (const [x, y] of nodes) out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="16" fill="${color}"/>`;
+      return out;
+    };
 
-      const nr = panel.n === 8 ? 11 : 13;
-      for (const nd of nodes) {
-        svgOut += `<circle cx="${nd.x}" cy="${nd.y}" r="${nr}"
-          fill="${col}" fill-opacity="${panel.n === 8 ? '0.55' : '0.20'}"
-          stroke="${col}" stroke-width="1.5" opacity="${opNode}"/>`;
-      }
-
-      const isHeavy = n === 8;
-      svgOut += `
-      <text x="${cx}" y="${cy + r + 36}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="${isHeavy ? '22' : '20'}"
-            fill="${col}" opacity="${isHeavy ? '0.75' : '0.52'}">${n} devs</text>
-      <text x="${cx}" y="${cy + r + 62}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="${isHeavy ? '700' : '400'}" font-size="17"
-            fill="${col}" opacity="${isHeavy ? '0.60' : '0.35'}">${links} channels</text>`;
-    }
-
-    const formula = `
-    <text x="600" y="220" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="14"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.38">n × (n − 1) / 2 communication channels</text>`;
-
-    const expl = `
-    <line x1="330" y1="830" x2="860" y2="830"
-          stroke="${p.gold}" stroke-width="1.5" opacity="0.30" stroke-dasharray="5 3"/>
-    <polygon points="860,824 860,836 874,830"
-             fill="${p.gold}" opacity="0.30"/>
-    <text x="600" y="860" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.gold}" opacity="0.42">growing complexity</text>`;
-
-    return formula + svgOut + expl;
+    return `
+    ${graph(320, 560, 130, 4, p.muted, 0.7)}
+    ${graph(860, 560, 200, 8, p.gold, 0.55)}
+    ${label(320, 830, '4 PEOPLE', p.muted, 22, 500)}
+    ${label(320, 860, '6 links', p.text, 20, 400)}
+    ${label(860, 830, '8 PEOPLE', p.gold, 22, 500)}
+    ${label(860, 860, '28 links', p.text, 20, 400)}
+    ${label(600, 960, 'twice the people, nearly five times the links', p.muted, 20, 400)}`;
   },
 };

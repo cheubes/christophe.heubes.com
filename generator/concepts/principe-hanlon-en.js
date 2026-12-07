@@ -4,69 +4,63 @@ module.exports = {
   id:          'principe-hanlon-en',
   title:       "Hanlon's Razor",
   category:    'Epistemology',
-  tagline:     "Never attribute to malice what can be explained by incompetence.",
-  description: "Hanlon's razor: faced with negative behaviour, the explanation through error or incompetence is statistically more probable than intentional malice.",
+  tagline:     "Never attribute to malice that which is adequately explained by stupidity.",
+  description: "Aphorism published in 1980: faced with a wrong, look for an ordinary explanation (error, ignorance, negligence) before assuming an intent to harm.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const barX0 = 380, barMaxW = 620, barH = 58, rx = 8;
-    const rows = [
-      { y: 310, label: 'ERROR / CHANCE',  w: 1.00, col: p.gold,  opFill: 0.65, opStroke: 0.75 },
-      { y: 460, label: 'NEGLIGENCE',       w: 0.52, col: p.muted, opFill: 0.35, opStroke: 0.45 },
-      { y: 610, label: 'MALICE',           w: 0.20, col: p.muted, opFill: 0.18, opStroke: 0.28 },
-    ];
+    const label = (x, y, t, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="1.5" fill="${color}">${t}</text>`;
 
-    let tracks = '';
-    for (const row of rows) {
-      tracks += `
-      <rect x="${barX0}" y="${row.y}" width="${barMaxW}" height="${barH}" rx="${rx}"
-            fill="${p.muted}" fill-opacity="0.05" stroke="${p.muted}" stroke-width="1" opacity="0.18"/>`;
-    }
+    // Cubic Bezier sampled into a polyline between t0 and t1
+    const cubic = (P, t) => {
+      const u = 1 - t;
+      return [0, 1].map(k => u * u * u * P[0][k] + 3 * u * u * t * P[1][k] + 3 * u * t * t * P[2][k] + t * t * t * P[3][k]);
+    };
+    const poly = (P, t0, t1) => {
+      const pts = [];
+      for (let i = 0; i <= 40; i++) {
+        const [x, y] = cubic(P, t0 + (t1 - t0) * i / 40);
+        pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+      }
+      return pts.join(' ');
+    };
 
-    let bars = '';
-    for (const row of rows) {
-      const fw = Math.round(row.w * barMaxW);
-      bars += `
-      <rect x="${barX0}" y="${row.y}" width="${fw}" height="${barH}" rx="${rx}"
-            fill="${row.col}" fill-opacity="${row.opFill}" stroke="${row.col}" stroke-width="1.5" opacity="${row.opStroke}"/>`;
-    }
+    const ROOT = [600, 400];
+    const LEAF_Y = 760;
+    const XS = [240, 480, 720, 960];
+    const NAMES = ['ERROR', 'IGNORANCE', 'OVERLOAD', 'MALICE'];
 
-    let labels = '';
-    for (const row of rows) {
-      const isGold = row.col === p.gold;
-      labels += `
-      <text x="${barX0 - 18}" y="${row.y + barH / 2 + 6}" text-anchor="end"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-            letter-spacing="1" fill="${row.col}" opacity="${isGold ? '0.80' : '0.45'}">${row.label}</text>`;
-    }
+    let branches = '';
+    XS.forEach((x, i) => {
+      const P = [ROOT, [ROOT[0], (ROOT[1] + LEAF_Y) / 2], [x, (ROOT[1] + LEAF_Y) / 2 - 40], [x, LEAF_Y - 40]];
+      if (i < 3) {
+        branches += `
+          <polyline points="${poly(P, 0, 1)}" fill="none" stroke="${p.gold}" stroke-width="3"/>
+          <circle cx="${x}" cy="${LEAF_Y}" r="34" fill="none" stroke="${p.gold}" stroke-width="3"/>
+          ${label(x, LEAF_Y + 80, NAMES[i], p.gold, 22, 700)}`;
+        return;
+      }
 
-    const pcts = ['PROBABLE', '×0.5', '×0.2'];
-    let pctLabels = '';
-    for (let i = 0; i < rows.length; i++) {
-      const row = rows[i];
-      const fw = Math.round(row.w * barMaxW);
-      const isGold = row.col === p.gold;
-      pctLabels += `
-      <text x="${barX0 + fw + 12}" y="${row.y + barH / 2 + 6}" text-anchor="start"
-            font-family="Ubuntu, sans-serif" font-weight="${isGold ? '700' : '400'}" font-size="14"
-            fill="${row.col}" opacity="${isGold ? '0.70' : '0.38'}">${pcts[i]}</text>`;
-    }
+      // Malice: the branch is broken off, like a cut in a technical drawing
+      branches += `
+        <polyline points="${poly(P, 0, 0.54)}" fill="none" stroke="${p.muted}" stroke-width="3"/>
+        <polyline points="${poly(P, 0.64, 1)}" fill="none" stroke="${p.muted}" stroke-width="3" stroke-dasharray="8 8" opacity="0.6"/>
+        <circle cx="${x}" cy="${LEAF_Y}" r="34" fill="none" stroke="${p.muted}" stroke-width="3" stroke-dasharray="8 8" opacity="0.6"/>
+        ${label(x, LEAF_Y + 80, NAMES[i], p.muted, 22, 700)}
+        ${label(x, LEAF_Y + 104, 'UNLESS PROVEN', p.muted, 22, 500)}`;
+      [0.555, 0.625].forEach(t => {
+        const [a, b] = cubic(P, t - 0.01), [c, d] = cubic(P, t + 0.01), [mx, my] = cubic(P, t);
+        const angle = Math.atan2(d - b, c - a) + Math.PI / 2 + 0.35;
+        const dx = 30 * Math.cos(angle), dy = 30 * Math.sin(angle);
+        branches += `<line x1="${(mx - dx).toFixed(1)}" y1="${(my - dy).toFixed(1)}" x2="${(mx + dx).toFixed(1)}" y2="${(my + dy).toFixed(1)}" stroke="${p.gold}" stroke-width="5" stroke-linecap="round"/>`;
+      });
+    });
 
-    const question = `
-    <text x="600" y="222" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="15"
-          letter-spacing="2" fill="${p.muted}" opacity="0.38">WHY DID SOMETHING GO WRONG?</text>`;
-
-    const axis = `
-    <line x1="${barX0}" y1="270" x2="${barX0}" y2="${610 + barH + 20}"
-          stroke="${p.muted}" stroke-width="1" opacity="0.15"/>`;
-
-    const caption = `
-    <text x="600" y="765" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.32">Start with the most probable.</text>`;
-
-    return question + axis + tracks + bars + labels + pctLabels + caption;
+    return `
+      <rect x="${ROOT[0] - 230}" y="${ROOT[1] - 80}" width="460" height="80" rx="40" fill="none" stroke="${p.text}" stroke-width="3"/>
+      ${label(ROOT[0], ROOT[1] - 32, 'SOMETHING WENT WRONG', p.text, 22, 700)}
+      ${branches}`;
   },
 };

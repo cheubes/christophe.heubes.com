@@ -3,8 +3,8 @@ layout: illustration
 title: "Effet Pygmalion"
 slug: effet-pygmalion
 category: "Psychologie & Comportement"
-tagline: "L'attente crée la réalité."
-description: "Les attentes élevées d'un tiers influencent positivement la performance de l'individu. Une prophétie auto-réalisatrice qui s'active par le comportement, dans les deux sens."
+tagline: "Ce qu'on attend des autres influence ce qu'ils accomplissent."
+description: "Les attentes que l'on porte sur quelqu'un modifient notre comportement envers lui, qui à son tour modifie sa performance : une prophétie autoréalisatrice."
 lang: fr
 ref: illustration-effet-pygmalion
 flag: 🇫🇷
@@ -13,31 +13,36 @@ permalink: /illustrations/effet-pygmalion/
 
 ## Définition
 
-L'**effet Pygmalion**, aussi appelé *self-fulfilling prophecy* ou effet Rosenthal, désigne le phénomène par lequel les **attentes d'une personne envers une autre influencent réellement la performance** de cette dernière.
+L'**effet Pygmalion** désigne le phénomène par lequel les attentes d'une personne envers une autre finissent par influencer la performance de cette dernière. C'est un cas particulier de prophétie autoréalisatrice, notion formulée par le sociologue Robert Merton en 1948 : une croyance, même fausse, provoque les comportements qui la rendent vraie.
 
-Il a été formalisé en 1968 par le psychologue Robert Rosenthal et la directrice d'école Lenore Jacobson dans une expérience devenue célèbre : *Pygmalion in the Classroom*.
+Le nom vient du sculpteur Pygmalion des *Métamorphoses* d'Ovide, qui tombe amoureux de la statue qu'il a façonnée et que Vénus finit par animer. George Bernard Shaw en a tiré une pièce, *Pygmalion* (1913), où un professeur de phonétique transforme une marchande de fleurs en dame de la haute société.
 
-La boucle est simple : Attente ↑ → Comportement différent → Résultat ↑ → Attente renforcée.
+Le phénomène a été popularisé en 1968 par le psychologue Robert Rosenthal et Lenore Jacobson, directrice d'une école primaire californienne, dans *Pygmalion in the Classroom*. L'attente ne transforme pas l'autre directement : elle change la façon dont on le traite. C'est ce traitement qui change ses résultats.
+
+> On finit souvent par obtenir des autres ce qu'on en attend.
 
 ## Pourquoi c'est important
 
-L'effet Pygmalion n'est pas une croyance ésotérique, c'est un mécanisme comportemental documenté. Les attentes se transmettent par des signaux souvent inconscients :
+**Les quatre canaux** : Rosenthal (1973) identifie quatre façons dont les attentes se transmettent. Avec ceux dont on attend beaucoup, on crée un climat plus chaleureux, on donne des retours plus nombreux et plus précis, on confie des contenus plus exigeants et on laisse plus d'occasions de répondre.
 
-- Ton de voix, regard, posture
-- Qualité et fréquence du feedback
-- Niveau de défi des tâches confiées
-- Réaction face aux erreurs
+**L'effet Golem** : le mécanisme fonctionne aussi dans l'autre sens. Des attentes basses dégradent la performance de ceux qui en font l'objet (Babad, Inbar et Rosenthal, 1982).
 
-Il fonctionne dans les deux sens : des attentes basses (*effet Golem*) dégradent la performance de la même façon que des attentes élevées la stimulent.
+## Exemples
 
-## Exemples concrets
+**La classe** : en 1968, Rosenthal et Jacobson font passer aux élèves d'une école un test présenté comme capable de repérer ceux qui vont connaître un "éveil" intellectuel. Les enseignants reçoivent ensuite le nom d'environ 20 % des élèves, en réalité tirés au hasard. Huit mois plus tard, ces élèves ont davantage progressé que les autres, surtout dans les deux premières années d'école.
 
-**L'expérience fondatrice** : Rosenthal et Jacobson disent à des enseignants que certains élèves sont « sur le point d'exploser intellectuellement » (choisis au hasard). Un an plus tard, ces élèves ont effectivement progressé davantage, par le simple fait que les enseignants les traitaient différemment.
+**Les rats "brillants"** : dans une expérience de Robert Rosenthal et Kermit Fode (1963), des étudiants reçoivent des rats présentés comme issus d'une lignée douée pour les labyrinthes, ou au contraire peu douée. Les rats sont en réalité répartis au hasard, mais ceux réputés brillants apprennent plus vite, probablement parce que les étudiants s'en occupent différemment.
 
-**Management** : un manager qui croit en son équipe délègue des défis plus ambitieux, donne du feedback plus riche, offre plus d'autonomie. L'équipe répond à ces signaux : et confirme ses attentes.
+**L'armée** : dans une étude de Dov Eden et Abraham Shani (1982) menée dans l'armée israélienne, des instructeurs apprennent que certaines recrues ont un fort potentiel de commandement. Ces recrues, choisies au hasard, obtiennent ensuite de meilleurs résultats aux examens et une attitude plus favorable envers la formation.
 
-**Recrutement** : un recruteur convaincu qu'un candidat est fort lui posera des questions plus ouvertes, lui laissera plus de temps, interprétera ses hésitations comme de la réflexion. Le candidat performera mieux.
+## Limites
 
-**Parentalité** : les enfants dont les parents ont des attentes élevées (et exprimées positivement) développent une image de soi plus robuste et des performances scolaires supérieures.
+**Un effet réel, mais modeste** : l'étude de 1968 a été vivement critiquée pour sa méthode. Les réplications ont donné des résultats inégaux. La méta-analyse de Stephen Raudenbush (1984) montre que l'effet apparaît surtout quand les enseignants ne connaissent pas encore leurs élèves. Lee Jussim et Kent Harber (2005) concluent que ces prophéties existent bien en classe, mais restent généralement faibles et pèsent davantage sur les élèves en difficulté ou issus de groupes stigmatisés.
 
-> Les attentes que vous portez sur les autres sont une intervention active : agissez en conséquence.
+## Contre-mesures
+
+**Fonder ses attentes sur des faits récents** : réviser régulièrement son jugement à partir de ce que la personne fait aujourd'hui, plutôt que d'une réputation ou d'une première impression.
+
+**Donner à tous les mêmes occasions** : répartir la parole, les retours et les défis de façon équitable, y compris avec ceux dont on attend le moins.
+
+**Ne pas transmettre d'étiquettes** : éviter de présenter quelqu'un à un nouvel enseignant ou à un nouveau manager par son niveau supposé. Les étiquettes voyagent plus vite que les faits.

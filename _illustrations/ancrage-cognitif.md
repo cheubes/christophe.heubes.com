@@ -13,32 +13,30 @@ permalink: /illustrations/ancrage-cognitif/
 
 ## Définition
 
-L'**ancrage cognitif** est un biais décrit par Daniel Kahneman et Amos Tversky dans leurs travaux fondateurs sur la psychologie du jugement. Il désigne la tendance à accorder un poids excessif à la première information reçue lors d'une prise de décision ou d'une estimation.
+L'**ancrage cognitif** est un biais décrit par Amos Tversky et Daniel Kahneman en 1974, dans leur article fondateur "Judgment under Uncertainty: Heuristics and Biases" (*Science*). Il désigne la tendance à accorder un poids excessif à la première information reçue lors d'une prise de décision ou d'une estimation.
 
 Une fois qu'une "ancre" est posée, qu'elle soit pertinente ou arbitraire, tous les ajustements ultérieurs en restent proches. Même quand on sait consciemment que l'ancre est sans rapport, elle continue d'influencer le résultat final.
 
-> "Les gens font des estimations en partant d'une valeur initiale qu'ils ajustent pour arriver à leur réponse finale. Les ajustements sont insuffisants." — Kahneman & Tversky, 1974
+> L'ancre n'a pas besoin d'être crédible pour fonctionner.
 
 ## Pourquoi c'est important
 
-L'ancrage est l'un des biais cognitifs les plus robustes et les plus exploités :
+**En négociation** : la première offre fixe le cadre de toute la discussion. Sur trois expériences, Adam Galinsky et Thomas Mussweiler (2001) montrent qu'elle prédit fortement le prix final et que celui qui la formule obtient en général un meilleur résultat, qu'il soit acheteur ou vendeur.
 
-**En négociation** : la première offre posée sur la table (même absurde) fixe le cadre de référence. Le vendeur qui annonce 120 000€ en premier rend 90 000€ "raisonnable", même si le bien vaut 70 000€.
+**Dans le commerce** : afficher un prix "barré" (ancien prix) avant le prix promotionnel exploite directement l'ancrage. La perception de la remise dépend de l'ancre, pas de la valeur réelle.
 
-**Dans le commerce** : afficher un prix "barré" (ancien prix) avant le prix promotionnel exploite directement l'ancrage. La perception de la remise dépend de l'ancre, pas de la valeur réelle.
+**En médecine** : le médecin urgentiste Pat Croskerry (2002) range l'ancrage parmi les biais à l'origine d'erreurs de diagnostic. On se fixe sur les premiers éléments du tableau clinique et on ne révise pas ce jugement quand de nouvelles informations arrivent.
 
-**En médecine** : le premier diagnostic posé par un médecin sert d'ancre pour tous les suivants. Les erreurs de diagnostic persistent souvent parce que personne ne remet en question l'ancre initiale.
+## Exemples
 
-**En management** : les objectifs fixés en début d'année servent d'ancres pour les évaluations de fin d'année, même quand le contexte a radicalement changé.
+**L'expérience de la roue de loterie** : Tversky et Kahneman (1974) ont demandé à des sujets de faire tourner une roue (truquée, s'arrêtant sur 10 ou 65), puis d'estimer le pourcentage de pays africains à l'ONU. Le groupe ayant eu 65 a donné une estimation médiane de 45 %, contre 25 % pour le groupe 10.
 
-## Exemples concrets
+**Les juges et les dés** : Englich, Mussweiler et Strack (2006) ont fait lancer à des juges allemands expérimentés des dés truqués (tombant sur 3 ou 9) avant de statuer sur un cas de vol à l'étalage. Ceux qui avaient obtenu 9 ont prononcé en moyenne près de huit mois de prison, contre environ cinq mois pour ceux qui avaient obtenu 3.
 
-**L'expérience de la roue de loterie** : Kahneman et Tversky ont demandé à des sujets de faire tourner une roue (truquée, s'arrêtant sur 10 ou 65), puis d'estimer le pourcentage de pays africains à l'ONU. Le groupe ayant eu 65 a donné une moyenne de 45%, contre 25% pour le groupe 10.
+## Contre-mesures
 
-**Les salaires** : dans de nombreux recrutements, le premier à annoncer un chiffre (candidat ou employeur) ancre la négociation. Dévoiler son salaire actuel fixe immédiatement la fourchette de discussion.
+**Estimer d'abord** : générer sa propre estimation avant d'en entendre d'autres.
 
-**Les amendes et pénalités** : le montant initial d'une amende, même absurde, sert d'ancre dans les négociations de réduction. Les tribunaux font pareil avec les demandes de dommages et intérêts.
+**Multiplier les références** : exposer délibérément plusieurs fourchettes alternatives.
 
-**Contre-mesures** : générer sa propre estimation avant d'en entendre d'autres, exposer délibérément plusieurs fourchettes alternatives, et créer des procédures de décision où l'ancre initiale n'est pas visible (ex : enchères à pli fermé).
-
-> L'ancre n'a pas besoin d'être crédible pour fonctionner.
+**Masquer l'ancre** : créer des procédures de décision où l'ancre initiale n'est pas visible (par exemple, les enchères à pli fermé).

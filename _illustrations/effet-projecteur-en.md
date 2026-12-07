@@ -2,9 +2,9 @@
 layout: illustration
 title: "Spotlight Effect"
 slug: effet-projecteur
-category: "Psychology & Behaviour"
+category: "Biases & Heuristics"
 tagline: "We overestimate the attention others pay to us."
-description: "We think we are under a spotlight at all times, while others are absorbed in their own inner world. A bias that amplifies social anxiety unnecessarily."
+description: "An egocentric bias: we overestimate how much others notice our appearance, our mistakes and our behavior."
 lang: en
 ref: illustration-effet-projecteur
 permalink: /en/illustrations/effet-projecteur/
@@ -13,29 +13,34 @@ flag: 🇬🇧
 
 ## Definition
 
-The **Spotlight Effect** is a cognitive bias documented by psychologists Thomas Gilovich and Kenneth Savitsky in 2000: we systematically overestimate the degree to which others notice and judge our appearance, mistakes, and behaviors.
+The **spotlight effect** is a cognitive bias described in 2000 by psychologists Thomas Gilovich, Victoria Husted Medvec and Kenneth Savitsky: we overestimate how much others notice our appearance, our mistakes and our behavior.
 
-We feel as if we're under a permanent spotlight, visible, observed, remembered. In reality, everyone is absorbed by their own inner spotlight.
+The bias comes from our starting point. We experience our own situation from the inside: the stain on the shirt, the misspoken word, the shaky voice fill our whole mind. To guess what others perceive, we start from that experience and fail to adjust enough. Yet others are busy with their own.
+
+> Nobody thinks about us as much as we believe: everyone is busy thinking about themselves.
 
 ## Why it matters
 
-This bias has concrete consequences on our decision-making:
+**A real cost**: we stay quiet in meetings, we give up on trying something new, we dwell on an embarrassment others have long forgotten. The effect belongs to a family of egocentric biases that distort the image we believe we project.
 
-- We avoid speaking up for fear of judgment
-- We don't dare try new things to avoid "looking ridiculous"
-- We over-explain and over-apologize (no one noticed the original mistake)
-- We replay embarrassing situations that others forgot long ago
+**The illusion of transparency**: we believe our inner states show. In experiments by Gilovich, Savitsky and Medvec (1998), participants who lied, or who tasted an unpleasant drink while keeping a straight face, overestimated the share of observers who could tell.
 
-The spotlight effect is a social anxiety multiplier, and a barrier to risk-taking.
+**Imagined harshness**: after a blunder, we overestimate how harshly others judge us. Savitsky, Epley and Gilovich (2001) show that observers are far more lenient than those who made the mistake expect.
 
-## Concrete examples
+**Bad days**: we believe the day-to-day variations in our appearance or performance get noticed. Gilovich, Kruger and Medvec (2002) show that others perceive them much less than we do.
 
-**The founding experiment**: Gilovich asks students to wear an embarrassing T-shirt (with Barry Manilow's photo) and enter a room. The wearers estimate that 50% of people will notice it. Reality: 25%.
+## Examples
 
-**In meetings**: you make a factual error in a presentation. You think about it all week. Your colleagues forgot it the next day.
+**The Barry Manilow T-shirt**: in the 2000 study, students put on a T-shirt bearing the face of Barry Manilow, a singer their peers considered uncool, then walked into a room where other students were filling out a questionnaire. They thought about half the room had noticed the shirt. In reality, only about half that number had.
 
-**On social media**: you spend 20 minutes crafting a comment that no one will read carefully. Your post is not at the center of others' feeds, it drowns in them.
+**The flattering T-shirt**: in the same study, other students wore a T-shirt featuring a figure they liked, such as Bob Marley or Martin Luther King. They also overestimated how many people had noticed it: the bias is not just about embarrassment.
 
-**In management**: a manager hesitates to share an unfinished idea to avoid "seeming incompetent." In reality, showing your thinking in progress builds trust.
+**The group discussion**: in the same series of studies, participants in a discussion overestimated how much others had noticed their contributions, the good remarks as well as the blunders.
 
-> Nobody thinks about you as much as you think. That's liberating.
+## Countermeasures
+
+**Know the bias**: in a study by Savitsky and Gilovich (2003), speakers who had been told about the illusion of transparency before speaking felt less anxious and their speeches were rated better by observers.
+
+**Take the observer's place**: ask yourself what you notice in others and what you still remember a week later.
+
+**Ask someone else**: before dwelling on a blunder, ask someone who was there what they remember. Often, nothing.

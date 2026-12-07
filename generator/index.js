@@ -10,7 +10,6 @@ const { buildSVG } = require('./templates/base.svg');
 const concepts = [
   require('./concepts/paradoxe-jevons'),
   require('./concepts/nombre-dunbar'),
-  require('./concepts/lotus-culture-apprenante'),
   require('./concepts/effet-projecteur'),
   require('./concepts/effet-placebo'),
   require('./concepts/effet-pygmalion'),
@@ -28,7 +27,6 @@ const concepts = [
   require('./concepts/loi-miller'),
   require('./concepts/loi-tesler'),
   require('./concepts/cloture-chesterton'),
-  require('./concepts/principe-shirky'),
   require('./concepts/biais-survivant'),
   require('./concepts/ancrage-cognitif'),
   require('./concepts/effet-cadrage'),
@@ -40,7 +38,6 @@ const concepts = [
   require('./concepts/carte-territoire'),
   require('./concepts/paradoxe-jevons-en'),
   require('./concepts/nombre-dunbar-en'),
-  require('./concepts/lotus-culture-apprenante-en'),
   require('./concepts/effet-projecteur-en'),
   require('./concepts/effet-placebo-en'),
   require('./concepts/effet-pygmalion-en'),
@@ -58,7 +55,6 @@ const concepts = [
   require('./concepts/loi-miller-en'),
   require('./concepts/loi-tesler-en'),
   require('./concepts/cloture-chesterton-en'),
-  require('./concepts/principe-shirky-en'),
   require('./concepts/biais-survivant-en'),
   require('./concepts/ancrage-cognitif-en'),
   require('./concepts/effet-cadrage-en'),
@@ -88,14 +84,12 @@ const concepts = [
   require('./concepts/effet-ringelmann'),
   require('./concepts/paradoxe-abilene'),
   require('./concepts/loi-hyrum'),
-  require('./concepts/principe-postel'),
   require('./concepts/effet-halo-en'),
   require('./concepts/biais-retrospection-en'),
   require('./concepts/biais-disponibilite-en'),
   require('./concepts/effet-ringelmann-en'),
   require('./concepts/paradoxe-abilene-en'),
   require('./concepts/loi-hyrum-en'),
-  require('./concepts/principe-postel-en'),
 ];
 
 // Parse CLI arguments

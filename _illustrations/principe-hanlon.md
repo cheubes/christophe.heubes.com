@@ -3,8 +3,8 @@ layout: illustration
 title: "Principe de Hanlon"
 slug: principe-hanlon
 category: "Épistémologie"
-tagline: "N'attribuez jamais à la malveillance ce qui s'explique par l'incompétence."
-description: "Rasoir de Hanlon : face à un comportement négatif, l'explication par l'erreur ou l'incompétence est statistiquement plus probable que celle par la malveillance intentionnelle."
+tagline: "Ne pas attribuer à la malveillance ce que la bêtise suffit à expliquer."
+description: "Aphorisme publié en 1980 : face à un tort, chercher une explication ordinaire (erreur, ignorance, négligence) avant de supposer une intention de nuire."
 lang: fr
 ref: illustration-principe-hanlon
 flag: 🇫🇷
@@ -13,36 +13,36 @@ permalink: /illustrations/principe-hanlon/
 
 ## Définition
 
-Le **principe de Hanlon** (ou rasoir de Hanlon) est un aphorisme attribué à Robert J. Hanlon, popularisé dans les années 1980 :
+Le **principe de Hanlon**, ou rasoir de Hanlon, tient en une phrase : "Ne jamais attribuer à la malveillance ce que la bêtise suffit à expliquer." Robert J. Hanlon, de Scranton en Pennsylvanie, l'envoie au recueil humoristique d'Arthur Bloch *Murphy's Law Book Two* (1980), consacré aux variantes de la loi de Murphy. La formule se diffuse ensuite dans la culture informatique à partir de 1990, quand elle entre dans le Jargon File, le glossaire des programmeurs.
 
-> "Ne jamais attribuer à la malveillance ce qui peut être expliqué par la stupidité."
+L'idée est plus ancienne. Goethe écrit déjà dans *Les Souffrances du jeune Werther* (1774) que les malentendus et la négligence causent plus de désordre dans le monde que la ruse et la méchanceté. Robert Heinlein fait dire à un personnage de *Logic of Empire* (1941) : "Vous avez attribué à la scélératesse des situations qui résultent simplement de la bêtise." L'attribution à Napoléon, fréquente, n'a aucun fondement.
 
-La formulation contemporaine préfère souvent "incompétence" ou "négligence" à "stupidité". L'idée centrale reste : **avant de supposer une intention hostile, chercher d'abord une explication plus ordinaire** : erreur, maladresse, ignorance, surcharge cognitive.
+Comme le [rasoir d'Ockham](/illustrations/rasoir-ockham/), c'est un "rasoir", une règle qui écarte une hypothèse tant que rien ne l'impose. L'hypothèse écartée est ici l'intention de nuire. La "bêtise" de la formule recouvre en pratique l'erreur, l'ignorance ou la négligence, des explications ordinaires à examiner en premier.
 
-Ce principe est une forme de rasoir (au sens d'outil de simplification) appliqué aux intentions humaines : on "rase" l'hypothèse de malveillance sauf preuve contraire.
+> Avant de chercher un coupable, chercher une erreur.
 
 ## Pourquoi c'est important
 
-L'attribution de malveillance est coûteuse, elle détériore les relations, polarise les groupes, et empêche de résoudre le vrai problème :
+**Le biais d'attribution hostile** : la psychologie a un nom pour le travers que corrige le principe. Décrit en 1980 par Nasby, Hayden et DePaulo, c'est la tendance à lire une intention hostile dans des situations ambiguës. Une méta-analyse de 2019 portant sur 111 études confirme son lien avec les comportements agressifs.
 
-**Dans les organisations** : quand un collègue ne répond pas à un email urgent, la première interprétation est souvent "il m'ignore" ou "il sabote". La réalité probable : boîte mail saturée, réunion imprévue, priorité concurrente. Attribuer de la malveillance génère des conflits inutiles.
+**Le coût d'une accusation à tort** : prêter une intention à quelqu'un qui n'en avait pas abîme la relation, appelle des représailles et détourne de la cause réelle, celle qu'il faudrait corriger.
 
-**Dans la vie politique** : les adversaires politiques sont souvent présentés comme malveillants. Le principe de Hanlon invite à considérer d'abord qu'ils ont des convictions différentes, des informations différentes, ou des angles morts cognitifs : pas nécessairement de mauvaises intentions.
+## Exemples
 
-**En cybersécurité** : la majorité des incidents de sécurité proviennent d'erreurs humaines (mauvaise configuration, phishing réussi par inattention), pas d'attaques sophistiquées planifiées. Traiter chaque incident comme une attaque ciblée mal-oriente la réponse.
+**Le postmortem sans reproche** : en informatique, l'analyse d'un incident s'écrit souvent sans chercher de coupable. Le livre *Site Reliability Engineering* de Google (2016) pose qu'un postmortem sans reproche part du principe que chacun a agi de bonne foi et fait ce qui semblait juste avec les informations dont il disposait. John Allspaw défendait déjà cette approche chez Etsy en 2012 : sans crainte d'être blâmé, chacun admet plus volontiers ses erreurs.
 
-**En gestion de projet** : un livrable raté est plus souvent dû à une mauvaise compréhension du besoin, un planning irréaliste, ou des contraintes techniques sous-estimées qu'à de la mauvaise volonté.
+**Le message resté sans réponse** : un collègue ne répond pas à un courriel urgent. L'interprétation hostile, "il m'ignore" ou "il bloque le projet", vient vite. Une boîte saturée, une absence ou une priorité concurrente expliquent la même situation sans supposer d'intention.
 
-## Exemples concrets
+## Limites
 
-**Le manager qui ne délègue pas** : vue d'en bas, cette attitude peut sembler du contrôle ou de la méfiance. Vue d'en haut, c'est souvent de l'anxiété, un manque de confiance en ses propres équipes, ou une habitude jamais remise en question. La malveillance est rarement la cause.
+**La malveillance existe** : le principe ne dit pas qu'elle est rare, seulement qu'il ne faut pas commencer par elle. Quand les faits l'établissent, par exemple un comportement répété ou un bénéfice évident pour son auteur, il faut l'admettre.
 
-**Le produit bugué** : les utilisateurs frustrés imaginent parfois que les développeurs "s'en foutent". La réalité est plus souvent une dette technique accumulée, une équipe sous-dimensionnée, des priorités imposées d'en haut.
+**Une couverture commode** : se dire maladroit protège mieux que d'avouer une intention. Appliqué sans recul, le principe peut servir d'excuse à qui nuit en se faisant passer pour négligent.
 
-**La bureaucratie kafkaïenne** : les règles absurdes ne sont presque jamais conçues pour nuire. Elles sont le résultat de décisions raisonnables prises dans des contextes oubliés, de protections légales, ou d'accumulations non coordonnées.
+## Contre-mesures
 
-**Les limites du principe** : le rasoir de Hanlon n'exclut pas la malveillance réelle. Certains comportements sont bien intentionnels et nuisibles. Le principe dit : *commencer* par l'hypothèse la plus probable, pas y rester aveuglément.
+**Chercher l'explication non malveillante** : avant de réagir, se demander quelle erreur, quel malentendu ou quelle contrainte pourrait produire la même situation.
 
-**Contre-mesures** : avant de répondre à un comportement perçu comme hostile, demander "quelle explication non-malveillante est possible ?", chercher des signaux contradictoires (pattern répété vs incident isolé), et vérifier les faits avant de conclure à l'intention.
+**Distinguer l'incident du schéma** : un fait isolé appelle l'indulgence, une série de faits orientés dans le même sens appelle l'examen.
 
-> La malveillance est rare. L'incompétence est universelle.
+**Vérifier avant de conclure** : interroger la personne concernée et établir les faits avant de lui prêter une intention.

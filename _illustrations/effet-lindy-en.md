@@ -4,7 +4,7 @@ title: "The Lindy Effect"
 slug: effet-lindy
 category: "Epistemology"
 tagline: "The longer something has survived, the longer it will likely survive."
-description: "Concept popularised by Nassim Taleb: for non-perishable things (ideas, books, technologies), future life expectancy is proportional to current age."
+description: "Heuristic popularized by Nassim Taleb: for non-perishable things (ideas, books, technologies), remaining life expectancy grows with age."
 lang: en
 ref: illustration-effet-lindy
 flag: 🇬🇧
@@ -13,32 +13,34 @@ permalink: /en/illustrations/effet-lindy/
 
 ## Definition
 
-The **Lindy Effect** is a heuristic originating from an observation made in the New York entertainment industry: TV shows that had already run for a long time were likely to run for much longer. Nassim Taleb formalised and popularised it in *Antifragile* (2012) and *The Black Swan*.
+The **Lindy effect** is a heuristic according to which, **for non-perishable things** (ideas, texts, institutions, technologies), **remaining life expectancy grows with age**. The longer an idea has survived, the more likely it is to keep surviving.
 
-The principle: **for non-perishable entities** (ideas, texts, institutions, technologies), **future lifespan grows with age**. The longer an idea has survived, the longer it is likely to survive.
+The name comes from Lindy's, a Broadway deli where New York comedians used to gather. In 1964, the journalist Albert Goldman wrote of a "Lindy's Law" about the length of their television careers (*The New Republic*). The mathematician Benoit Mandelbrot restated the idea in 1982: the future of a career is proportional to its past length. Nassim Taleb then extended it to non-perishable things in *The Black Swan* (2007) and *Antifragile* (2012).
 
-This is the opposite of the logic that governs biological or perishable entities, where the probability of death increases over time.
+This is the opposite of the logic of living beings and perishable objects, whose remaining life expectancy shrinks with age.
+
+> What has endured is evidence of resilience. What is recent is still being tested.
 
 ## Why it matters
 
-The Lindy Effect helps distinguish what endures from what disappears:
+**In culture**: a book published 50 years ago and still being read is more likely to be read in 50 years than a bestseller released six months ago. Longevity filters for relevance.
 
-**In culture**: a book published 50 years ago and still being read is more likely to be read in 50 years than a recent bestseller released 6 months ago. Longevity filters for relevance.
+**In technology**: protocols and programming languages that have existed for decades (C, SQL, Unix) will probably still be around for decades. The "revolutionary" frameworks born two years ago may be gone in two years.
 
-**In technology**: protocols and programming languages that have existed for 30 years (C, SQL, Unix) will probably still be around in 30 years. The "revolutionary" frameworks of 2020 may be gone by 2025.
+## Examples
 
-**In business**: an institution that has survived multiple crises, wars, and technological disruptions is probably more robust than a 2-year-old startup, whatever its promises.
+**Taleb's dinner**: in *Antifragile*, Taleb describes a meal where almost everything is old, from the table and chairs to the glasses, wine, bread and cutlery. The objects of our daily lives are often centuries or millennia old, which is precisely why they will still be around tomorrow.
 
-**In ideas**: great philosophies, mathematics, or physical laws formulated centuries ago have proven their resilience through time itself.
+**E-readers and paper books**: when e-readers launched in the late 2000s, many predicted the end of printed books. More than fifteen years later, in France, digital accounts for only about 10% of publishers' revenue, according to the French publishers' association, and two thirds of that share comes from professional and academic publishing.
 
-## Concrete examples
+## Limits
 
-**Books**: Aristotle, Montaigne, Shakespeare continue to be read, studied, and translated. A viral essay from 2023 will probably be forgotten by 2030.
+**A tendency, not a prediction**: the Lindy effect describes a statistical average, not the fate of a particular thing. An old book may well fall into oblivion tomorrow, and the rule does not apply to what wears out. Judging by what has lasted also exposes one to [survivorship bias](/en/illustrations/biais-survivant/), since only what survived is visible.
 
-**Technologies**: email (1970s) and the web (1990s) are far more "immortal" than most SaaS applications born since 2010.
+## Countermeasures
 
-**Institutions**: religions, universities, and legal systems founded centuries ago have a longer expected future lifespan than most modern nation-states.
+**Be wary of neomania**: Taleb's name for the opposite error to the Lindy effect, preferring the new because it is new. When facing an innovation, ask what it actually brings, beyond being recent.
 
-**Counter-measures against anti-Lindy thinking**: wariness of novelty for novelty's sake, preference for what has proven itself over time, scepticism toward "revolutions" that have not yet survived their first winter.
+**Let a winter pass**: wait until something new has weathered a first crisis, a first shift in fashion or market, before betting everything on it.
 
-> What has endured is evidence of resilience. What is recent is still being tested.
+**Read the classics**: devote part of your reading time to texts that have already stood the test of centuries.

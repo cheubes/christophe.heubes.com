@@ -3,8 +3,8 @@ layout: illustration
 title: "Aversion aux pertes"
 slug: aversion-pertes
 category: "Biais & Heuristiques"
-tagline: "Perdre 100€ fait plus mal que gagner 100€ ne fait plaisir."
-description: "Principe issu de la théorie des perspectives (Kahneman & Tversky) : les pertes ont un impact psychologique environ deux fois plus fort que des gains équivalents."
+tagline: "Perdre 100 € fait plus mal que gagner 100 € ne fait plaisir."
+description: "Principe issu de la théorie des perspectives (Kahneman & Tversky) : les pertes ont un impact psychologique environ deux fois plus fort que des gains équivalents."
 lang: fr
 ref: illustration-aversion-pertes
 flag: 🇫🇷
@@ -15,32 +15,32 @@ permalink: /illustrations/aversion-pertes/
 
 L'**aversion aux pertes** est un principe central de la théorie des perspectives (*prospect theory*), formulée par Daniel Kahneman et Amos Tversky en 1979. Il stipule que la souffrance psychologique causée par une perte est environ **deux fois plus intense** que le plaisir procuré par un gain équivalent.
 
-Ce n'est pas une question de valeur objective. C'est une asymétrie fondamentale de la psychologie humaine : perdre 100€ "pèse" psychologiquement comme gagner 200€.
+Ce n'est pas une question de valeur objective, mais une asymétrie fondamentale de la psychologie humaine. Elle explique en partie l'[effet de cadrage](/illustrations/effet-cadrage/) : présenter un même choix en pertes plutôt qu'en gains change la décision.
 
-> "Les pertes se profilent plus grands que les gains de même taille." — Kahneman & Tversky, 1979
+> On ne joue pas pour gagner. On joue pour ne pas perdre.
 
 ## Pourquoi c'est important
 
-L'aversion aux pertes explique une multitude de comportements irrationnels :
+**En investissement** : les investisseurs conservent trop longtemps leurs positions perdantes, dans l'espoir de "se refaire", et vendent trop tôt leurs positions gagnantes. C'est l'effet de disposition, décrit par Hersh Shefrin et Meir Statman (1985). En 1998, Terrance Odean le confirme sur les comptes de 10 000 clients d'un courtier américain : ils réalisent leurs gains bien plus volontiers que leurs pertes.
 
-**En investissement** : les investisseurs conservent trop longtemps leurs positions perdantes (espoir de "récupérer") et vendent trop tôt leurs positions gagnantes (peur de "reperdre"). C'est l'effet de disposition, décrit par Shefrin et Statman.
+## Exemples
 
-**En management** : la peur de perdre des acquis (salaire, statut, avantages) est un moteur de résistance au changement bien plus puissant que la promesse d'un gain futur.
+**Le pari à pile ou face** : dans *Système 1 / Système 2* (2011), Kahneman décrit un pari simple. Pile, on perd 100 € ; face, on gagne 150 €. Bien que le pari soit favorable en moyenne, la plupart des gens le refusent. Il faut généralement leur promettre environ 200 €, soit le double de la perte, pour qu'ils acceptent.
 
-**En négociation** : formuler une offre comme "évitement d'une perte" plutôt que comme "opportunité de gain" la rend statistiquement plus persuasive.
+**L'effet de dotation** : on valorise davantage un objet qu'on possède que le même objet qu'on n'a pas. Dans l'expérience de Kahneman, Knetsch et Thaler (1990), les participants qui avaient reçu une tasse en demandaient environ deux fois plus que ce que les autres étaient prêts à payer pour l'acquérir.
 
-**En politique publique** : les réformes qui retirent des avantages existants (même inefficaces) soulèvent des résistances bien plus fortes que celles qui n'en créent pas de nouveaux.
+**Le biais du statu quo** : en 1988, William Samuelson et Richard Zeckhauser montrent qu'une option est plus souvent choisie quand elle est présentée comme la situation actuelle. Chez les enseignants de Harvard, les nouveaux plans de santé attirent bien davantage les nouveaux arrivants que ceux qui avaient déjà choisi le leur.
 
-## Exemples concrets
+## Limites
 
-**L'effet de dotation** : on valorise davantage un objet qu'on possède déjà que le même objet qu'on n'a pas encore. Thaler a montré que les gens refusent de vendre leur tasse à café pour moins que le double de ce qu'ils auraient accepté de la payer.
+**Un effet moins général qu'on ne le dit** : David Gal et Derek Rucker (2018) soutiennent que l'aversion aux pertes a été érigée en loi trop vite. Pour de petits montants notamment, les études ne la retrouvent pas toujours.
 
-**L'assurance au-delà du rationnel** : nous surachetons des garanties et assurances pour éviter des pertes peu probables, même quand la prime dépasse la valeur attendue de la protection.
+**Un ordre de grandeur qui tient** : la méta-analyse d'Alexander Brown, Taisuke Imai, Ferdinand Vieider et Colin Camerer (2024), qui rassemble 607 estimations issues de 150 articles, trouve un coefficient moyen de 1,96. Une perte pèse donc en moyenne à peu près deux fois plus qu'un gain équivalent.
 
-**Le biais du statu quo** : on préfère ne rien changer même quand changer serait objectivement avantageux, parce que tout changement implique de potentielles pertes.
+## Contre-mesures
 
-**Les "pertes" marketing** : "ne ratez pas cette offre" ou "plus que 3 en stock" exploitent directement l'aversion aux pertes pour accélérer les décisions d'achat.
+**Choisir activement** : ne pas laisser le statu quo passer pour une absence de décision. Ne rien changer est aussi un choix, avec ses propres coûts : les expliciter permet de le comparer aux alternatives à armes égales.
 
-**Contre-mesures** : reformuler les décisions de statu quo comme des choix actifs ("choisir de ne pas changer = accepter X"), évaluer les opportunités manquées avec la même rigueur que les pertes réelles, et créer des règles préétablies pour les décisions d'investissement ou de désinvestissement.
+**Compter les manques à gagner** : évaluer les opportunités manquées avec la même rigueur que les pertes réelles.
 
-> On ne joue pas pour gagner. On joue pour ne pas perdre.
+**Décider à froid** : créer des règles préétablies pour les décisions d'investissement ou de désinvestissement.

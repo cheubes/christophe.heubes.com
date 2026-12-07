@@ -2,77 +2,58 @@
 
 module.exports = {
   id:          'loi-kerr',
-  title:       'Loi de Kerr',
-  category:    'Économie & Incitations',
-  tagline:     "On récompense A, on espère B — et on obtient A.",
-  description: "Principe de Steven Kerr (1975) : les systèmes de récompense sont souvent découplés des objectifs réels, poussant les individus à maximiser ce qui est mesuré plutôt que ce qui compte.",
+  title:       "Loi de Kerr",
+  category:    'Économie & Société',
+  tagline:     "On récompense A, on espère B, et on obtient A.",
+  description: "Principe tiré de l'article de Steven Kerr (1975) : quand le système de récompense pousse vers un comportement, il est vain d'en espérer un autre.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const bw = 270, bh = 160, by = 370, rx = 12;
-    const cxA = 320, cxB = 820;
+    const label = (x, y, text, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="2" fill="${color}">${text}</text>`;
 
-    // Box A: RÉCOMPENSÉ (gold)
-    const boxA = `
-    <rect x="${cxA - bw / 2}" y="${by}" width="${bw}" height="${bh}" rx="${rx}"
-          fill="${p.gold}" fill-opacity="0.09" stroke="${p.gold}" stroke-width="2" opacity="0.70"/>
-    <text x="${cxA}" y="${by + 48}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="34"
-          fill="${p.gold}" opacity="0.82">A</text>
-    <text x="${cxA}" y="${by + 82}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="14"
-          letter-spacing="2" fill="${p.gold}" opacity="0.60">CE QU'ON RÉCOMPENSE</text>
-    <text x="${cxA}" y="${by + 106}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          fill="${p.gold}" opacity="0.40">ce qui est mesuré</text>`;
+    // A compass whose north is what we hope for
+    const cx = 480;
+    const cy = 600;
+    const radius = 230;
+    let compass = `<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="${p.muted}" stroke-width="4"/>`;
+    for (let i = 0; i < 24; i++) {
+      const angle = i * Math.PI / 12;
+      const inner = i % 6 === 0 ? radius - 30 : radius - 16;
+      compass += `<line x1="${(cx + Math.cos(angle) * inner).toFixed(1)}" y1="${(cy + Math.sin(angle) * inner).toFixed(1)}" x2="${(cx + Math.cos(angle) * (radius - 6)).toFixed(1)}" y2="${(cy + Math.sin(angle) * (radius - 6)).toFixed(1)}" stroke="${p.muted}" stroke-width="3"/>`;
+    }
+    compass += label(cx, cy - radius + 64, 'B', p.text, 30, 700);
+    compass += `<line x1="${cx}" y1="${cy - radius + 76}" x2="${cx}" y2="${cy - 20}" stroke="${p.text}" stroke-width="2" stroke-dasharray="5 7"/>`;
 
-    // Box B: ESPÉRÉ (muted, dashed)
-    const boxB = `
-    <rect x="${cxB - bw / 2}" y="${by}" width="${bw}" height="${bh}" rx="${rx}"
-          fill="${p.muted}" fill-opacity="0.05" stroke="${p.muted}" stroke-width="2" opacity="0.35"
-          stroke-dasharray="6 4"/>
-    <text x="${cxB}" y="${by + 48}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="34"
-          fill="${p.muted}" opacity="0.38">B</text>
-    <text x="${cxB}" y="${by + 82}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="14"
-          letter-spacing="2" fill="${p.muted}" opacity="0.35">CE QU'ON ESPÈRE</text>
-    <text x="${cxB}" y="${by + 106}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          fill="${p.muted}" opacity="0.25">l'objectif réel</text>`;
+    // The needle, pulled away from north by the magnet
+    const needleAngle = -0.12;
+    const tip = [cx + Math.cos(needleAngle) * (radius - 44), cy + Math.sin(needleAngle) * (radius - 44)];
+    const tail = [cx - Math.cos(needleAngle) * (radius - 80), cy - Math.sin(needleAngle) * (radius - 80)];
+    const side = [-Math.sin(needleAngle) * 15, Math.cos(needleAngle) * 15];
+    const needle = `
+    <polygon points="${tip[0].toFixed(1)},${tip[1].toFixed(1)} ${(cx + side[0]).toFixed(1)},${(cy + side[1]).toFixed(1)} ${(cx - side[0]).toFixed(1)},${(cy - side[1]).toFixed(1)}" fill="${p.gold}"/>
+    <polygon points="${tail[0].toFixed(1)},${tail[1].toFixed(1)} ${(cx + side[0]).toFixed(1)},${(cy + side[1]).toFixed(1)} ${(cx - side[0]).toFixed(1)},${(cy - side[1]).toFixed(1)}" fill="${p.muted}"/>
+    <circle cx="${cx}" cy="${cy}" r="11" fill="${p.text}"/>`;
 
-    // ≠ between boxes
-    const neq = `
-    <text x="570" y="${by + bh / 2 + 14}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="44"
-          fill="${p.muted}" opacity="0.25">≠</text>`;
+    // A horseshoe magnet: what we reward
+    const mx = 960;
+    const my = 590;
+    const bend = 77;
+    const arm = 88;
+    const thickness = 37;
+    const magnet = `
+    <path d="M${mx - arm},${my - bend} L${mx},${my - bend} A${bend},${bend} 0 0 1 ${mx},${my + bend} L${mx - arm},${my + bend}" fill="none" stroke="${p.gold}" stroke-width="${thickness}"/>
+    <rect x="${mx - arm - 33}" y="${my - bend - thickness / 2}" width="33" height="${thickness}" fill="${p.text}"/>
+    <rect x="${mx - arm - 33}" y="${my + bend - thickness / 2}" width="33" height="${thickness}" fill="${p.text}"/>`;
 
-    // COMPORTEMENT arrow: thick gold arrow pointing to Box A (not B)
-    const arrowY = by + bh + 80;
-    const behavior = `
-    <text x="${cxA}" y="${arrowY - 30}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-          letter-spacing="2" fill="${p.gold}" opacity="0.55">COMPORTEMENT RÉEL</text>
-    <line x1="${cxA}" y1="${arrowY - 10}" x2="${cxA}" y2="${by + bh + 12}"
-          stroke="${p.gold}" stroke-width="3" opacity="0.65"/>
-    <polygon points="${cxA - 8},${by + bh + 12} ${cxA + 8},${by + bh + 12} ${cxA},${by + bh}"
-             fill="${p.gold}" opacity="0.65"/>`;
-
-    // Dashed arrow NOT pointing to B
-    const noArrow = `
-    <line x1="${cxB}" y1="${arrowY - 10}" x2="${cxB}" y2="${by + bh + 30}"
-          stroke="${p.muted}" stroke-width="1.5" opacity="0.18" stroke-dasharray="4 4"/>
-    <text x="${cxB}" y="${arrowY - 30}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="14"
-          letter-spacing="1" fill="${p.muted}" opacity="0.28">COMPORTEMENT ESPÉRÉ</text>`;
-
-    // Bottom note
-    const note = `
-    <text x="600" y="840" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.32">Les incitations pilotent les actes. Pas les objectifs déclarés.</text>`;
-
-    return boxA + boxB + neq + behavior + noArrow + note;
+    return `
+    ${compass}
+    ${needle}
+    ${magnet}
+    ${label(930, 470, 'A', p.gold, 30, 700)}
+    ${label(cx, 890, 'LE NORD : CE QU\'ON ESPÈRE', p.text, 22, 500)}
+    ${label(930, 760, 'L\'AIMANT : CE QU\'ON', p.gold, 22, 500)}
+    ${label(930, 790, 'RÉCOMPENSE', p.gold, 22, 500)}`;
   },
 };

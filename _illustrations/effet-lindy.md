@@ -3,8 +3,8 @@ layout: illustration
 title: "Effet Lindy"
 slug: effet-lindy
 category: "Épistémologie"
-tagline: "Plus quelque chose a duré, plus ça durera longtemps."
-description: "Concept popularisé par Nassim Taleb : pour les objets non périssables (idées, livres, technologies), l'espérance de vie future est proportionnelle à l'âge actuel."
+tagline: "Plus une chose a duré, plus elle a de chances de durer encore."
+description: "Heuristique popularisée par Nassim Taleb : pour les choses non périssables (idées, livres, technologies), l'espérance de vie restante augmente avec l'âge."
 lang: fr
 ref: illustration-effet-lindy
 flag: 🇫🇷
@@ -13,32 +13,34 @@ permalink: /illustrations/effet-lindy/
 
 ## Définition
 
-L'**effet Lindy** est une heuristique issue d'une observation initialement faite dans le milieu du spectacle new-yorkais : les émissions télévisées qui duraient longtemps avaient de fortes chances de durer encore longtemps. Nassim Taleb l'a formalisée et popularisée dans *Antifragile* (2012) et *Le Cygne Noir*.
+L'**effet Lindy** est une heuristique selon laquelle, **pour les choses non périssables** (idées, textes, institutions, technologies), **l'espérance de vie restante augmente avec l'âge**. Plus une idée a survécu, plus elle a de chances de survivre encore.
 
-Le principe : **pour les entités non périssables** (idées, textes, institutions, technologies), **la durée de vie future s'allonge avec l'âge**. Plus une idée a survécu, plus elle survivra encore.
+Le nom vient de Lindy's, un deli de Broadway où se retrouvaient les comiques new-yorkais. En 1964, le journaliste Albert Goldman parle d'une "loi de Lindy" à propos de la durée de leurs carrières à la télévision (*The New Republic*). Le mathématicien Benoît Mandelbrot reformule l'idée en 1982 : l'avenir d'une carrière est proportionnel à sa durée passée. Nassim Taleb l'étend ensuite aux choses non périssables dans *Le Cygne noir* (2007) et *Antifragile* (2012).
 
-Cela s'oppose à la logique des entités biologiques ou périssables, où la probabilité de mort augmente avec le temps.
+Cela s'oppose à la logique des êtres vivants et des objets périssables, dont l'espérance de vie restante diminue avec l'âge.
+
+> Ce qui a duré est une preuve de résistance. Ce qui est récent est encore à l'épreuve.
 
 ## Pourquoi c'est important
 
-L'effet Lindy permet de distinguer ce qui dure de ce qui disparaît :
+**En culture** : un livre publié il y a 50 ans et toujours lu a plus de chances d'être encore lu dans 50 ans qu'un best-seller sorti il y a six mois. La longévité filtre la pertinence.
 
-**En culture** : un livre publié il y a 50 ans et toujours lu a plus de chances d'être lu dans 50 ans qu'un bestseller récent sorti il y a 6 mois. La longévité filtre la pertinence.
+**En technologie** : les protocoles et langages de programmation qui existent depuis des décennies (C, SQL, Unix) seront probablement encore là dans des décennies. Les frameworks "révolutionnaires" nés il y a deux ans peuvent avoir disparu dans deux ans.
 
-**En technologie** : les protocoles et langages de programmation qui existent depuis 30 ans (C, SQL, Unix) auront probablement encore 30 ans devant eux. Les frameworks "révolutionnaires" de 2020 peuvent disparaître en 2025.
+## Exemples
 
-**En entreprise** : une institution qui a traversé plusieurs crises, guerres et disruptions technologiques est probablement plus robuste qu'une startup de 2 ans, quelles que soient ses promesses.
+**Le dîner de Taleb** : dans *Antifragile*, Taleb décrit un repas où presque tout est ancien, de la table et des chaises aux verres, au vin, au pain et aux couverts. Les objets de notre quotidien ont souvent des siècles ou des millénaires : c'est précisément pour cela qu'ils seront encore là demain.
 
-**En idées** : les grandes philosophies, mathématiques ou lois physiques formulées il y a des siècles ont prouvé leur résilience par le temps lui-même.
+**La liseuse et le livre papier** : au lancement des liseuses, à la fin des années 2000, beaucoup prédisaient la fin du livre imprimé. Plus de quinze ans plus tard, le numérique ne pèse en France qu'environ 10 % du chiffre d'affaires des éditeurs, selon le Syndicat national de l'édition, et les deux tiers de cette part viennent de l'édition professionnelle et universitaire.
 
-## Exemples concrets
+## Limites
 
-**Livres** : Aristote, Montaigne, Shakespeare continuent d'être lus, étudiés, traduits. Un essai viral de 2023 sera probablement oublié en 2030.
+**Une tendance, pas une prédiction** : l'effet Lindy décrit une moyenne statistique, pas le destin d'un objet particulier. Un livre ancien peut très bien tomber dans l'oubli demain. La règle ne vaut pas non plus pour ce qui s'use. Juger sur ce qui a duré expose aussi au [biais du survivant](/illustrations/biais-survivant/), puisqu'on ne voit que ce qui a survécu.
 
-**Technologies** : le courrier électronique (1970s) et le web (1990s) sont bien plus "immortels" que la plupart des applications SaaS nées depuis 2010.
+## Contre-mesures
 
-**Institutions** : les religions, universités et systèmes juridiques fondés il y a plusieurs siècles ont une espérance de vie future qui dépasse celle de la plupart des États modernes.
+**Se méfier de la néomanie** : Taleb appelle ainsi l'erreur inverse de l'effet Lindy, préférer le nouveau parce qu'il est nouveau. Face à une innovation, se demander ce qu'elle apporte réellement, au-delà du fait d'être récente.
 
-**Contre-mesures à l'anti-Lindy** : méfiance envers la nouveauté pour sa seule nouveauté, préférence pour ce qui a fait ses preuves dans le temps, scepticisme envers les "révolutions" qui n'ont pas encore survécu à leur premier hiver.
+**Laisser passer un hiver** : attendre qu'une nouveauté ait traversé une première crise, un premier retournement de mode ou de marché, avant de tout miser dessus.
 
-> Ce qui a duré est une preuve de résistance. Ce qui est récent est encore à l'épreuve.
+**Lire des classiques** : consacrer une part de son temps de lecture à des textes qui ont déjà passé l'épreuve des siècles.

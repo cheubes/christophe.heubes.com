@@ -13,34 +13,32 @@ permalink: /en/illustrations/cloture-chesterton/
 
 ## Definition
 
-**Chesterton's Fence** is a principle of intellectual caution formulated by G. K. Chesterton in his essay *The Thing* (1929):
+**Chesterton's Fence** is a principle of intellectual caution formulated by G. K. Chesterton in his essay *The Thing* (1929), in the chapter "The Drift from Domesticity".
 
-> "In the matter of reforming things, as distinct from deforming them, there is one plain and simple principle; a principle which will probably be called a paradox. There exists in such a case a certain institution or law; let us say, for the sake of simplicity, a fence or gate erected across a road. The more modern type of reformer goes gaily up to it and says, 'I don't see the use of this; let us clear it away.' To which the more intelligent type of reformer will do well to answer: 'If you don't see the use of it, I certainly won't let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.'"
+The rule is simple: **never remove something before understanding why it exists**. What looks useless or obsolete may have a reason no one can see yet. Chesterton illustrates it with a parable:
 
-The rule is simple: **never remove something before understanding why it exists**. What you perceive as useless or obsolete may have a reason you cannot yet see.
+"In the matter of reforming things, as distinct from deforming them, there is one plain and simple principle; a principle which will probably be called a paradox. There exists in such a case a certain institution or law; let us say, for the sake of simplicity, a fence or gate erected across a road. The more modern type of reformer goes gaily up to it and says, 'I don't see the use of this; let us clear it away.' To which the more intelligent type of reformer will do well to answer: 'If you don't see the use of it, I certainly won't let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.'"
+
+> Before tearing down a fence, find out why it was put up.
 
 ## Why it matters
 
-This principle counters blind reform and "optimisation" without understanding:
+**A forgotten reason is not a missing reason**: a rule, a procedure or an institution often outlives the memory of those who created it. Its usefulness becomes invisible precisely when it works, since the problem it prevents no longer occurs.
 
-**In engineering**: removing "dead" code without understanding why it was written can eliminate protection against a rare but critical edge case. The lint rule ignored for 2 years may have been guarding against a real vulnerability.
+**Especially in old systems**: Chesterton's Fence applies especially to complex, evolving or legacy systems, where organizational memory is fragmented and the original reasons forgotten.
 
-**In management**: abolishing a weekly meeting perceived as useless can break an informal coordination channel that only becomes visible after it's gone.
+## Examples
 
-**In policy**: dismantling a regulation without understanding its historical origin can reactivate exactly the problem it was designed to contain.
+**Measles**: vaccination has made the disease so rare that people no longer see what it prevents. Some end up judging the vaccine useless. When vaccination coverage drops, the disease returns: the WHO European Region recorded more than 80,000 cases in 2018, three times as many as in 2017.
 
-**In software architecture**: refactoring "that absurd layer of abstraction" may reveal, too late, that it was absorbing undocumented performance or concurrency problems.
+**Mao's sparrows**: in 1958, China launched the "Four Pests" campaign against rats, flies, mosquitoes and sparrows, accused of eating grain. Within two years, sparrows had disappeared locally. But they also ate insects, which then swarmed the crops, and sparrows were taken off the list in 1960. A study by University of Chicago economists (2025) concludes that the campaign worsened the Great Famine, even though other causes, such as inflated production figures and errors in distributing harvests, weighed heavily.
 
-Chesterton's Fence applies especially to complex, evolving, or legacy systems, where organisational memory is fragmented and original reasons forgotten.
+## Countermeasures
 
-## Concrete examples
+**Document the rationale**: record why each important rule or decision was made, for example in Architecture Decision Records (ADRs) in software development.
 
-**The incomprehensible business rule**: every mature company has its "absurd rules", strange deadlines, redundant validations, odd formats. Often they codify a legal regulation, a past fraud, or a serious customer incident. Removing them without investigation can be costly.
+**Keep track of incidents**: maintain a history of the incidents that motivated each constraint, so that the reason outlives the people who experienced it.
 
-**The "weird" unit test**: the test that checks something apparently obvious was probably written after a production bug. Deleting it because it "tests trivial code" is dangerous.
+**Ask why before simplifying**: systematically ask "why?" before any "we could simplify this" and keep asking as long as the answer stays shallow, in the manner of Toyota's 5 Whys.
 
-**Banking regulation**: rules on activity separation, mandatory reserves, exposure limits: each was born from a financial crisis. Relaxing them without understanding their origin can recreate exactly the same crisis.
-
-**Counter-measures**: document the rationale behind important rules and decisions ("Architecture Decision Records" in dev), keep a history of incidents that motivated each constraint, and systematically ask "why?" before any "we could simplify this."
-
-> The best reason to keep something is to understand why you needed it in the first place.
+**Remove reversibly**: when the reason cannot be found, disable first and watch what happens before removing for good.

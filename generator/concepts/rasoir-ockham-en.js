@@ -5,85 +5,41 @@ module.exports = {
   title:       "Occam's Razor",
   category:    'Epistemology',
   tagline:     "Between two equivalent explanations, choose the simpler one.",
-  description: "Principle of parsimony attributed to William of Ockham: given equal results, the explanation requiring the fewest assumptions should be preferred.",
+  description: "Principle of parsimony attributed to William of Ockham: between two explanations that account equally well for the facts, prefer the one with the fewest assumptions.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const ty = 350, by = 640, r = 28;
+    const label = (x, y, t, color, size, weight, anchor = 'middle') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="1.5" fill="${color}">${t}</text>`;
 
-    const topXs = [210, 400, 580, 760, 950];
-    let topNodes = '';
-    for (let i = 0; i < topXs.length; i++) {
-      const x = topXs[i], isFact = i === topXs.length - 1;
-      const col = isFact ? p.gold : p.muted;
-      const op  = isFact ? '0.60' : '0.38';
-      topNodes += `
-      <circle cx="${x}" cy="${ty}" r="${r}"
-              fill="${col}" fill-opacity="0.07" stroke="${col}" stroke-width="1.8" opacity="${op}"/>
-      <text x="${x}" y="${ty + 6}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-            fill="${col}" opacity="${op}">${isFact ? 'FACT' : 'H' + (i + 1)}</text>`;
-    }
-    for (let i = 0; i < topXs.length - 1; i++) {
-      const ax = topXs[i] + r + 2, bx = topXs[i + 1] - r - 10;
-      topNodes += `
-      <line x1="${ax}" y1="${ty}" x2="${bx}" y2="${ty}"
-            stroke="${p.muted}" stroke-width="1.5" opacity="0.22"/>
-      <polygon points="${bx},${ty - 5} ${bx},${ty + 5} ${bx + 10},${ty}"
-               fill="${p.muted}" opacity="0.22"/>`;
-    }
-    topNodes += `
-    <text x="575" y="${ty - r - 18}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="14"
-          letter-spacing="2" fill="${p.muted}" opacity="0.38">4 HYPOTHESES — COMPLEX</text>`;
+    const X0 = 180, X1 = 1020, Y0 = 880, Y1 = 300;
+    const X = (t) => X0 + t * (X1 - X0);
+    const Y = (v) => Y0 - v * (Y0 - Y1);
 
-    let xMarks = '';
-    for (const x of [400, 580, 760]) {
-      const s = 13;
-      xMarks += `
-      <line x1="${x - s}" y1="${ty - s}" x2="${x + s}" y2="${ty + s}"
-            stroke="${p.muted}" stroke-width="2.5" opacity="0.28"/>
-      <line x1="${x + s}" y1="${ty - s}" x2="${x - s}" y2="${ty + s}"
-            stroke="${p.muted}" stroke-width="2.5" opacity="0.28"/>`;
+    // Noisy data scattered around a straight trend
+    const DATA = [[0.05, 0.18], [0.15, 0.3], [0.25, 0.27], [0.35, 0.45], [0.45, 0.43], [0.55, 0.58], [0.65, 0.55], [0.75, 0.72], [0.85, 0.7], [0.95, 0.86]];
+    const pts = DATA.map(([t, v]) => [X(t), Y(v)]);
+
+    // Overfitted curve: threads every point and wiggles in between
+    let curve = `M${pts[0][0]},${pts[0][1]}`;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+      const bend = 30 * (i % 2 ? -1 : 1);
+      const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6 - bend];
+      const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6 - bend];
+      curve += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0]},${p2[1]}`;
     }
 
-    const razor = `
-    <line x1="355" y1="${ty - 90}" x2="810" y2="${ty + 90}"
-          stroke="${p.gold}" stroke-width="1.5" opacity="0.22" stroke-dasharray="7 4"/>
-    <text x="390" y="${ty - 96}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          letter-spacing="2" fill="${p.gold}" opacity="0.35">RAZOR</text>`;
-
-    const botXs = [210, 950];
-    let botNodes = '';
-    for (let i = 0; i < botXs.length; i++) {
-      const x = botXs[i];
-      botNodes += `
-      <circle cx="${x}" cy="${by}" r="${r + 2}"
-              fill="${p.gold}" fill-opacity="0.10" stroke="${p.gold}" stroke-width="2" opacity="0.72"/>
-      <text x="${x}" y="${by + 6}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="16"
-            fill="${p.gold}" opacity="0.80">${i === 0 ? 'H₁' : 'FACT'}</text>`;
-    }
-    const ax2 = botXs[0] + r + 5, bx2 = botXs[1] - r - 12;
-    botNodes += `
-    <line x1="${ax2}" y1="${by}" x2="${bx2}" y2="${by}"
-          stroke="${p.gold}" stroke-width="2.5" opacity="0.65"/>
-    <polygon points="${bx2},${by - 6} ${bx2},${by + 6} ${bx2 + 12},${by}"
-             fill="${p.gold}" opacity="0.65"/>
-    <text x="575" y="${by + r + 26}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="14"
-          letter-spacing="2" fill="${p.gold}" opacity="0.60">1 HYPOTHESIS — SIMPLE — PREFERRED</text>`;
-
-    const mid = `
-    <text x="950" y="${(ty + by) / 2 - 8}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.30">SAME</text>
-    <text x="950" y="${(ty + by) / 2 + 12}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.30">RESULT</text>`;
-
-    return topNodes + razor + xMarks + botNodes + mid;
+    return `
+      <line x1="${X0}" y1="${Y0}" x2="${X1}" y2="${Y0}" stroke="${p.muted}" stroke-width="2"/>
+      <line x1="${X0}" y1="${Y0}" x2="${X0}" y2="${Y1 - 20}" stroke="${p.muted}" stroke-width="2"/>
+      <path d="${curve}" fill="none" stroke="${p.muted}" stroke-width="2.5" stroke-dasharray="7 7"/>
+      <line x1="${X(0)}" y1="${Y(0.17)}" x2="${X(1)}" y2="${Y(0.87)}" stroke="${p.gold}" stroke-width="4"/>
+      ${pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="${p.text}"/>`).join('')}
+      ${label(X(1), Y(0.87) - 30, 'A STRAIGHT LINE', p.gold, 22, 700, 'end')}
+      ${label(X(0.3), Y(0.75), 'A CURVE THROUGH', p.muted, 22, 700)}
+      ${label(X(0.3), Y(0.75) + 28, 'EVERY POINT', p.muted, 22, 700)}
+      ${label(600, Y0 + 50, 'BOTH FIT THE DATA, THE RAZOR KEEPS THE LINE', p.text, 22, 700)}`;
   },
 };

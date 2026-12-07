@@ -39,11 +39,11 @@ The `slug` is the key linking these three files: renaming a concept means renami
 
 Existing categories (French / English):
 - Biais & Heuristiques / Biases & Heuristics
-- Économie & Incitations / Economics & Incentives
+- Économie & Société / Economics & Society
 - Ingénierie & Technologie / Engineering & Technology
 - Épistémologie / Epistemology
-- Management & Organisations
-- Psychologie & Comportement / Psychology & Behaviour
+- Management & Organisations / Management & Organizations
+- Psychologie & Comportement / Psychology & Behavior
 
 The category is not a technical identifier: it is a label displayed as-is in the gallery (see `screens/gallery.md`), translated per language. Adding a category requires no separate configuration file, it is derived dynamically from the existing illustrations.
 
