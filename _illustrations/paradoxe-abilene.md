@@ -4,7 +4,7 @@ title: "Paradoxe d'Abilène"
 slug: paradoxe-abilene
 category: "Management & Organisations"
 tagline: "Un groupe peut décider collectivement ce que personne ne veut individuellement."
-description: "Décrit par Jerry Harvey (1974) : dans un groupe, chacun suppose que les autres approuvent une idée et valide par politesse, menant à une décision unanime que personne ne souhaitait."
+description: "Décrit par Jerry Harvey (1974) : chacun croit à tort que les autres veulent une action et l'approuve pour ne pas les contrarier. Le groupe fait alors ce que personne ne voulait."
 lang: fr
 ref: illustration-paradoxe-abilene
 flag: 🇫🇷
@@ -13,22 +13,30 @@ permalink: /illustrations/paradoxe-abilene/
 
 ## Définition
 
-Le **paradoxe d'Abilène** tire son nom d'une anecdote de Jerry Harvey : par une chaleur accablante au Texas, une famille décide unanimement d'aller à Abilène, alors qu'en réalité, personne n'avait envie de faire ce trajet. Chacun avait supposé que les autres le voulaient, et avait acquiescé par politesse.
+Le **paradoxe d'Abilène** a été décrit en 1974 par le spécialiste du management Jerry B. Harvey, dans un article intitulé "The Abilene Paradox: The Management of Agreement". Il part d'un souvenir de famille. Par un après-midi de forte chaleur à Coleman, au Texas, Harvey, sa femme et ses beaux-parents jouent aux dominos sur la véranda quand le beau-père propose d'aller dîner à Abilene, à 85 kilomètres. Tout le monde accepte. Le trajet est étouffant, le repas médiocre, et l'aller-retour prend quatre heures. De retour, chacun finit par avouer qu'il n'avait aucune envie d'y aller : il a suivi parce qu'il croyait que les autres le voulaient, le beau-père compris.
 
-Ce paradoxe est différent de la pensée de groupe (*groupthink*) : il ne s'agit pas de pression à la conformité, mais d'une **incapacité à gérer le désaccord**. Chaque individu pense être seul à s'opposer, et se tait pour ne pas paraître difficile.
+Le titre de l'article dit l'essentiel : le problème n'est pas de gérer un désaccord, mais un **accord**. Les membres du groupe pensent tous la même chose, mais aucun ne le sait, et chacun agit d'après ce qu'il croit être l'avis des autres.
+
+> Chacun se tait pour ne pas décevoir les autres, qui se taisent pour la même raison.
 
 ## Pourquoi c'est important
 
-Ce phénomène est extrêmement courant dans les organisations. Il explique des décisions collectivement idiotes prises par des individus pourtant lucides. Il prospère dans les cultures où exprimer un désaccord est perçu comme déloyal, négatif ou perturbateur.
+**Des gens lucides, une décision absurde** : aucun membre du groupe ne se trompe sur ce qu'il veut. L'erreur porte uniquement sur ce que veulent les autres, et elle suffit à produire une décision que personne n'aurait prise seul.
 
-La solution n'est pas de voter anonymement (ce qui masque le problème), mais de créer une culture où le désaccord est explicitement valorisé et sollicité, notamment via la pratique du "premortem" ou du "devil's advocate".
+**La cause selon Harvey** : la peur d'être mis à l'écart du groupe, plus forte que le désagrément de la décision. Exprimer son avis paraît plus risqué que de suivre un projet qu'on désapprouve.
 
-## Exemples concrets
+**Le coût caché** : une fois l'erreur constatée, le groupe ne s'en prend pas à son silence, mais cherche un responsable. À Coleman, chacun reproche aux autres d'avoir voulu partir.
 
-**Plan de lancement** : une équipe valide unanimement un plan irréaliste, alors que chaque membre en privé le trouvait trop ambitieux.
+## Exemples
 
-**Conseil d'administration** : un conseil approuve une acquisition coûteuse que tous ses membres trouvaient surévaluée.
+**Le Watergate** : Harvey avance lui-même le scandale comme une illustration possible du paradoxe, une suite de décisions que bien des participants désapprouvaient en privé.
 
-**Choix de restaurant** : des amis acceptent tous un restaurant dont aucun ne voulait, chacun pensant que c'était le choix des autres.
+**L'alcool à Princeton** : en 1993, les psychologues Deborah Prentice et Dale Miller interrogent des étudiants sur les habitudes de consommation d'alcool du campus. Chacun se dit plus gêné par ces pratiques que l'étudiant moyen, alors que cette gêne est largement partagée. Ce décalage entre ce que chacun pense et ce qu'il croit que pensent les autres porte un nom en psychologie sociale : l'ignorance pluraliste. C'est le mécanisme sur lequel repose le paradoxe d'Abilène.
 
-**Projets IT en dérive** : des projets continuent malgré l'évidence de leur échec, car personne n'ose être le premier à le dire.
+## Contre-mesures
+
+**Recueillir les avis avant de donner le sien** : un responsable qui s'exprime en premier fixe ce que les autres croient être l'avis du groupe.
+
+**Voter à bulletin secret** : un vote anonyme fait apparaître les préférences que personne n'ose exprimer en public.
+
+**Poser la question explicitement** : demander "qui a vraiment envie de le faire ?" suffit souvent à révéler que personne n'y tient.

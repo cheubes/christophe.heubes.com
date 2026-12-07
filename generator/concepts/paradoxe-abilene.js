@@ -5,66 +5,41 @@ module.exports = {
   title:       "Paradoxe d'Abilène",
   category:    'Management & Organisations',
   tagline:     "Un groupe peut décider collectivement ce que personne ne veut individuellement.",
-  description: "Décrit par Jerry Harvey (1974) : dans un groupe, chacun suppose que les autres approuvent une idée et valide par politesse — menant à une décision unanime que personne ne souhaitait.",
+  description: "Décrit par Jerry Harvey (1974) : chacun croit à tort que les autres veulent une action et l'approuve pour ne pas les contrarier. Le groupe fait alors ce que personne ne voulait.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const cx = 600, cy = 490, r = 222, nodeR = 30;
+    const label = (x, y, t, color, size, weight, anchor = 'middle') =>
+      `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="1.5" fill="${color}">${t}</text>`;
 
-    // Center decision box
-    const boxW = 210, boxH = 112;
-    const center = `
-    <rect x="${cx - boxW / 2}" y="${cy - boxH / 2}" width="${boxW}" height="${boxH}" rx="12"
-          fill="${p.gold}" fill-opacity="0.12"
-          stroke="${p.gold}" stroke-width="2.5" opacity="0.72"/>
-    <text x="${cx}" y="${cy - 18}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="500" font-size="13"
-          letter-spacing="2" fill="${p.gold}" opacity="0.58">DÉCISION</text>
-    <text x="${cx}" y="${cy + 14}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="28"
-          fill="${p.gold}" opacity="0.82">OUI ✓</text>
-    <text x="${cx}" y="${cy + 38}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="12"
-          fill="${p.gold}" opacity="0.42">vote unanime</text>`;
+    const XS = [430, 590, 750, 910];
+    const MID = (XS[0] + XS[3]) / 2;
+    const ROWS = [400, 580, 760];
 
-    // Pentagon of 5 nodes
-    let nodes = '';
-    const innerR = Math.sqrt((boxW / 2) ** 2 + (boxH / 2) ** 2);
+    // Row labels, right-aligned in the left margin
+    const rowLabels = [
+      [['CE QUE CHACUN VEUT'], p.muted],
+      [['CE QUE CHACUN CROIT', 'QUE LES AUTRES VEULENT'], p.goldLight],
+      [['CE QUE LE GROUPE', 'DÉCIDE'], p.gold],
+    ].map(([lines, col], k) => lines.map((line, i) =>
+      label(320, ROWS[k] + (lines.length === 1 ? 6 : -4 + i * 22), line, col, 14, 700, 'end')).join('')).join('');
 
-    for (let i = 0; i < 5; i++) {
-      const angle = (i * 72 - 90) * Math.PI / 180;
-      const nx = Math.round(cx + r * Math.cos(angle));
-      const ny = Math.round(cy + r * Math.sin(angle));
-      const dx = nx - cx, dy = ny - cy;
-      const dist = Math.sqrt(dx * dx + dy * dy);
-      const lx1 = Math.round(cx + (innerR + 10) * dx / dist);
-      const ly1 = Math.round(cy + (innerR + 10) * dy / dist);
-      const lx2 = Math.round(nx - (nodeR + 6) * dx / dist);
-      const ly2 = Math.round(ny - (nodeR + 6) * dy / dist);
+    // What each one wants, then what each one believes the others want
+    const circles = [[ROWS[0], 'NON', p.muted], [ROWS[1], 'OUI', p.goldLight]].map(([y, t, col]) =>
+      XS.map(x => `
+        <circle cx="${x}" cy="${y}" r="48" fill="none" stroke="${col}" stroke-width="2.5"/>
+        ${label(x, y + 8, t, col, 22, 700)}`).join('')).join('');
 
-      nodes += `
-      <line x1="${lx1}" y1="${ly1}" x2="${lx2}" y2="${ly2}"
-            stroke="${p.muted}" stroke-width="1.5" opacity="0.18" stroke-dasharray="4 3"/>
-      <circle cx="${nx}" cy="${ny}" r="${nodeR}"
-              fill="${p.muted}" fill-opacity="0.14"
-              stroke="${p.muted}" stroke-width="1.8" opacity="0.48"/>`;
+    const links = XS.map(x => `
+      <line x1="${x}" y1="${ROWS[0] + 52}" x2="${x}" y2="${ROWS[1] - 54}" stroke="${p.muted}" stroke-width="1.5" stroke-dasharray="4 6"/>`).join('');
 
-      // ✗ NON label placed away from center
-      const textR = r + nodeR + 26;
-      const tx = Math.round(cx + textR * Math.cos(angle));
-      const ty = Math.round(cy + textR * Math.sin(angle));
-      nodes += `
-      <text x="${tx}" y="${ty + 5}" text-anchor="middle"
-            font-family="Ubuntu, sans-serif" font-weight="700" font-size="17"
-            fill="${p.muted}" opacity="0.42">✗ NON</text>`;
-    }
+    // What the group decides
+    const decision = `
+      <line x1="${MID}" y1="${ROWS[1] + 52}" x2="${MID}" y2="${ROWS[2] - 54}" stroke="${p.gold}" stroke-width="2"/>
+      <rect x="${XS[0] - 48}" y="${ROWS[2] - 48}" width="${XS[3] - XS[0] + 96}" height="96" rx="48" fill="${p.gold}"/>
+      ${label(MID, ROWS[2] + 10, 'OUI, À L\'UNANIMITÉ', p.bg, 26, 700)}`;
 
-    const caption = `
-    <text x="600" y="858" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="13"
-          letter-spacing="1.5" fill="${p.muted}" opacity="0.32">Chacun pense que les autres veulent — alors personne n'ose dire non.</text>`;
-
-    return center + nodes + caption;
+    return rowLabels + circles + links + decision;
   },
 };
