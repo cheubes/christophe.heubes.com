@@ -37,7 +37,7 @@ Son véritable apport est ailleurs. La mémoire immédiate ne se mesure pas en q
 
 **Le chiffre sept ne tient pas** : en reprenant de nombreuses expériences, Nelson Cowan (2001) estime la capacité réelle de la mémoire de travail à environ quatre blocs. Il voit dans le "sept" de Miller une estimation grossière et un procédé rhétorique plus qu'une véritable limite.
 
-**Le mythe des menus à sept éléments** : la règle selon laquelle un menu ne devrait pas dépasser sept options se réclame souvent de Miller. Son article ne parle pas d'interfaces, et un menu affiché à l'écran n'a pas besoin d'être mémorisé. La [loi de Hick](/illustrations/loi-hick/) plaide même pour des menus larges plutôt que profonds.
+**Le mythe des menus à sept éléments** : la règle selon laquelle un menu ne devrait pas dépasser sept options se réclame souvent de Miller. Son article ne parle pas d'interfaces. Un menu affiché à l'écran n'a d'ailleurs pas besoin d'être mémorisé. La [loi de Hick](/illustrations/loi-hick/) plaide même pour des menus larges plutôt que profonds.
 
 ## Contre-mesures
 

@@ -27,7 +27,7 @@ The essay mainly targets bureaucracy. According to Parkinson, the number of offi
 
 ## Examples
 
-**The British Admiralty**: this is Parkinson's own example. Between 1914 and 1928, the number of capital ships fell from 62 to 20, while the number of Admiralty officials rose from 2,000 to 3,569. Fewer ships, fewer sailors, and yet more and more officials to administer them.
+**The British Admiralty**: this is Parkinson's own example. Between 1914 and 1928, the number of capital ships fell from 62 to 20, while the number of Admiralty officials rose from 2,000 to 3,569. Fewer ships, fewer sailors and yet more and more officials to administer them.
 
 **The postcard**: the essay opens with an elderly lady of leisure who spends a whole day writing and posting a card to her niece, something a busy person would do in a few minutes. Nothing forces her to finish sooner.
 

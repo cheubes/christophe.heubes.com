@@ -31,7 +31,7 @@ Une interface sépare en principe ce qui est promis, la documentation, de la man
 
 **L'ordre des tables de hachage** : en Java, la documentation de HashMap précise que l'ordre de parcours n'est pas garanti. En pratique, il reste stable pendant des années. Chez Google, des milliers de programmes, et surtout de tests, avaient fini par en dépendre, ce qui transformait chaque changement de version de Java en chantier (Eddie Aftandilian, 2021).
 
-**Le 29 février 1900 d'Excel** : le tableur Lotus 1-2-3 considérait à tort 1900 comme une année bissextile. Excel a repris cette erreur pour rester compatible avec les fichiers Lotus, et Microsoft ne l'a jamais corrigée : décaler toutes les dates casserait les feuilles de calcul qui s'appuient dessus.
+**Le 29 février 1900 d'Excel** : le tableur Lotus 1-2-3 considérait à tort 1900 comme une année bissextile. Excel a repris cette erreur pour rester compatible avec les fichiers Lotus. Microsoft ne l'a jamais corrigée : décaler toutes les dates casserait les feuilles de calcul qui s'appuient dessus.
 
 ## Contre-mesures
 

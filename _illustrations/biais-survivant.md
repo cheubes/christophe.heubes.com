@@ -13,7 +13,7 @@ permalink: /illustrations/biais-survivant/
 
 ## Définition
 
-Le **biais du survivant** est une erreur cognitive qui consiste à ne tirer des conclusions que des cas ayant survécu à un processus de sélection, en oubliant que les cas éliminés sont invisibles, et pourtant statistiquement majoritaires.
+Le **biais du survivant** est une erreur cognitive qui consiste à ne tirer des conclusions que des cas ayant survécu à un processus de sélection, en oubliant que les cas éliminés sont invisibles et pourtant statistiquement majoritaires.
 
 L'exemple le plus célèbre vient de la Seconde Guerre mondiale. Le statisticien Abraham Wald, membre du Statistical Research Group de l'université Columbia, étudiait les impacts relevés sur les avions rentrés de mission, que l'on voulait renforcer là où ils étaient le plus touchés. Wald fit remarquer que c'était précisément là qu'il ne fallait **pas** ajouter de blindage, car les avions touchés à ces endroits survivaient. Les endroits vraiment critiques étaient ceux sans impact : les avions touchés là ne rentraient pas.
 

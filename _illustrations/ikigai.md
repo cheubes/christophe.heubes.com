@@ -15,7 +15,7 @@ permalink: /illustrations/ikigai/
 
 L'**ikigai** (生き甲斐) est un mot japonais courant qui désigne ce qui fait que la vie vaut la peine d'être vécue. Il associe *iki*, "vivre", et *kai*, prononcé *gai* dans le mot composé, "ce qui en vaut la peine". Un ikigai peut être un proche, une passion, un travail ou un simple plaisir quotidien, et l'on peut en avoir plusieurs.
 
-La psychiatre Mieko Kamiya en a fait un objet de réflexion dans *Ikigai ni tsuite* (*À propos de l'ikigai*, 1966), écrit à partir de son travail auprès de malades de la lèpre. L'anthropologue Gordon Mathews l'a étudié au Japon dans *What Makes Life Worth Living?* (1996), et le neuroscientifique Ken Mogi l'a présenté au public occidental dans *Ikigai* (2017).
+La psychiatre Mieko Kamiya en a fait un objet de réflexion dans *Ikigai ni tsuite* (*À propos de l'ikigai*, 1966), écrit à partir de son travail auprès de malades de la lèpre. L'anthropologue Gordon Mathews l'a étudié au Japon dans *What Makes Life Worth Living?* (1996). Le neuroscientifique Ken Mogi l'a présenté au public occidental dans *Ikigai* (2017).
 
 > L'ikigai n'est pas un point à trouver au centre d'un diagramme, mais ce qui donne envie de se lever le matin.
 
@@ -31,7 +31,7 @@ La psychiatre Mieko Kamiya en a fait un objet de réflexion dans *Ikigai ni tsui
 
 **Les patients de Kamiya** : au sanatorium de Nagashima Aiseien, Mieko Kamiya s'interroge sur ce qui permet à des malades isolés à vie, privés de leur famille et de leur métier, de continuer à trouver une raison de vivre. Sa réponse ne passe ni par la carrière ni par le revenu.
 
-**Deux formes d'ikigai** : Gordon Mathews observe que certains Japonais trouvent leur ikigai dans l'engagement envers un groupe, une famille ou une entreprise, et d'autres dans l'accomplissement personnel. Les deux formes peuvent coexister chez une même personne.
+**Deux formes d'ikigai** : Gordon Mathews observe que certains Japonais trouvent leur ikigai dans l'engagement envers un groupe, une famille ou une entreprise, d'autres dans l'accomplissement personnel. Les deux formes peuvent coexister chez une même personne.
 
 **La joie des petites choses** : parmi les cinq piliers qu'il propose, Ken Mogi insiste sur le plaisir des petites choses, comme le premier café de la journée. Un ikigai n'a pas besoin d'être grand pour compter.
 

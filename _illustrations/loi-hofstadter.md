@@ -21,7 +21,7 @@ La loi est volontairement récursive : savoir qu'on sous-estime ne suffit pas �
 
 ## Pourquoi c'est important
 
-**Le biais est mesuré** : Daniel Kahneman et Amos Tversky l'ont nommé en 1979 "erreur de planification". Roger Buehler, Dale Griffin et Michael Ross (1994) ont demandé à des étudiants quand ils finiraient leur mémoire. Ils prévoyaient en moyenne 34 jours et en ont mis 55, et moins d'un tiers ont fini dans le délai annoncé.
+**Le biais est mesuré** : Daniel Kahneman et Amos Tversky l'ont nommé en 1979 "erreur de planification". Roger Buehler, Dale Griffin et Michael Ross (1994) ont demandé à des étudiants quand ils finiraient leur mémoire. Ils prévoyaient en moyenne 34 jours et en ont mis 55. Moins d'un tiers ont fini dans le délai annoncé.
 
 **Même le pire scénario est trop optimiste** : dans la même étude, les étudiants donnaient aussi une estimation pour le cas où tout irait aussi mal que possible. Elle s'élevait à 49 jours, encore en deçà des 55 jours réels. C'est la loi de Hofstadter en chiffres : la marge de sécurité est elle-même sous-estimée.
 

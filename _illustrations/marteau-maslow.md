@@ -35,7 +35,7 @@ Le philosophe Abraham Kaplan lui donne son nom dans *The Conduct of Inquiry* (19
 
 ## Limites
 
-**L'effet a des bornes** : en reprenant l'expérience des échecs en 2013, Heather Sheridan et Eyal Reingold constatent que, lorsque le coup familier est une erreur grossière, tous les experts et la plupart des novices l'écartent. Le marteau s'impose quand la solution habituelle est assez bonne, pas quand elle est manifestement mauvaise, et c'est justement là qu'il est le plus difficile à repérer.
+**L'effet a des bornes** : en reprenant l'expérience des échecs en 2013, Heather Sheridan et Eyal Reingold constatent que, lorsque le coup familier est une erreur grossière, tous les experts et la plupart des novices l'écartent. Le marteau s'impose quand la solution habituelle est assez bonne, pas quand elle est manifestement mauvaise. C'est justement là qu'il est le plus difficile à repérer.
 
 ## Contre-mesures
 

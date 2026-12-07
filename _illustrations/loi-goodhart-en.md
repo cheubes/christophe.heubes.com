@@ -45,4 +45,4 @@ The mechanism is simple: an indicator is useful because it tracks something that
 
 **Keep judgment next to the numbers**: regularly look at what is happening on the ground, not only at what the dashboards say.
 
-**Go back to what the indicator was meant to measure**: when a number improves, check that the reality it stands for improves too, and change the indicator when it no longer does.
+**Go back to what the indicator was meant to measure**: when a number improves, check that the reality it stands for improves too and change the indicator when it no longer does.

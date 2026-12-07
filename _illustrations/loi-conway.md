@@ -15,7 +15,7 @@ permalink: /illustrations/loi-conway/
 
 En 1967, l'informaticien américain Melvin Conway soumet à la *Harvard Business Review* un article intitulé "How Do Committees Invent?". La revue le refuse, au motif que sa thèse n'est pas démontrée. Il paraît en avril 1968 dans la revue *Datamation*, avec cette conclusion : "les organisations qui conçoivent des systèmes sont contraintes de produire des designs qui copient leurs propres structures de communication."
 
-Le mécanisme est simple : pour que deux parties d'un système fonctionnent ensemble, les personnes qui les conçoivent doivent se parler. Les frontières du système suivent donc les frontières entre équipes, et ses interfaces suivent les canaux par lesquels ces équipes communiquent. En 1975, Fred Brooks reprend l'idée dans *The Mythical Man-Month* et la baptise **loi de Conway**.
+Le mécanisme est simple : pour que deux parties d'un système fonctionnent ensemble, les personnes qui les conçoivent doivent se parler. Les frontières du système suivent donc les frontières entre équipes et ses interfaces suivent les canaux par lesquels ces équipes communiquent. En 1975, Fred Brooks reprend l'idée dans *The Mythical Man-Month* et la baptise **loi de Conway**.
 
 > L'organigramme finit toujours dans le code.
 
@@ -37,6 +37,6 @@ Le mécanisme est simple : pour que deux parties d'un système fonctionnent ens
 
 **Organiser les équipes selon les besoins de communication** : c'est la recommandation de Conway lui-même. Si deux composants doivent être étroitement liés, les personnes qui les construisent doivent pouvoir se parler facilement, ou former une seule équipe.
 
-**La manœuvre de Conway inversée** : puisque l'organisation façonne le système, on peut s'en servir. On dessine d'abord l'architecture voulue, puis on organise les équipes pour qu'elles lui correspondent. Jonny LeRoy et Matt Simons ont décrit cette approche en 2010, et Matthew Skelton et Manuel Pais l'ont développée dans *Team Topologies* (2019).
+**La manœuvre de Conway inversée** : puisque l'organisation façonne le système, on peut s'en servir. On dessine d'abord l'architecture voulue, puis on organise les équipes pour qu'elles lui correspondent. Jonny LeRoy et Matt Simons ont décrit cette approche en 2010. Matthew Skelton et Manuel Pais l'ont ensuite développée dans *Team Topologies* (2019).
 
 **Garder l'organisation souple** : Conway recommande de récompenser les managers qui gardent des équipes réduites et flexibles, capables de se réorganiser quand le design change.

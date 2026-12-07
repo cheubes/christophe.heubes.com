@@ -35,7 +35,7 @@ C'est Joseph Juran, ingénieur spécialiste de la qualité, qui franchit le pas.
 
 ## Limites
 
-**Pareto n'a pas énoncé ce principe** : Juran l'a reconnu en 1974 dans un article intitulé "Mea Culpa". En généralisant l'observation de Pareto sur les richesses, il lui a prêté une idée qui n'était pas la sienne, et il regrette que d'autres auteurs aient depuis enjolivé son œuvre. L'histoire souvent racontée des 20 % de propriétaires détenant 80 % des terres italiennes n'a d'ailleurs pas de source solide.
+**Pareto n'a pas énoncé ce principe** : Juran l'a reconnu en 1974 dans un article intitulé "Mea Culpa". En généralisant l'observation de Pareto sur les richesses, il lui a prêté une idée qui n'était pas la sienne et il regrette que d'autres auteurs aient depuis enjolivé son œuvre. L'histoire souvent racontée des 20 % de propriétaires détenant 80 % des terres italiennes n'a d'ailleurs pas de source solide.
 
 **Le rapport varie** : 80/20 n'est qu'un ordre de grandeur. Chez Microsoft, 1 % des bugs causait à lui seul la moitié des erreurs. Les deux nombres n'ont pas non plus à faire 100 : ils portent sur deux ensembles différents, les causes et les effets, et 20 % des causes peuvent aussi bien produire 60 % des effets que 95 %.
 
@@ -43,4 +43,4 @@ C'est Joseph Juran, ingénieur spécialiste de la qualité, qui franchit le pas.
 
 **Mesurer avant de prioriser** : la répartition 80/20 se vérifie, elle ne se suppose pas. Sans données, on risque de concentrer l'effort sur ce qu'on croit important.
 
-**Ne pas négliger les petites causes** : les petites causes pèsent peu une à une, mais leur somme compte, et certaines deviendront importantes demain.
+**Ne pas négliger les petites causes** : les petites causes pèsent peu une à une, mais leur somme compte. Certaines deviendront importantes demain.

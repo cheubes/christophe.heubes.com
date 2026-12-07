@@ -25,13 +25,13 @@ On l'écrit souvent T = a + b × log₂(n + 1), où n est le nombre d'options, a
 
 ## Exemples
 
-**Les menus à écran tactile** : Thomas Landauer et Daniel Nachbar (1985) ont présenté un même ensemble d'éléments dans des menus plus ou moins larges, donc plus ou moins profonds. Le temps passé sur chaque écran suivait la loi de Hick, et les menus les plus larges permettaient d'atteindre l'élément voulu le plus vite.
+**Les menus à écran tactile** : Thomas Landauer et Daniel Nachbar (1985) ont présenté un même ensemble d'éléments dans des menus plus ou moins larges, donc plus ou moins profonds. Le temps passé sur chaque écran suivait la loi de Hick. Les menus les plus larges permettaient d'atteindre l'élément voulu le plus vite.
 
 **Les confitures** : dans une épicerie fine, Sheena Iyengar et Mark Lepper (2000) ont observé que 30 % des clients qui s'arrêtaient devant six confitures en achetaient un pot, contre 3 % devant vingt-quatre. L'étude a popularisé l'idée de "surcharge de choix". Mais une méta-analyse de 50 expériences (Benjamin Scheibehenne, Rainer Greifeneder et Peter Todd, 2010) trouve un effet moyen quasi nul : la surcharge existe parfois, sans qu'on sache bien prédire quand.
 
 ## Limites
 
-**Des choix simples et familiers** : la loi décrit le cas où chaque option et la réponse qui lui correspond sont connues d'avance, comme dans l'expérience de Hick. Devant une liste inconnue, il faut d'abord lire les options, et ce temps de lecture s'ajoute à celui du choix.
+**Des choix simples et familiers** : la loi décrit le cas où chaque option et la réponse qui lui correspond sont connues d'avance, comme dans l'expérience de Hick. Devant une liste inconnue, il faut d'abord lire les options et ce temps de lecture s'ajoute à celui du choix.
 
 **Pas le "paradoxe du choix"** : la loi de Hick mesure un temps de réaction, pas l'envie de choisir. L'idée que trop d'options découragent relève d'un autre mécanisme, et d'une autre littérature.
 

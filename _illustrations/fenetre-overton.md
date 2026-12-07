@@ -27,7 +27,7 @@ L'idée centrale d'Overton est que les élus déplacent rarement la fenêtre : 
 
 **Les crises l'élargissent d'un coup** : en temps normal, la fenêtre se déplace lentement. Une crise peut rendre acceptables en quelques jours des mesures impensables la veille.
 
-**Exagérer pour déplacer** : certains militants revendiquent une tactique consistant à défendre des positions extrêmes pour que des positions moins extrêmes paraissent modérées par contraste. Son efficacité est discutée, et Joseph Lehman a rappelé que le modèle décrit comment les idées évoluent, sans recommander de positions extrêmes.
+**Exagérer pour déplacer** : certains militants revendiquent une tactique consistant à défendre des positions extrêmes pour que des positions moins extrêmes paraissent modérées par contraste. Son efficacité est discutée. Joseph Lehman a d'ailleurs rappelé que le modèle décrit comment les idées évoluent, sans recommander de positions extrêmes.
 
 ## Exemples
 
@@ -43,4 +43,4 @@ L'idée centrale d'Overton est que les élus déplacent rarement la fenêtre : 
 
 **Se demander qui déplace la fenêtre** : identifier les acteurs qui ont intérêt à rendre une idée acceptable ou inacceptable, et les moyens qu'ils emploient.
 
-**Distinguer l'impopulaire du faux** : une idée hors de la fenêtre n'est pas fausse pour autant, et une idée populaire n'est pas vraie pour autant.
+**Distinguer l'impopulaire du faux** : une idée hors de la fenêtre n'est pas fausse pour autant ; une idée populaire n'est pas vraie pour autant.

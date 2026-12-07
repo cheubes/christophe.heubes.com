@@ -43,6 +43,6 @@ The spotlight effect has a cost: we stay quiet in meetings, we give up on trying
 
 **Know the bias**: in a study by Savitsky and Gilovich (2003), speakers who had been told about the illusion of transparency before speaking felt less anxious and their speeches were rated better by observers.
 
-**Take the observer's place**: ask yourself what you notice in others, and what you still remember a week later.
+**Take the observer's place**: ask yourself what you notice in others and what you still remember a week later.
 
 **Ask someone else**: before dwelling on a blunder, ask someone who was there what they remember. Often, nothing.

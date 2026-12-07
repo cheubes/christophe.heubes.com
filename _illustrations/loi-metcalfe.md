@@ -13,7 +13,7 @@ permalink: /illustrations/loi-metcalfe/
 
 ## Définition
 
-Au début des années 1980, Robert Metcalfe, coinventeur d'Ethernet et cofondateur de l'entreprise 3Com, a un problème : ses commerciaux vendent des cartes réseau pour les premiers PC, et personne ne sait à quoi sert un réseau local. Il projette alors une diapositive. Le coût d'un réseau croît comme le nombre de machines connectées, mais sa valeur croît comme le nombre de connexions possibles entre elles, soit n(n−1)/2. En dessous d'une certaine taille, le réseau coûte plus qu'il ne rapporte. Au-delà de cette masse critique, sa valeur décolle. Une dizaine d'années plus tard, l'essayiste George Gilder popularise l'idée sous le nom de **loi de Metcalfe**.
+Au début des années 1980, Robert Metcalfe, coinventeur d'Ethernet et cofondateur de l'entreprise 3Com, a un problème : ses commerciaux vendent des cartes réseau pour les premiers PC et personne ne sait à quoi sert un réseau local. Il projette alors une diapositive. Le coût d'un réseau croît comme le nombre de machines connectées, mais sa valeur croît comme le nombre de connexions possibles entre elles, soit n(n−1)/2. En dessous d'une certaine taille, le réseau coûte plus qu'il ne rapporte. Au-delà de cette masse critique, sa valeur décolle. Une dizaine d'années plus tard, l'essayiste George Gilder popularise l'idée sous le nom de **loi de Metcalfe**.
 
 Ce calcul est celui de la [loi de Brooks](/illustrations/loi-brooks/), lu dans l'autre sens : pour Brooks, chaque lien est un coût de coordination, pour Metcalfe, une valeur.
 
@@ -35,6 +35,6 @@ Ce calcul est celui de la [loi de Brooks](/illustrations/loi-brooks/), lu dans l
 
 ## Limites
 
-**Elle repose sur une hypothèse fragile** : elle suppose que toutes les connexions se valent. En 2006, Bob Briscoe, Andrew Odlyzko et Benjamin Tilly la jugent "fausse" et "dangereuse" : chaque membre tire l'essentiel de la valeur d'un petit nombre de contacts, et les liens supplémentaires valent de moins en moins. Ils proposent une croissance en n × log(n), bien plus lente.
+**Elle repose sur une hypothèse fragile** : elle suppose que toutes les connexions se valent. En 2006, Bob Briscoe, Andrew Odlyzko et Benjamin Tilly la jugent "fausse" et "dangereuse" : chaque membre tire l'essentiel de la valeur d'un petit nombre de contacts et les liens supplémentaires valent de moins en moins. Ils proposent une croissance en n × log(n), bien plus lente.
 
 **Elle n'a jamais été mesurée** : en 2013, Metcalfe reconnaissait lui-même que personne, lui compris, n'avait jamais défendu ni réfuté sa loi avec des données réelles.

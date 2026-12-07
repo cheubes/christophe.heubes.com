@@ -43,6 +43,6 @@ L'effet de projecteur a un coût : on se tait en réunion, on renonce à essaye
 
 **Connaître le biais** : dans une étude de Savitsky et Gilovich (2003), des orateurs à qui l'on avait expliqué l'illusion de transparence avant leur prise de parole se sentaient moins anxieux et leur discours était jugé meilleur par les observateurs.
 
-**Se mettre à la place de l'observateur** : se demander ce que l'on remarque soi-même chez les autres, et ce dont on se souvient encore une semaine plus tard.
+**Se mettre à la place de l'observateur** : se demander ce que l'on remarque soi-même chez les autres et ce dont on se souvient encore une semaine plus tard.
 
 **Demander un avis extérieur** : avant de ruminer une maladresse, demander à quelqu'un qui était présent ce qu'il en a retenu. Souvent, rien.

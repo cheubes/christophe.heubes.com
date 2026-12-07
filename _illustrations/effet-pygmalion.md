@@ -17,7 +17,7 @@ L'**effet Pygmalion** désigne le phénomène par lequel les attentes d'une pers
 
 Le nom vient du sculpteur Pygmalion des *Métamorphoses* d'Ovide, qui tombe amoureux de la statue qu'il a façonnée et que Vénus finit par animer. George Bernard Shaw en a tiré une pièce, *Pygmalion* (1913), où un professeur de phonétique transforme une marchande de fleurs en dame de la haute société.
 
-Le phénomène a été popularisé en 1968 par le psychologue Robert Rosenthal et Lenore Jacobson, directrice d'une école primaire californienne, dans *Pygmalion in the Classroom*. L'attente ne transforme pas l'autre directement : elle change la façon dont on le traite, et c'est ce traitement qui change ses résultats.
+Le phénomène a été popularisé en 1968 par le psychologue Robert Rosenthal et Lenore Jacobson, directrice d'une école primaire californienne, dans *Pygmalion in the Classroom*. L'attente ne transforme pas l'autre directement : elle change la façon dont on le traite. C'est ce traitement qui change ses résultats.
 
 > On finit souvent par obtenir des autres ce qu'on en attend.
 
@@ -29,7 +29,7 @@ Les attentes ne restent pas dans la tête de celui qui les porte : elles passen
 
 **L'effet Golem** : le mécanisme fonctionne aussi dans l'autre sens. Des attentes basses dégradent la performance de ceux qui en font l'objet (Babad, Inbar et Rosenthal, 1982).
 
-**Un effet réel, mais modeste** : l'étude de 1968 a été vivement critiquée pour sa méthode, et les réplications ont donné des résultats inégaux. La méta-analyse de Stephen Raudenbush (1984) montre que l'effet apparaît surtout quand les enseignants ne connaissent pas encore leurs élèves. Lee Jussim et Kent Harber (2005) concluent que ces prophéties existent bien en classe, mais restent généralement faibles et pèsent davantage sur les élèves en difficulté ou issus de groupes stigmatisés.
+**Un effet réel, mais modeste** : l'étude de 1968 a été vivement critiquée pour sa méthode. Les réplications ont donné des résultats inégaux. La méta-analyse de Stephen Raudenbush (1984) montre que l'effet apparaît surtout quand les enseignants ne connaissent pas encore leurs élèves. Lee Jussim et Kent Harber (2005) concluent que ces prophéties existent bien en classe, mais restent généralement faibles et pèsent davantage sur les élèves en difficulté ou issus de groupes stigmatisés.
 
 ## Exemples
 

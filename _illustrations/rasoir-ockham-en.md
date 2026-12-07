@@ -21,7 +21,7 @@ The razor is neither a proof nor a law of nature. It is a rule of method, which 
 
 ## Why it matters
 
-**A safeguard against overfitting**: with enough assumptions, an explanation can account for anything, and then predicts nothing. Statistics formalized this intuition: the Akaike information criterion (1974) and its successors penalize every parameter added to a model, keeping only those that genuinely improve the explanation.
+**A safeguard against overfitting**: with enough assumptions, an explanation can account for anything and then predicts nothing. Statistics formalized this intuition: the Akaike information criterion (1974) and its successors penalize every parameter added to a model, keeping only those that genuinely improve the explanation.
 
 **A search priority**: faced with a symptom or a failure, the razor says where to start. Medical students learn the saying attributed to Theodore Woodward in the late 1940s: "When you hear hoofbeats, think of horses, not zebras." Debugging follows the same rule: test the simple causes before suspecting the compiler.
 

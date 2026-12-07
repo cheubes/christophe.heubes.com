@@ -15,7 +15,7 @@ permalink: /illustrations/loi-brooks/
 
 En 1975, dans *The Mythical Man-Month*, Fred Brooks énonce, "en simplifiant outrageusement" selon ses propres mots, la **loi de Brooks** : "Ajouter des effectifs à un projet logiciel en retard le retarde encore." Il tire cette leçon de son expérience chez IBM, où il a dirigé au milieu des années 1960 le développement du système d'exploitation OS/360.
 
-L'intuition voudrait qu'avec deux fois plus de monde, on aille deux fois plus vite. Brooks avance deux raisons pour lesquelles c'est faux dans la plupart des projets logiciels. D'abord, chaque nouveau venu doit être formé, et ce sont les anciens qui le forment, au lieu d'avancer. Ensuite, la coordination croît plus vite que l'effectif : si chacun doit se coordonner avec chacun, chaque paire de personnes forme un lien à entretenir, soit n(n−1)/2 liens pour *n* personnes.
+L'intuition voudrait qu'avec deux fois plus de monde, on aille deux fois plus vite. Brooks avance deux raisons pour lesquelles c'est faux dans la plupart des projets logiciels. D'abord, chaque nouveau venu doit être formé : ce sont les anciens qui le forment, au lieu d'avancer. Ensuite, la coordination croît plus vite que l'effectif : si chacun doit se coordonner avec chacun, chaque paire de personnes forme un lien à entretenir, soit n(n−1)/2 liens pour *n* personnes.
 
 > Les personnes et les mois ne sont pas interchangeables.
 

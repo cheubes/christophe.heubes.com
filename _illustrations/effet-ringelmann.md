@@ -33,7 +33,7 @@ L'effet Ringelmann concerne tout travail collectif : ajouter des personnes à u
 
 **Applaudir et crier** (Latané, Williams et Harkins, 1979) : des étudiants doivent applaudir ou crier le plus fort possible, seuls ou en groupe. Le bruit produit par personne diminue à mesure que le groupe grandit. Grâce à des casques et à de faux groupes, les chercheurs montrent qu'environ la moitié de cette perte vient d'une baisse d'effort, et non de la seule coordination.
 
-**Les relais de natation** (Williams, Nida, Baca et Latané, 1989) : des nageurs universitaires nagent moins vite en relais qu'en course individuelle quand leur temps personnel n'est pas annoncé, et plus vite quand il l'est. Rendre l'effort de chacun visible suffit à inverser l'effet.
+**Les relais de natation** (Williams, Nida, Baca et Latané, 1989) : des nageurs universitaires nagent moins vite en relais qu'en course individuelle quand leur temps personnel n'est pas annoncé, mais plus vite quand il l'est. Rendre l'effort de chacun visible suffit à inverser l'effet.
 
 **Le brainstorming** (Diehl et Stroebe, 1987) : quatre personnes qui réfléchissent chacune de leur côté produisent davantage d'idées qu'un groupe de quatre qui réfléchit ensemble. La principale cause est le blocage de production : pendant que l'un parle, les autres attendent leur tour et oublient ou abandonnent leurs idées.
 

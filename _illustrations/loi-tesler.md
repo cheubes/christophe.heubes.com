@@ -27,13 +27,13 @@ Tesler tranchait clairement en faveur de l'utilisateur : "Si un million d'utili
 
 ## Exemples
 
-**Gypsy et la fin des modes** : au milieu des années 1970, chez Xerox PARC, Tesler et Tim Mott conçoivent Gypsy, l'un des premiers éditeurs de texte sans "modes". Dans les éditeurs de l'époque, il fallait passer d'un mode à l'autre pour insérer, effacer ou déplacer du texte, et se souvenir du mode actif. Gypsy retire cette charge à l'utilisateur et la confie au logiciel. On lui doit aussi l'une des premières versions du couper-coller.
+**Gypsy et la fin des modes** : au milieu des années 1970, chez Xerox PARC, Tesler et Tim Mott conçoivent Gypsy, l'un des premiers éditeurs de texte sans "modes". Dans les éditeurs de l'époque, il fallait passer d'un mode à l'autre pour insérer, effacer ou déplacer du texte, tout en se souvenant du mode actif. Gypsy retire cette charge à l'utilisateur et la confie au logiciel. On lui doit aussi l'une des premières versions du couper-coller.
 
 **Le couper-copier-coller** : Tesler l'apporte ensuite chez Apple, où le Lisa et le Macintosh en font l'une des commandes de base des ordinateurs personnels. Déplacer du texte devient un geste simple, parce que le système gère ce que l'utilisateur devait jusque-là faire à la main.
 
 ## Limites
 
-**La complexité totale n'est pas fixe** : le designer Bruce Tognazzini observe que les gens résistent à la réduction de la complexité. Quand une application se simplifie, ses utilisateurs s'attaquent à des tâches plus ambitieuses, et la complexité revient par un autre chemin.
+**La complexité totale n'est pas fixe** : le designer Bruce Tognazzini observe que les gens résistent à la réduction de la complexité. Quand une application se simplifie, ses utilisateurs s'attaquent à des tâches plus ambitieuses et la complexité revient par un autre chemin.
 
 **Toute complexité n'est pas incompressible** : en 1986, dans "No Silver Bullet", Fred Brooks distingue la complexité essentielle, qui tient au problème lui-même, de la complexité accidentelle, qui tient aux outils et aux choix de conception. La loi de Tesler ne vaut que pour la première, la seconde peut réellement disparaître.
 

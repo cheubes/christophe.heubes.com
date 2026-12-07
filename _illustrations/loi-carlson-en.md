@@ -13,7 +13,7 @@ permalink: /en/illustrations/loi-carlson/
 
 ## Definition
 
-In 1951, Swedish economist Sune Carlson published *Executive Behaviour*, one of the first field studies of what executives actually do. For several weeks, the managing directors of nine Swedish companies kept a diary of where they worked, with whom and on what. The finding: their days were fragmented and other people decided how their time was spent. Carlson wrote that he had pictured the chief executive as an orchestra conductor, and now saw him more as a puppet with hundreds of people pulling the strings.
+In 1951, Swedish economist Sune Carlson published *Executive Behaviour*, one of the first field studies of what executives actually do. For several weeks, the managing directors of nine Swedish companies kept a diary of where they worked, with whom and on what. The finding: their days were fragmented and other people decided how their time was spent. Carlson wrote that he had pictured the chief executive as an orchestra conductor and now saw him more as a puppet with hundreds of people pulling the strings.
 
 **Carlson's law**, also called the law of homogeneous sequences, is the rule that French-language time management literature drew from this study: work done in one go takes less time and gives a better result than work split into several sittings. Every resumption has a hidden cost: finding where you were, what you had in mind, what you were about to do.
 
@@ -21,7 +21,7 @@ In 1951, Swedish economist Sune Carlson published *Executive Behaviour*, one of 
 
 ## Why it matters
 
-**Work is more fragmented than we think**: following analysts, developers and managers, Gloria Mark, Victor Gonzalez and Justin Harris (2005) found that they stayed on a topic for eleven minutes on average before switching or being interrupted, and that 57% of their work topics were interrupted. When work resumed the same day, it was 25 minutes later on average, after more than two other activities.
+**Work is more fragmented than we think**: following analysts, developers and managers, Gloria Mark, Victor Gonzalez and Justin Harris (2005) found that they stayed on a topic for eleven minutes on average before switching or being interrupted and that 57% of their work topics were interrupted. When work resumed the same day, it was 25 minutes later on average, after more than two other activities.
 
 **The mind stays stuck on the task it left**: Sophie Leroy (2009) calls "attention residue" the share of attention that stays on a task when you move to another one. It is stronger when the first task is left unfinished, and the next task suffers.
 

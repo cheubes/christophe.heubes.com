@@ -13,7 +13,7 @@ permalink: /illustrations/loi-carlson/
 
 ## Définition
 
-En 1951, l'économiste suédois Sune Carlson publie *Executive Behaviour*, l'une des premières études de terrain sur le travail des dirigeants. Pendant plusieurs semaines, les directeurs généraux de neuf entreprises suédoises notent dans un journal où ils travaillent, avec qui et sur quoi. Le constat : leurs journées sont morcelées, et ce sont les autres qui décident de leur emploi du temps. Carlson raconte qu'il se représentait le dirigeant en chef d'orchestre, et qu'il le voit désormais plutôt en marionnette dont des centaines de personnes tirent les fils.
+En 1951, l'économiste suédois Sune Carlson publie *Executive Behaviour*, l'une des premières études de terrain sur le travail des dirigeants. Pendant plusieurs semaines, les directeurs généraux de neuf entreprises suédoises notent dans un journal où ils travaillent, avec qui et sur quoi. Le constat : leurs journées sont morcelées et ce sont les autres qui décident de leur emploi du temps. Carlson raconte qu'il se représentait le dirigeant en chef d'orchestre et qu'il le voit désormais plutôt en marionnette dont des centaines de personnes tirent les fils.
 
 La **loi de Carlson**, aussi appelée loi des séquences homogènes, est la règle que la littérature francophone sur la gestion du temps a tirée de cette étude : un travail mené d'une traite prend moins de temps et donne un meilleur résultat qu'un travail découpé en plusieurs fois. Chaque reprise a un coût caché : retrouver où l'on en était, ce qu'on avait en tête, ce qu'on s'apprêtait à faire.
 
@@ -21,7 +21,7 @@ La **loi de Carlson**, aussi appelée loi des séquences homogènes, est la règ
 
 ## Pourquoi c'est important
 
-**Le travail est plus haché qu'on ne le croit** : en suivant des analystes, des développeurs et des managers, Gloria Mark, Victor Gonzalez et Justin Harris (2005) ont constaté qu'ils restaient en moyenne onze minutes sur un sujet avant d'en changer ou d'être interrompus, et que 57 % de leurs sujets de travail étaient interrompus. Quand le travail reprenait le jour même, c'était en moyenne 25 minutes plus tard, après plus de deux autres activités.
+**Le travail est plus haché qu'on ne le croit** : en suivant des analystes, des développeurs et des managers, Gloria Mark, Victor Gonzalez et Justin Harris (2005) ont constaté qu'ils restaient en moyenne onze minutes sur un sujet avant d'en changer ou d'être interrompus et que 57 % de leurs sujets de travail étaient interrompus. Quand le travail reprenait le jour même, c'était en moyenne 25 minutes plus tard, après plus de deux autres activités.
 
 **L'esprit reste accroché à la tâche quittée** : Sophie Leroy (2009) appelle "résidu attentionnel" la part d'attention qui reste sur une tâche quand on passe à une autre. Il est plus fort quand la première tâche reste inachevée, et la tâche suivante en pâtit.
 

@@ -17,17 +17,17 @@ En juillet 1975, lors d'une conférence de la Banque de réserve d'Australie à 
 
 La formule qu'on cite aujourd'hui vient de l'anthropologue Marilyn Strathern. En 1997, dans un article sur l'évaluation des universités britanniques, elle résume ainsi la **loi de Goodhart** : "Quand une mesure devient une cible, elle cesse d'être une bonne mesure." Le psychologue social Donald Campbell avait exprimé une idée voisine dans les années 1970, connue sous le nom de loi de Campbell.
 
-Le mécanisme est simple : un indicateur est utile parce qu'il suit quelque chose qu'on ne peut pas observer directement. Dès qu'on récompense ou sanctionne sur l'indicateur, les personnes concernées trouvent les moyens de le faire bouger, et les plus faciles ne passent pas par ce qu'il devait mesurer.
+Le mécanisme est simple : un indicateur est utile parce qu'il suit quelque chose qu'on ne peut pas observer directement. Dès qu'on récompense ou sanctionne sur l'indicateur, les personnes concernées trouvent les moyens de le faire bouger. Les plus faciles ne passent pas par ce qu'il devait mesurer.
 
 > Chauffer le thermomètre ne réchauffe pas la pièce.
 
 ## Pourquoi c'est important
 
-**Le chiffre s'améliore pendant que la réalité se dégrade** : le tableau de bord rassure au moment même où la situation empire, et ceux qui décident regardent le tableau de bord.
+**Le chiffre s'améliore pendant que la réalité se dégrade** : le tableau de bord rassure au moment même où la situation empire et ceux qui décident regardent le tableau de bord.
 
 **Personne n'a besoin de tricher** : la loi ne décrit pas seulement la fraude. Des personnes honnêtes, à qui l'on demande de faire bouger un chiffre, choisissent naturellement les actions qui le font bouger le plus. Strathern prend l'exemple des mentions universitaires britanniques : plus une bonne mention devient attendue, moins elle distingue les étudiants.
 
-**Elle touche tout ce qu'on pilote par les chiffres** : entreprises, hôpitaux, écoles, administrations. Elle est proche de l'[effet cobra](/illustrations/effet-cobra/), où une incitation produit l'inverse de son but. Elle illustre aussi la distinction entre [la carte et le territoire](/illustrations/carte-territoire/) : un indicateur n'est qu'une représentation de la réalité, et c'est sur la représentation qu'on finit par agir.
+**Elle touche tout ce qu'on pilote par les chiffres** : entreprises, hôpitaux, écoles, administrations. Elle est proche de l'[effet cobra](/illustrations/effet-cobra/), où une incitation produit l'inverse de son but. Elle illustre aussi la distinction entre [la carte et le territoire](/illustrations/carte-territoire/) : un indicateur n'est qu'une représentation de la réalité, mais c'est sur la représentation qu'on finit par agir.
 
 ## Exemples
 
@@ -45,4 +45,4 @@ Le mécanisme est simple : un indicateur est utile parce qu'il suit quelque cho
 
 **Garder le jugement à côté des chiffres** : regarder régulièrement ce qui se passe sur le terrain, et pas seulement ce qu'en disent les tableaux de bord.
 
-**Revenir à ce que l'indicateur devait mesurer** : quand un chiffre s'améliore, vérifier que la réalité qu'il représente s'améliore aussi, et changer d'indicateur quand ce n'est plus le cas.
+**Revenir à ce que l'indicateur devait mesurer** : quand un chiffre s'améliore, vérifier que la réalité qu'il représente s'améliore aussi et changer d'indicateur quand ce n'est plus le cas.

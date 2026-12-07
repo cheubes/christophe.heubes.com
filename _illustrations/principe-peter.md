@@ -13,9 +13,9 @@ permalink: /illustrations/principe-peter/
 
 ## Définition
 
-En 1969, le pédagogue canadien Laurence J. Peter publie avec Raymond Hull *The Peter Principle*, un livre satirique sur le fonctionnement des organisations. Il y énonce le **principe de Peter** : "Dans une hiérarchie, tout employé a tendance à s'élever jusqu'à son niveau d'incompétence." On promeut les gens parce qu'ils réussissent à leur poste. Mais réussir dans un rôle ne garantit pas de réussir dans le suivant, et les promotions s'arrêtent le jour où la personne atteint un poste qu'elle ne parvient plus à tenir. Elle y reste.
+En 1969, le pédagogue canadien Laurence J. Peter publie avec Raymond Hull *The Peter Principle*, un livre satirique sur le fonctionnement des organisations. Il y énonce le **principe de Peter** : "Dans une hiérarchie, tout employé a tendance à s'élever jusqu'à son niveau d'incompétence." On promeut les gens parce qu'ils réussissent à leur poste. Mais réussir dans un rôle ne garantit pas de réussir dans le suivant. Les promotions s'arrêtent donc le jour où la personne atteint un poste qu'elle ne parvient plus à tenir. Elle y reste.
 
-Peter en tire un corollaire : avec le temps, chaque poste tend à être occupé par quelqu'un d'incompétent pour l'exercer, et le travail est accompli par ceux qui n'ont pas encore atteint leur niveau d'incompétence.
+Peter en tire un corollaire : avec le temps, chaque poste tend à être occupé par quelqu'un d'incompétent pour l'exercer. Le travail est alors accompli par ceux qui n'ont pas encore atteint leur niveau d'incompétence.
 
 > On est promu pour ce qu'on sait faire, et l'on reste là où on ne le sait plus.
 

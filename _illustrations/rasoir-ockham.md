@@ -21,7 +21,7 @@ Le rasoir n'est ni une preuve ni une loi de la nature. C'est une règle de méth
 
 ## Pourquoi c'est important
 
-**Un garde-fou contre le surajustement** : avec assez d'hypothèses, une explication peut rendre compte de n'importe quoi, et ne prédit alors plus rien. Les statistiques ont formalisé cette intuition : le critère d'information d'Akaike (1974) et ses successeurs pénalisent chaque paramètre ajouté à un modèle, pour ne garder que ceux qui améliorent vraiment l'explication.
+**Un garde-fou contre le surajustement** : avec assez d'hypothèses, une explication peut rendre compte de n'importe quoi et ne prédit alors plus rien. Les statistiques ont formalisé cette intuition : le critère d'information d'Akaike (1974) et ses successeurs pénalisent chaque paramètre ajouté à un modèle, pour ne garder que ceux qui améliorent vraiment l'explication.
 
 **Une priorité de recherche** : face à un symptôme ou à une panne, le rasoir dit par où commencer. Les étudiants en médecine apprennent la formule attribuée à Theodore Woodward, à la fin des années 1940 : "Quand on entend des sabots, penser à des chevaux, pas à des zèbres." Le débogage suit la même règle : tester les causes simples avant de soupçonner le compilateur.
 

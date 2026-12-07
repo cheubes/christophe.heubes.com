@@ -13,15 +13,15 @@ permalink: /illustrations/paradoxe-abilene/
 
 ## Définition
 
-Le **paradoxe d'Abilène** a été décrit en 1974 par le spécialiste du management Jerry B. Harvey, dans un article intitulé "The Abilene Paradox: The Management of Agreement". Il part d'un souvenir de famille. Par un après-midi de forte chaleur à Coleman, au Texas, Harvey, sa femme et ses beaux-parents jouent aux dominos sur la véranda quand le beau-père propose d'aller dîner à Abilene, à 85 kilomètres. Tout le monde accepte. Le trajet est étouffant, le repas médiocre, et l'aller-retour prend quatre heures. De retour, chacun finit par avouer qu'il n'avait aucune envie d'y aller : il a suivi parce qu'il croyait que les autres le voulaient, le beau-père compris.
+Le **paradoxe d'Abilène** a été décrit en 1974 par le spécialiste du management Jerry B. Harvey, dans un article intitulé "The Abilene Paradox: The Management of Agreement". Il part d'un souvenir de famille. Par un après-midi de forte chaleur à Coleman, au Texas, Harvey, sa femme et ses beaux-parents jouent aux dominos sur la véranda quand le beau-père propose d'aller dîner à Abilene, à 85 kilomètres. Tout le monde accepte. Le trajet est étouffant, le repas médiocre et l'aller-retour prend quatre heures. De retour, chacun finit par avouer qu'il n'avait aucune envie d'y aller : il a suivi parce qu'il croyait que les autres le voulaient, le beau-père compris.
 
-Le titre de l'article dit l'essentiel : le problème n'est pas de gérer un désaccord, mais un **accord**. Les membres du groupe pensent tous la même chose, mais aucun ne le sait, et chacun agit d'après ce qu'il croit être l'avis des autres.
+Le titre de l'article dit l'essentiel : le problème n'est pas de gérer un désaccord, mais un **accord**. Les membres du groupe pensent tous la même chose, mais aucun ne le sait. Chacun agit donc d'après ce qu'il croit être l'avis des autres.
 
 > Chacun se tait pour ne pas décevoir les autres, qui se taisent pour la même raison.
 
 ## Pourquoi c'est important
 
-**Des gens lucides, une décision absurde** : aucun membre du groupe ne se trompe sur ce qu'il veut. L'erreur porte uniquement sur ce que veulent les autres, et elle suffit à produire une décision que personne n'aurait prise seul.
+**Des gens lucides, une décision absurde** : aucun membre du groupe ne se trompe sur ce qu'il veut. L'erreur porte uniquement sur ce que veulent les autres. Elle suffit pourtant à produire une décision que personne n'aurait prise seul.
 
 **La cause selon Harvey** : la peur d'être mis à l'écart du groupe, plus forte que le désagrément de la décision. Exprimer son avis paraît plus risqué que de suivre un projet qu'on désapprouve.
 

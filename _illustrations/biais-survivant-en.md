@@ -13,7 +13,7 @@ permalink: /en/illustrations/biais-survivant/
 
 ## Definition
 
-**Survivorship bias** is a cognitive error in which conclusions are drawn only from cases that survived a selection process, while forgetting that eliminated cases are invisible, and yet statistically the majority.
+**Survivorship bias** is a cognitive error in which conclusions are drawn only from cases that survived a selection process, while forgetting that eliminated cases are invisible and yet statistically the majority.
 
 The most famous example comes from World War II. The statistician Abraham Wald, a member of the Statistical Research Group at Columbia University, studied the hits recorded on planes returning from missions, which the military wanted to reinforce where they were hit most. Wald pointed out that those were precisely the areas that did **not** need extra armor, because planes hit there survived. The truly critical spots were the ones with no damage: planes hit there never came back.
 

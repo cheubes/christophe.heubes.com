@@ -33,7 +33,7 @@ The Ringelmann effect applies to all collective work: adding people to a group i
 
 **Clapping and shouting** (Latané, Williams and Harkins, 1979): students were asked to clap or shout as loudly as possible, alone or in groups. The noise produced per person decreased as the group grew. Using headphones and fake groups, the researchers showed that about half of this loss came from reduced effort, not just from coordination.
 
-**Swimming relays** (Williams, Nida, Baca and Latané, 1989): college swimmers swam slower in relays than in individual races when their personal times were not announced, and faster when they were. Making each person's effort visible was enough to reverse the effect.
+**Swimming relays** (Williams, Nida, Baca and Latané, 1989): college swimmers swam slower in relays than in individual races when their personal times were not announced, but faster when they were. Making each person's effort visible was enough to reverse the effect.
 
 **Brainstorming** (Diehl and Stroebe, 1987): four people thinking separately come up with more ideas than a group of four thinking together. The main cause is production blocking: while one person speaks, the others wait their turn and forget or drop their ideas.
 
