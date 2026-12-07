@@ -1,140 +1,74 @@
 module.exports = {
   id:          'paradoxe-jevons',
-  title:       'Paradoxe de Jevons',
+  title:       "Paradoxe de Jevons",
   category:    'Économie & Incitations',
-  tagline:     'L\'efficacité augmente la consommation.',
-  description: 'Quand une ressource devient plus efficace à utiliser, sa consommation totale augmente plutôt que de diminuer.',
+  tagline:     "Plus une ressource est utilisée efficacement, plus on peut finir par en consommer.",
+  description: "Observé par William Stanley Jevons en 1865 : un gain d'efficacité peut augmenter la consommation totale d'une ressource, parce qu'il en fait baisser le coût et en multiplie les usages.",
 
   render(ctx) {
-    const { palette: p } = ctx;
+    const { palette: p, font } = ctx;
 
-    const ox   = 300;   // Y axis
-    const oy   = 900;   // X axis
-    const xEnd = 1110;
-    const yTop = 135;
+    const label = (x, y, t, color, size, weight) =>
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-size="${size}" letter-spacing="1.5" fill="${color}">${t}</text>`;
 
-    // Two annotated points
-    //   P_A = oy-ay = 470,  Q_A = ax-ox = 150  → Pa/Pb ≈ 2  ✓
-    //   P_B = oy-by = 230,  Q_B = bx-ox = 560  → Qb/Qa ≈ 3.7 >> 1.5  ✓
-    const ax = 450, ay = 430;
-    const bx = 860, by = 670;
-    const midPY = (ay + by) / 2;   // 550
-    const midQX = (ax + bx) / 2;   // 655
+    // Steam engine: boiler, chimney with smoke, flywheel
+    const engine = (x, y, s) => {
+      const spokes = [0, 45, 90, 135].map(a => {
+        const dx = 26 * Math.cos(a * Math.PI / 180), dy = 26 * Math.sin(a * Math.PI / 180);
+        return `<line x1="${48 - dx}" y1="${-2 - dy}" x2="${48 + dx}" y2="${-2 + dy}" stroke="${p.text}" stroke-width="2"/>`;
+      }).join('');
+      return `<g transform="translate(${x} ${y}) scale(${s})">
+        <rect x="-60" y="-24" width="84" height="44" rx="22" fill="none" stroke="${p.text}" stroke-width="4"/>
+        <path d="M-46,-24 L-42,-62 L-28,-62 L-24,-24" fill="none" stroke="${p.text}" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="-35" cy="-78" r="6" fill="none" stroke="${p.text}" stroke-width="2.5" opacity="0.6"/>
+        <circle cx="-26" cy="-94" r="8" fill="none" stroke="${p.text}" stroke-width="2.5" opacity="0.4"/>
+        <circle cx="48" cy="-2" r="26" fill="none" stroke="${p.text}" stroke-width="4"/>
+        ${spokes}
+        <line x1="24" y1="-2" x2="48" y2="-2" stroke="${p.text}" stroke-width="4"/>
+        <line x1="-70" y1="24" x2="80" y2="24" stroke="${p.text}" stroke-width="3"/>
+      </g>`;
+    };
 
-    // ── Demand curve ───────────────────────────────────────────────────────
-    // Elastic hyperbola P = 7139 × Q^(-0.543)
-    // Parameters fitted to pass exactly through A (Q=150, P=470)
-    // and B (Q=560, P=230), verified analytically.
-    //
-    // Points computed in screen coordinates: x = ox+Q, y = oy-P
-    // The first point (Q=50) lies outside the visible area to create the effect
-    // of emerging from the Y axis, via the clipPath #cz.
-    const curvePts = [
-      [350,  46], // Q=50   (outside clip → curve emerges from yTop)
-      [362, 141], // Q=62
-      [370, 189], // Q=70
-      [380, 240], // Q=80
-      [390, 278], // Q=90
-      [400, 314], // Q=100
-      [415, 358], // Q=115
-      [430, 393], // Q=130
-      [450, 430], // Q=150  ← Point A
-      [475, 469], // Q=175
-      [500, 498], // Q=200
-      [540, 536], // Q=240
-      [580, 566], // Q=280
-      [630, 594], // Q=330
-      [700, 624], // Q=400
-      [750, 641], // Q=450
-      [800, 656], // Q=500
-      [860, 670], // Q=560  ← Point B
-      [950, 688], // Q=650
-      [1050, 704],// Q=750
-      [1100, 711],// Q=800
-    ];
+    // Coal lump and a pile of n lumps, stacked in rows from the ground
+    const lump = (x, y, col) =>
+      `<polygon points="${[[-14, -6], [-6, -14], [8, -12], [15, -2], [10, 12], [-8, 13]].map(([a, b]) => `${x + a},${y + b}`).join(' ')}" fill="${col}"/>`;
+    const pile = (cx, ground, n, col) => {
+      let s = '', i = 0, row = 0;
+      while (i < n) {
+        const inRow = Math.max(1, 6 - row);
+        for (let k = 0; k < inRow && i < n; k++, i++) {
+          s += lump(cx + (k - (inRow - 1) / 2) * 32 + (row % 2) * 6, ground - 14 - row * 26, col);
+        }
+        row++;
+      }
+      return s;
+    };
 
-    const pathD = curvePts
-      .map(([x, y], i) => `${i === 0 ? 'M' : 'L'} ${x},${y}`)
-      .join(' ');
+    const GROUND = 690;
+    const BEFORE_X = 250;
+    const AFTER_XS = [650, 820, 990];
 
-    // ── SVG elements ──────────────────────────────────────────────────────
-    const defs = `
-    <defs>
-      <marker id="axArr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
-        <polygon points="0 0, 10 3.5, 0 7" fill="${p.muted}"/>
-      </marker>
-      <clipPath id="cz">
-        <rect x="${ox}" y="${yTop}" width="${xEnd - ox}" height="${oy - yTop}"/>
-      </clipPath>
-    </defs>`;
+    // Before: one engine burning 10 units
+    const before = `
+      ${engine(BEFORE_X, GROUND - 150, 1)}
+      ${pile(BEFORE_X, GROUND, 10, p.muted)}
+      ${label(BEFORE_X, GROUND + 50, '10', p.muted, 36, 700)}
+      ${label(BEFORE_X, GROUND + 130, 'UNE MACHINE', p.muted, 14, 600)}`;
 
-    const axes = `
-    <line x1="${ox}" y1="${oy}" x2="${xEnd}" y2="${oy}"
-          stroke="${p.muted}" stroke-width="3" marker-end="url(#axArr)"/>
-    <line x1="${ox}" y1="${oy}" x2="${ox}" y2="${yTop}"
-          stroke="${p.muted}" stroke-width="3" marker-end="url(#axArr)"/>`;
+    // After: three engines twice as frugal, 5 units each
+    const after = AFTER_XS.map(x => `
+      ${engine(x, GROUND - 150, 0.8)}
+      ${pile(x, GROUND, 5, p.gold)}
+      ${label(x, GROUND + 50, '5', p.gold, 28, 700)}`).join('')
+      + label(735, GROUND + 50, '+', p.muted, 26, 400)
+      + label(905, GROUND + 50, '+', p.muted, 26, 400)
+      + label(820, GROUND + 130, 'TROIS MACHINES DEUX FOIS PLUS SOBRES', p.gold, 14, 600)
+      + label(820, GROUND + 165, '= 15 UNITÉS DE CHARBON', p.gold, 20, 700);
 
-    const axisLabels = `
-    <text x="${ox - 14}" y="${yTop - 14}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="44" font-style="italic"
-          fill="${p.text}">p</text>
-    <text x="${xEnd + 24}" y="${oy + 14}" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="44" font-style="italic"
-          fill="${p.text}">Q</text>`;
-
-    const curve = `
-    <path d="${pathD}"
-          clip-path="url(#cz)"
-          fill="none" stroke="${p.gold}" stroke-width="6"
-          stroke-linecap="round" stroke-linejoin="round"/>`;
-
-    const crosshairs = `
-    <line x1="${ox}" y1="${ay}" x2="${ax}" y2="${ay}"
-          stroke="${p.muted}" stroke-width="2" stroke-dasharray="10,6" opacity="0.65"/>
-    <line x1="${ox}" y1="${by}" x2="${bx}" y2="${by}"
-          stroke="${p.muted}" stroke-width="2" stroke-dasharray="10,6" opacity="0.65"/>
-    <line x1="${ax}" y1="${ay}" x2="${ax}" y2="${oy}"
-          stroke="${p.muted}" stroke-width="2" stroke-dasharray="10,6" opacity="0.65"/>
-    <line x1="${bx}" y1="${by}" x2="${bx}" y2="${oy}"
-          stroke="${p.muted}" stroke-width="2" stroke-dasharray="10,6" opacity="0.65"/>`;
-
-    const dots = `
-    <circle cx="${ax}" cy="${ay}" r="10" fill="${p.gold}"/>
-    <circle cx="${bx}" cy="${by}" r="10" fill="${p.gold}"/>`;
-
-    const ticks = `
-    <line x1="${ox - 13}" y1="${ay}" x2="${ox + 13}" y2="${ay}"
-          stroke="${p.text}" stroke-width="2.5"/>
-    <line x1="${ox - 13}" y1="${by}" x2="${ox + 13}" y2="${by}"
-          stroke="${p.text}" stroke-width="2.5"/>
-    <line x1="${ax}" y1="${oy - 13}" x2="${ax}" y2="${oy + 13}"
-          stroke="${p.text}" stroke-width="2.5"/>
-    <line x1="${bx}" y1="${oy - 13}" x2="${bx}" y2="${oy + 13}"
-          stroke="${p.text}" stroke-width="2.5"/>`;
-
-    const priceLabel = `
-    <text x="${ox - 26}" y="${midPY - 15}" text-anchor="end"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="23"
-          fill="${p.text}">le prix baisse</text>
-    <text x="${ox - 26}" y="${midPY + 17}" text-anchor="end"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="23"
-          fill="${p.gold}">de moitié</text>`;
-
-    const qtyLabel = `
-    <text x="${midQX}" y="${oy + 44}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="23"
-          fill="${p.text}">la demande augmente</text>
-    <text x="${midQX}" y="${oy + 76}" text-anchor="middle"
-          font-family="Ubuntu, sans-serif" font-weight="700" font-size="23"
-          fill="${p.gold}">de plus de moitié</text>`;
-
-    // Curve label: just above and to the right of Point B
-    const curveLabel = `
-    <text x="878" y="655" text-anchor="start"
-          font-family="Ubuntu, sans-serif" font-weight="400" font-size="27" font-style="italic"
-          fill="${p.goldLight}">demande</text>`;
-
-    return defs + axes + axisLabels + curve + crosshairs + dots + ticks
-         + priceLabel + qtyLabel + curveLabel;
+    return `
+      ${label(470, GROUND - 60, 'devient', p.muted, 16, 400)}
+      <line x1="140" y1="${GROUND}" x2="1080" y2="${GROUND}" stroke="${p.muted}" stroke-width="2"/>
+      ${before}
+      ${after}`;
   },
 };
