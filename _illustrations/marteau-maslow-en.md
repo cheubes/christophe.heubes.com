@@ -3,8 +3,8 @@ layout: illustration
 title: "Maslow's Hammer"
 slug: marteau-maslow
 category: "Biases & Heuristics"
-tagline: "If your only tool is a hammer, everything looks like a nail."
-description: "Bias formulated by Abraham Maslow in 1966: possessing a single tool biases perception so that every problem appears suited to that tool, even when it is not."
+tagline: "With only a hammer, everything looks like a nail."
+description: "Idea stated by Abraham Kaplan (1964), then by Abraham Maslow (1966): mastering a tool leads to seeing every problem as suited to it, even when it is not."
 lang: en
 ref: illustration-marteau-maslow
 flag: 🇬🇧
@@ -13,32 +13,34 @@ permalink: /en/illustrations/marteau-maslow/
 
 ## Definition
 
-**Maslow's Hammer**, also known as the *Law of the Instrument* or *Golden Hammer*, takes its name from a formulation attributed to psychologist Abraham Maslow in his 1966 work *The Psychology of Science*:
+**Maslow's hammer**, or the **law of the instrument**, is the tendency to approach every problem with the tool one has mastered, to the point of seeing problems only as opportunities to use it.
 
-> "I suppose it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail."
+The philosopher Abraham Kaplan named it in *The Conduct of Inquiry* (1964): "Give a small boy a hammer, and he will find that everything he encounters needs pounding." Kaplan had researchers in mind, who readily frame problems so that they call for the very techniques they master. Two years later, the psychologist Abraham Maslow gave it its famous form in *The Psychology of Science* (1966), a book critical of the scientific orthodoxy of the psychology of his time: "I suppose it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail."
 
-This is not a criticism of competence, but a description of an unavoidable cognitive bias: **familiarity with a tool unconsciously distorts how we perceive problems**. The more proficient we are with a tool, the more we tend to see opportunities to use it: even where it is not appropriate.
+> Pick the tool to fit the problem, not the problem to fit the tool.
 
 ## Why it matters
 
-Maslow's Hammer appears at every level:
+**The bias hits the competent first**: the better one masters a tool, the faster the familiar solution comes and the more it keeps one from looking for another. It is not ignorance that leads to pounding everything, it is expertise in a single instrument.
 
-**The technical expert** applies their favourite technology to every project: the Python developer writes a script where a spreadsheet would do, the cloud architect proposes a distributed solution for a load a single server could handle.
+**It goes unnoticed**: the hammer often ends up "working" and the screw holds, more or less. A mediocre result looks like a good one until it is compared with what the right tool would have produced.
 
-**The leadership team** always reaches for the same lever, cost reduction, reorganisation, internal communication, whichever they know best, not necessarily the most appropriate.
+## Examples
 
-**The consultant** applies the same framework to every client, because that is what they have sold and refined for years.
+**Chess players**: in 2008, Merim Bilalić, Peter McLeod and Fernand Gobet gave expert players positions where a classic combination leads to checkmate, although a shorter one exists. Once they had found the familiar solution, the players said they were looking for a better one, but recordings of their eye movements showed their gaze kept returning to the squares tied to their first idea. This is the Einstellung effect: the good idea blocks the better one.
 
-The danger is not in the tool itself, a hammer is excellent for a nail, but in the **absence of perspective on the fit between tool and problem**.
+**The golden hammer**: the book *AntiPatterns* (Brown et al., 1998) lists the golden hammer among software development antipatterns: a team that has invested in a technology applies it to every problem, whether or not it fits, at the cost of poor performance and an architecture that scales badly.
 
-## Concrete examples
+**The language model for everything**: amid the enthusiasm for LLMs, some teams hand a language model tasks that an SQL query or a business rule would handle more reliably and more cheaply.
 
-**Tech**: a company trained exclusively on a proprietary technology (SAP, Salesforce, Excel…) tends to reconfigure all its processes to fit that tool, rather than choosing the tool that fits the process.
+## Limits
 
-**Management**: a leader whose only lever is authority will treat cultural problems as obedience problems, and make things worse.
+**The effect has boundaries**: revisiting the chess experiment in 2013, Heather Sheridan and Eyal Reingold found that when the familiar move is an outright blunder, all the experts and most novices reject it. The hammer prevails when the usual solution is good enough, not when it is plainly bad, which is precisely where it is hardest to spot.
 
-**AI**: amid enthusiasm for LLMs, some teams try to solve with a language model what is really a simple SQL query or a business rule.
+## Countermeasures
 
-**Counter-measures**: regularly mapping your "tool arsenal," seeking outside perspectives, and starting by formulating the problem before thinking about the solution.
+**State the problem before choosing the tool**: describing what must be achieved, without naming a solution, forces attention onto the problem rather than the tool.
 
-> Mastery of a tool is a strength. Believing it universal is a bias.
+**Look for a second solution**: once the first one is found, deliberately look for another, through a different approach. This is exactly the reflex the Einstellung effect short-circuits.
+
+**Ask someone who doesn't hold the same hammer**: a person trained in other methods will consider other solutions to the same problem.
