@@ -10,7 +10,6 @@ const { buildSVG } = require('./templates/base.svg');
 const concepts = [
   require('./concepts/paradoxe-jevons'),
   require('./concepts/nombre-dunbar'),
-  require('./concepts/lotus-culture-apprenante'),
   require('./concepts/effet-projecteur'),
   require('./concepts/effet-placebo'),
   require('./concepts/effet-pygmalion'),
@@ -40,7 +39,6 @@ const concepts = [
   require('./concepts/carte-territoire'),
   require('./concepts/paradoxe-jevons-en'),
   require('./concepts/nombre-dunbar-en'),
-  require('./concepts/lotus-culture-apprenante-en'),
   require('./concepts/effet-projecteur-en'),
   require('./concepts/effet-placebo-en'),
   require('./concepts/effet-pygmalion-en'),

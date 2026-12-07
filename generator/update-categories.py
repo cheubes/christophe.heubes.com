@@ -52,7 +52,6 @@ MAPPING = [
     ('loi-carlson',           'Management & Organisations', 'Management & Organisations'),
     ('loi-hofstadter',        'Management & Organisations', 'Management & Organisations'),
     ('loi-parkinson',         'Management & Organisations', 'Management & Organisations'),
-    ('lotus-culture-apprenante', 'Management & Organisations', 'Management & Organisations'),
     ('nombre-dunbar',         'Management & Organisations', 'Management & Organisations'),
     ('paradoxe-abilene',      'Management & Organisations', 'Management & Organisations'),
     ('principe-peter',        'Management & Organisations', 'Management & Organisations'),

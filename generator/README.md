@@ -44,7 +44,6 @@ node index.js --concept=paradoxe-jevons
 # Available concepts
 node index.js --concept=paradoxe-jevons
 node index.js --concept=nombre-dunbar
-node index.js --concept=lotus-culture-apprenante
 node index.js --concept=effet-projecteur
 node index.js --concept=effet-placebo
 node index.js --concept=effet-pygmalion
