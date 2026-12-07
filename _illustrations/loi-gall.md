@@ -15,7 +15,7 @@ permalink: /illustrations/loi-gall/
 
 En 1975, après le refus d'une trentaine d'éditeurs, le pédiatre américain John Gall publie à compte d'auteur *General Systemantics*, repris en 1977 sous le titre *Systemantics*. Le livre décrit avec ironie la manière dont les systèmes fonctionnent, et surtout dont ils échouent. On y trouve le passage qu'on appelle aujourd'hui la **loi de Gall** : "Un système complexe qui fonctionne est invariablement issu d'un système simple qui fonctionnait. Un système complexe conçu de zéro ne fonctionne jamais, et on ne peut pas le rafistoler pour qu'il fonctionne. Il faut recommencer avec un système simple qui fonctionne."
 
-Gall ne l'a pas baptisée loi, et elle ne repose sur aucune démonstration : c'est une maxime tirée de l'observation. Sa seconde moitié, souvent oubliée, en fait la force : un système complexe qui ne marche pas ne se répare pas à force d'ajouts, il se recommence en petit.
+Sa seconde moitié, souvent oubliée, en fait la force : un système complexe qui ne marche pas ne se répare pas à force d'ajouts, il se recommence en petit.
 
 > On ne construit pas un système qui marche, on le fait grandir.
 
@@ -36,6 +36,10 @@ Gall ne l'a pas baptisée loi, et elle ne repose sur aucune démonstration : c'
 **Le programme informatique du NHS** : lancé en 2002 pour doter tout le système de santé anglais d'un dossier patient électronique national, le National Programme for IT est démantelé en 2011. Son coût prévu atteint 9,8 milliards de livres, et la commission des comptes publics du Parlement britannique le qualifie en 2013 de "l'un des pires et des plus coûteux fiascos contractuels de l'histoire du secteur public".
 
 **Louvois** : le "logiciel unique à vocation interarmées de la solde" devait calculer d'un seul tenant la paie de toutes les armées françaises. Il a multiplié les erreurs de paie, trop-perçus comme soldes impayées, et le ministère de la Défense a décidé de l'abandonner en 2013 pour lancer son remplaçant, Source Solde.
+
+## Limites
+
+**Une maxime, pas une loi** : Gall ne l'a pas baptisée loi, et elle ne repose sur aucune démonstration. C'est une observation tirée d'un livre ironique, et son "invariablement" relève du trait d'humour plus que du constat.
 
 ## Contre-mesures
 

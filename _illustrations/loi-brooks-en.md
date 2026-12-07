@@ -15,7 +15,7 @@ permalink: /en/illustrations/loi-brooks/
 
 In 1975, in *The Mythical Man-Month*, Fred Brooks stated **Brooks's law**, "oversimplifying outrageously" in his own words: "Adding manpower to a late software project makes it later." He drew the lesson from his time at IBM, where he managed the development of the OS/360 operating system in the mid-1960s.
 
-Intuition says that twice the people should go twice as fast. Brooks gives two reasons why this is wrong for most software projects. First, every newcomer must be trained, and the veterans do the training instead of moving forward. Second, coordination grows faster than headcount: if everyone must coordinate with everyone, each pair of people is a link to maintain, n(n−1)/2 links for *n* people. Four people have six, eight have twenty-eight.
+Intuition says that twice the people should go twice as fast. Brooks gives two reasons why this is wrong for most software projects. First, every newcomer must be trained, and the veterans do the training instead of moving forward. Second, coordination grows faster than headcount: if everyone must coordinate with everyone, each pair of people is a link to maintain, n(n−1)/2 links for *n* people.
 
 > People and months are not interchangeable.
 
@@ -25,13 +25,19 @@ Intuition says that twice the people should go twice as fast. Brooks gives two r
 
 **The cost falls on the people moving the project forward**: those who know it spend their time training and answering questions, at the very moment the schedule needs them to deliver. Brooks describes the spiral: delay calls for reinforcements, which create delay, which calls for more reinforcements.
 
-**A law to handle with precision**: Brooks himself presented it as a simplification. Simulating a NASA project, Tarek Abdel-Hamid (1989) showed that adding people to a late project always increases its cost but does not always make it later. McConnell (1999) adds that the law mostly applies late in a project: people added in the second month have time to become productive.
-
 ## Examples
+
+**Counting the links**: four people have six links to maintain, eight have twenty-eight. Doubling the team more than quadruples the links.
 
 **OS/360**: the operating system for IBM's System/360 computers, one of the largest software projects of its time, went through the delays and reinforcements Brooks describes. He drew his book from that experience, along with the law that bears his name.
 
 **Open source**: in 1997, in *The Cathedral and the Bazaar*, Eric Raymond argued that Linux development partly escapes Brooks's law, because its many contributors do not all coordinate with one another: each follows only the discussions that concern them. His critics answered that Linux does not refute the law, it works around it by splitting the work, which mostly confirms that the law depends on how tasks are divided.
+
+## Limits
+
+**An acknowledged simplification**: Brooks himself presented it as a simplification. Simulating a NASA project, Tarek Abdel-Hamid (1989) showed that adding people to a late project always increases its cost but does not always make it later.
+
+**Mostly late in a project**: according to McConnell (1999), the law mostly applies late in a project. People added in the second month have time to become productive.
 
 ## Countermeasures
 

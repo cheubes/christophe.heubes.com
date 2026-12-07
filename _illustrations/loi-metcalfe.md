@@ -15,7 +15,7 @@ permalink: /illustrations/loi-metcalfe/
 
 Au début des années 1980, Robert Metcalfe, coinventeur d'Ethernet et cofondateur de l'entreprise 3Com, a un problème : ses commerciaux vendent des cartes réseau pour les premiers PC, et personne ne sait à quoi sert un réseau local. Il projette alors une diapositive. Le coût d'un réseau croît comme le nombre de machines connectées, mais sa valeur croît comme le nombre de connexions possibles entre elles, soit n(n−1)/2. En dessous d'une certaine taille, le réseau coûte plus qu'il ne rapporte. Au-delà de cette masse critique, sa valeur décolle. Une dizaine d'années plus tard, l'essayiste George Gilder popularise l'idée sous le nom de **loi de Metcalfe**.
 
-Le calcul est simple : deux téléphones permettent un appel, cinq en permettent dix, cent en permettent 4 950. C'est le même calcul que celui de la [loi de Brooks](/illustrations/loi-brooks/), lu dans l'autre sens : pour Brooks, chaque lien est un coût de coordination, pour Metcalfe, une valeur.
+Ce calcul est celui de la [loi de Brooks](/illustrations/loi-brooks/), lu dans l'autre sens : pour Brooks, chaque lien est un coût de coordination, pour Metcalfe, une valeur.
 
 > Un réseau ne vaut pas par ses membres, mais par les liens qu'ils peuvent tisser.
 
@@ -24,6 +24,8 @@ Le calcul est simple : deux téléphones permettent un appel, cinq en permetten
 **Elle explique la course à la taille** : si la valeur croît plus vite que le nombre d'utilisateurs, le plus grand réseau devient toujours plus attirant que ses concurrents, et l'écart se creuse.
 
 ## Exemples
+
+**Le téléphone** : deux téléphones permettent un appel, cinq en permettent dix, cent en permettent 4 950. Chaque nouvel abonné ajoute autant de liens possibles qu'il y a déjà d'abonnés.
 
 **Ethernet** : armés de cet argument, les commerciaux de 3Com poussent leurs clients à dépasser la masse critique, estimée à une trentaine de postes. L'entreprise passe de quelques centaines de cartes réseau vendues par mois à des millions.
 

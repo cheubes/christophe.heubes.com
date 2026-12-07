@@ -15,7 +15,7 @@ permalink: /en/illustrations/loi-metcalfe/
 
 In the early 1980s, Robert Metcalfe, co-inventor of Ethernet and co-founder of the company 3Com, had a problem: his salespeople were selling network cards for the first PCs, and nobody knew what a local network was for. So he projected a slide. The cost of a network grows with the number of connected machines, but its value grows with the number of possible connections between them, n(n−1)/2. Below a certain size, a network costs more than it brings in. Beyond that critical mass, its value takes off. About a decade later, writer George Gilder popularized the idea as **Metcalfe's law**.
 
-The arithmetic is simple: two telephones allow one call, five allow ten, a hundred allow 4,950. It is the same arithmetic as [Brooks's law](/en/illustrations/loi-brooks/), read the other way: for Brooks, each link is a coordination cost; for Metcalfe, a source of value.
+This is the same arithmetic as [Brooks's law](/en/illustrations/loi-brooks/), read the other way: for Brooks, each link is a coordination cost; for Metcalfe, a source of value.
 
 > A network is worth less for its members than for the links they can make.
 
@@ -24,6 +24,8 @@ The arithmetic is simple: two telephones allow one call, five allow ten, a hundr
 **It explains the race for size**: if value grows faster than the number of users, the largest network always becomes more attractive than its rivals, and the gap widens.
 
 ## Examples
+
+**The telephone**: two telephones allow one call, five allow ten, a hundred allow 4,950. Each new subscriber adds as many possible links as there are existing subscribers.
 
 **Ethernet**: armed with this argument, 3Com's salespeople pushed their customers past critical mass, estimated at about thirty machines. The company went from selling hundreds of network cards a month to millions.
 

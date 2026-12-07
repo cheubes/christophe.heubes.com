@@ -15,7 +15,7 @@ permalink: /en/illustrations/loi-gall/
 
 In 1975, after rejections from some thirty publishers, American pediatrician John Gall self-published *General Systemantics*, picked up in 1977 under the title *Systemantics*. The book describes with irony how systems work and especially how they fail. It contains the passage now known as **Gall's law**: "A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over with a working simple system."
 
-Gall did not call it a law, and it rests on no proof: it is a maxim drawn from observation. Its second half, often forgotten, is what gives it its force: a complex system that does not work cannot be fixed by adding to it, it has to be started over small.
+Its second half, often forgotten, is what gives it its force: a complex system that does not work cannot be fixed by adding to it, it has to be started over small.
 
 > You don't build a system that works, you grow one.
 
@@ -36,6 +36,10 @@ Gall did not call it a law, and it rests on no proof: it is a maxim drawn from o
 **The NHS IT program**: launched in 2002 to give the whole English health service a national electronic patient record, the National Programme for IT was dismantled in 2011. Its forecast cost reached £9.8 billion, and in 2013 the UK Parliament's Public Accounts Committee called it "one of the worst and most expensive contracting fiascos in the history of the public sector".
 
 **Louvois**: the French armed forces' "single interservice pay software" was meant to calculate the pay of every branch in one system. It produced a stream of pay errors, from overpayments to unpaid salaries, and the Ministry of Defense decided to abandon it in 2013 and launch its replacement, Source Solde.
+
+## Limits
+
+**A maxim, not a law**: Gall did not call it a law, and it rests on no proof. It is an observation from an ironic book, and its "invariably" is more a joke than a finding.
 
 ## Countermeasures
 
