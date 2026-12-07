@@ -63,7 +63,6 @@ MAPPING = [
     ('loi-hyrum',             'Ingénierie & Technologie', 'Engineering & Technology'),
     ('loi-metcalfe',          'Ingénierie & Technologie', 'Engineering & Technology'),
     ('loi-tesler',            'Ingénierie & Technologie', 'Engineering & Technology'),
-    ('principe-postel',       'Ingénierie & Technologie', 'Engineering & Technology'),
 ]
 
 CAT_RE = re.compile(r"(category:\s*)['\"]([^'\"]+)['\"]")

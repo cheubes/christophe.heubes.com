@@ -234,23 +234,6 @@ NEW_EXAMPLES = {
 
 **Expert career tracks**: the creation of Staff Engineer and Principal Engineer roles in tech organizations is a direct response to the Peter Principle, keeping top performers without forcing them into management.""",
 
-'principe-postel.md': """\
-**Navigateurs web** : Chrome et Firefox affichent du HTML invalide sans erreur, libéraux à l'entrée.
-
-**Serveurs HTTP** : ils renvoient des réponses strictement formatées selon les RFC, conservateurs à la sortie.
-
-**Parsers JSON** : les implémentations modernes acceptent des virgules trailing ou des commentaires, même si le standard JSON les interdit.
-
-**Clients email** : ils acceptent des emails malformés en entrée, mais n'envoient que des messages RFC-conformes.""",
-
-'principe-postel-en.md': """\
-**Web browsers**: Chrome and Firefox display invalid HTML without error, liberal at input.
-
-**HTTP servers**: they return strictly formatted responses per RFC, conservative at output.
-
-**JSON parsers**: modern implementations accept trailing commas or comments, even though the JSON standard forbids them.
-
-**Email clients**: they accept malformed emails at input, but only send RFC-compliant messages.""",
 
 }
 

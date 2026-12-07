@@ -86,14 +86,12 @@ const concepts = [
   require('./concepts/effet-ringelmann'),
   require('./concepts/paradoxe-abilene'),
   require('./concepts/loi-hyrum'),
-  require('./concepts/principe-postel'),
   require('./concepts/effet-halo-en'),
   require('./concepts/biais-retrospection-en'),
   require('./concepts/biais-disponibilite-en'),
   require('./concepts/effet-ringelmann-en'),
   require('./concepts/paradoxe-abilene-en'),
   require('./concepts/loi-hyrum-en'),
-  require('./concepts/principe-postel-en'),
 ];
 
 // Parse CLI arguments
